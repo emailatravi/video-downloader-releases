@@ -203,7 +203,7 @@ ${out.join('\n')}
         <a href="index.html">Terms of Use</a>
         <a href="mailto:ravi@techutil.app">Contact</a>
       </nav>
-      <p class="fine">© ${date.slice(0, 4)} TechUtil.</p>
+      <p class="fine">© ${date.slice(0, 4)} TechUtil. This website counts visits with Cloudflare Web Analytics, which uses no cookies and collects no personal data. The app itself has no analytics.</p>
     </div>
   </footer>
 </body>

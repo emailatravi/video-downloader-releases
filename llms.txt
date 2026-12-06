@@ -68,6 +68,10 @@ No. There's no account, no analytics and no tracking. The addresses you enter, y
 
 Yes. Download the AppImage, which runs on most distributions (make it executable, then open it), or the .deb package for Ubuntu, Debian, Linux Mint and similar. Both are for 64-bit (x64) PCs.
 
+### Does this website track me?
+
+Only anonymous visit counts. The website uses Cloudflare Web Analytics, which sets no cookies, doesn't fingerprint you and collects no personal data. The app itself has no analytics at all.
+
 ## Optional
 
 - [Terms of Use, machine-readable version info](https://video-downloader.techutil.app/terms.json)
