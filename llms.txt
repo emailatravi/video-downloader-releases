@@ -1,12 +1,12 @@
 # Video Downloader
 
-> Video Downloader is a free, private desktop app for macOS and Windows by TechUtil. You paste a link to a web page, it finds the video, and it offers four clear choices (Best, Smaller, Data saver, Audio only). Video is saved as MP4 and audio as M4A to the Downloads folder. No account, no analytics, no tracking.
+> Video Downloader is a free, private desktop app for macOS, Windows and Linux by TechUtil. You paste a link to a web page, it finds the video, and it offers four clear choices (Best, Smaller, Data saver, Audio only). Video is saved as MP4 and audio as M4A to the Downloads folder. No account, no analytics, no tracking.
 
 Key facts:
 
 - Publisher: TechUtil (contact: ravi@techutil.app)
-- Current version: 0.2.0
-- Platforms: macOS 12 or later (Apple Silicon and Intel), Windows 10 or 11 (64-bit). Linux (AppImage and .deb) is planned.
+- Current version: 0.2.1
+- Platforms: macOS 12 or later (Apple Silicon and Intel), Windows 10 or 11 (64-bit), Linux x64 (AppImage or .deb).
 - Price: free
 - Engine: the open-source yt-dlp, which supports a large number of sites; for other pages the app looks for the video stream itself
 - Output: MP4 (video) or M4A (audio); file names come from the video title, existing files are never overwritten
@@ -18,13 +18,13 @@ Key facts:
 ## Pages
 
 - [Home](https://video-downloader.techutil.app/): features, how it works, download and FAQ
-- [Download](https://video-downloader.techutil.app/#download): installers for macOS and Windows
+- [Download](https://video-downloader.techutil.app/#download): installers for macOS, Windows and Linux
 - [FAQ](https://video-downloader.techutil.app/#faq): common questions, including the first-launch security warning
 - [Terms of Use](https://video-downloader.techutil.app/terms/): legal terms (plain text: https://video-downloader.techutil.app/terms/terms.md)
 
 ## Downloads
 
-- [Latest release on GitHub](https://github.com/emailatravi/video-downloader-releases/releases/latest): macOS Apple Silicon .dmg, macOS Intel .dmg, Windows .exe, and SHA-256 checksums
+- [Latest release on GitHub](https://github.com/emailatravi/video-downloader-releases/releases/latest): macOS Apple Silicon .dmg, macOS Intel .dmg, Windows .exe, Linux .AppImage and .deb, and SHA-256 checksums
 
 ## FAQ
 
@@ -66,7 +66,7 @@ No. There's no account, no analytics and no tracking. The addresses you enter, y
 
 ### Is there a Linux version?
 
-It's on the way, as an AppImage and a .deb package for 64-bit PCs.
+Yes. Download the AppImage, which runs on most distributions (make it executable, then open it), or the .deb package for Ubuntu, Debian, Linux Mint and similar. Both are for 64-bit (x64) PCs.
 
 ## Optional
 

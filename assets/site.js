@@ -34,7 +34,7 @@
   const labels = {
     mac: ['Download for macOS', 'macOS 12 or later · Apple Silicon and Intel'],
     win: ['Download for Windows', 'Windows 10 or 11 · 64-bit'],
-    linux: ['Linux version coming soon', 'Available now for macOS and Windows'],
+    linux: ['Download for Linux', 'AppImage or .deb · 64-bit (x64)'],
   }
   if (labels[os]) {
     document.querySelectorAll('[data-primary-label]').forEach((el) => (el.textContent = labels[os][0]))
@@ -71,6 +71,7 @@
       let primary = null
       if (os === 'mac') primary = find(`mac-${macArch()}.dmg`)
       if (os === 'win') primary = find('win-x64.exe')
+      if (os === 'linux') primary = find('.AppImage')
       if (primary) document.querySelectorAll('.hero [data-primary-dl]').forEach((a) => (a.href = primary.browser_download_url))
     })
     .catch(() => {
