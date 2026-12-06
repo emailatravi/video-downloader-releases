@@ -1,10 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Video Downloader">
+<svg viewBox="62 62 900 900" xmlns="http://www.w3.org/2000/svg" fill="none">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3b82f6"/>
-      <stop offset="1" stop-color="#8b5cf6"/>
+    <linearGradient id="bgGrad" x1="512" y1="64" x2="512" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="512" y1="64" x2="512" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="15" fill="url(#g)"/>
-  <path d="M32 15v24m0 0-10-10m10 10 10-10M20 48h24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="64" y="64" width="896" height="896" rx="208" fill="url(#bgGrad)"/>
+  <rect x="66" y="66" width="892" height="892" rx="206" stroke="url(#rimGrad)" stroke-width="4"/>
+
+  <path d="M 412 318 L 340 318 C 302.445 318 272 348.445 272 386 L 272 638 C 272 675.555 302.445 706 340 706 L 684 706 C 721.555 706 752 675.555 752 638 L 752 386 C 752 348.445 721.555 318 684 318 L 612 318"
+        stroke="#FFFFFF"
+        stroke-width="40"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M 512 270 L 512 560"
+        stroke="#FFFFFF"
+        stroke-width="48"
+        stroke-linecap="round"/>
+  <path d="M 388 456 L 512 584 L 636 456"
+        stroke="#FFFFFF"
+        stroke-width="48"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
 </svg>

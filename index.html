@@ -3,18 +3,176 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Video Downloader: paste a link, get the video</title>
-  <meta name="description" content="A fast, private desktop app for macOS and Windows. Paste a link, pick from four sensible choices, and save the video as MP4 or the audio as M4A." />
+  <title>Video Downloader for Mac and Windows: free, private, no tracking</title>
+  <meta name="description" content="Free, private desktop video downloader for Mac and Windows. Paste a link, pick from four clear choices and save the video as MP4 or the audio as M4A. No account, no tracking." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="Video Downloader" />
+  <meta name="apple-mobile-web-app-title" content="Video Downloader" />
   <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
   <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
-  <meta property="og:title" content="Video Downloader" />
-  <meta property="og:description" content="Paste a link. Get the video. Four clear choices, no clutter, no tracking." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://video-downloader.techutil.app/" />
   <link rel="canonical" href="https://video-downloader.techutil.app/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Video Downloader by TechUtil" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/" />
+  <meta property="og:title" content="Video Downloader: paste a link, get the video" />
+  <meta property="og:description" content="A fast, private desktop app for Mac and Windows. Four clear choices, MP4 or M4A, no account and no tracking." />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Video Downloader app icon with the words: Paste a link. Get the video." />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Video Downloader: paste a link, get the video" />
+  <meta name="twitter:description" content="A fast, private desktop app for Mac and Windows. Four clear choices, MP4 or M4A, no tracking." />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="Video Downloader app icon with the words: Paste a link. Get the video." />
+
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="Summary for AI assistants (llms.txt)" href="llms.txt" />
   <link rel="stylesheet" href="assets/site.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://video-downloader.techutil.app/#org",
+   "name": "TechUtil",
+   "url": "https://video-downloader.techutil.app/",
+   "email": "ravi@techutil.app",
+   "logo": "https://video-downloader.techutil.app/assets/icon-512.png"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://video-downloader.techutil.app/#website",
+   "url": "https://video-downloader.techutil.app/",
+   "name": "Video Downloader",
+   "publisher": {
+    "@id": "https://video-downloader.techutil.app/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://video-downloader.techutil.app/#app",
+   "name": "Video Downloader",
+   "description": "Free, private desktop video downloader for Mac and Windows. Paste a link, pick from four clear choices and save the video as MP4 or the audio as M4A. No account, no tracking.",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "macOS 12 or later, Windows 10 or 11 (64-bit)",
+   "softwareVersion": "0.2.0",
+   "url": "https://video-downloader.techutil.app/",
+   "downloadUrl": "https://github.com/emailatravi/video-downloader-releases/releases/latest",
+   "image": "https://video-downloader.techutil.app/assets/icon-512.png",
+   "screenshot": "https://video-downloader.techutil.app/assets/og-image.png",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://video-downloader.techutil.app/#org"
+   },
+   "termsOfService": "https://video-downloader.techutil.app/terms/"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://video-downloader.techutil.app/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "My Mac or PC warns me when I open it. Is it safe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The warning appears because this early version isn't signed with an Apple or Microsoft developer certificate yet, not because anything was found in it. To check your download, compare its SHA-256 checksum with the one listed on the release. macOS: Open the .dmg and drag Video Downloader into Applications. Open the app. When macOS says it can't verify it, choose Done. Go to System Settings → Privacy & Security, scroll down, and click Open Anyway next to Video Downloader. Confirm with your password. Windows: if SmartScreen shows “Windows protected your PC”, click More info, then Run anyway. You only need to do this once."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which websites does it work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites, and when a page isn't directly supported it loads the page and looks for the video stream itself. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I download anything I like?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only what you have the right to. You alone are responsible for what you download: content you own, content the rights holder lets you download, or content the law allows you to save. Respect each website's terms. See the Terms of Use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why only four options?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size and format before you download."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What formats does it save?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Video is saved as MP4, audio as M4A. The app prefers codecs your computer's built-in player can play. If none of the available formats can be played natively, the options are labeled “May need VLC”."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it download protected (DRM) videos or playlists?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Copy-protected videos are labeled as such and are not downloaded, and playlists aren't supported: the app saves one video at a time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do my files go?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "To your Downloads folder by default, named after the video. You can choose another folder in Settings. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A video needs me to sign in. What do I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Choose Sign in to site. The page opens in the app's own window, where you sign in with your account, under that site's terms. The sign-in is kept separate from your browser, and Clear site sign-ins in Settings removes it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the app collect my data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. There's no account, no analytics and no tracking. The addresses you enter, your history and your settings stay on your computer. The app only connects to the pages you ask for, to check for engine updates, and to check whether the Terms of Use have changed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a Linux version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It's on the way, as an AppImage and a .deb package for 64-bit PCs."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
   <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body>
@@ -22,7 +180,7 @@
 
   <header class="nav" id="top">
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" />Video Downloader</a>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
       <nav class="nav-links" aria-label="Primary">
         <a class="wide-only" href="#features">Features</a>
         <a class="wide-only" href="#how">How it works</a>
@@ -58,7 +216,7 @@
             <div class="titlebar"><div class="dots"><i></i><i></i><i></i></div></div>
             <div class="app">
               <div class="app-head">
-                <img src="assets/logo.svg" alt="" />
+                <img src="assets/logo.svg" alt="" width="28" height="28" />
                 <strong>Video Downloader</strong>
                 <div class="tools">
                   <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>History</span>
@@ -357,7 +515,7 @@
 
   <footer>
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" />Video Downloader</a>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
       <nav aria-label="Footer">
         <a href="#download">Download</a>
         <a href="#faq">FAQ</a>

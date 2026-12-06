@@ -143,15 +143,29 @@ const page = `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Terms of Use · Video Downloader</title>
   <meta name="description" content="Terms of Use for the Video Downloader desktop app, version ${version}." />
-  <meta name="color-scheme" content="dark light" />${draft ? '\n  <meta name="robots" content="noindex" />' : ''}
+  <meta name="color-scheme" content="dark light" />
+  <link rel="canonical" href="${BASE}/terms/" />
+  <meta name="robots" content="${draft ? 'noindex' : 'index, follow'}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Video Downloader by TechUtil" />
+  <meta property="og:url" content="${BASE}/terms/" />
+  <meta property="og:title" content="Terms of Use · Video Downloader" />
+  <meta property="og:description" content="Terms of Use for the Video Downloader desktop app by TechUtil, version ${version}." />
+  <meta property="og:image" content="${BASE}/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="${BASE}/assets/og-image.png" />
+  <link rel="icon" href="../favicon.ico" sizes="48x48" />
   <link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <link rel="stylesheet" href="../assets/site.css" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav scrolled">
     <div class="wrap">
-      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" />Video Downloader</a>
+      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
       <nav class="nav-links" aria-label="Primary">
         <a class="wide-only" href="../index.html#features">Features</a>
         <a class="wide-only" href="../index.html#how">How it works</a>
@@ -182,7 +196,7 @@ ${out.join('\n')}
   </main>
   <footer>
     <div class="wrap">
-      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" />Video Downloader</a>
+      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
       <nav aria-label="Footer">
         <a href="../index.html#download">Download</a>
         <a href="../index.html#faq">FAQ</a>

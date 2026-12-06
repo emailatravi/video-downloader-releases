@@ -1,0 +1,73 @@
+# Video Downloader
+
+> Video Downloader is a free, private desktop app for macOS and Windows by TechUtil. You paste a link to a web page, it finds the video, and it offers four clear choices (Best, Smaller, Data saver, Audio only). Video is saved as MP4 and audio as M4A to the Downloads folder. No account, no analytics, no tracking.
+
+Key facts:
+
+- Publisher: TechUtil (contact: ravi@techutil.app)
+- Current version: 0.2.0
+- Platforms: macOS 12 or later (Apple Silicon and Intel), Windows 10 or 11 (64-bit). Linux (AppImage and .deb) is planned.
+- Price: free
+- Engine: the open-source yt-dlp, which supports a large number of sites; for other pages the app looks for the video stream itself
+- Output: MP4 (video) or M4A (audio); file names come from the video title, existing files are never overwritten
+- Not supported: copy-protected (DRM) videos and playlists (one video at a time)
+- Privacy: everything stays on the user's computer; the app connects only to the pages the user asks for, to check for engine updates, and to check whether the Terms of Use changed
+- Builds are not yet code-signed, so macOS and Windows show a first-launch warning; the FAQ explains how to open the app
+- Users are responsible for downloading only content they own, have permission for, or that the law allows them to save
+
+## Pages
+
+- [Home](https://video-downloader.techutil.app/): features, how it works, download and FAQ
+- [Download](https://video-downloader.techutil.app/#download): installers for macOS and Windows
+- [FAQ](https://video-downloader.techutil.app/#faq): common questions, including the first-launch security warning
+- [Terms of Use](https://video-downloader.techutil.app/terms/): legal terms (plain text: https://video-downloader.techutil.app/terms/terms.md)
+
+## Downloads
+
+- [Latest release on GitHub](https://github.com/emailatravi/video-downloader-releases/releases/latest): macOS Apple Silicon .dmg, macOS Intel .dmg, Windows .exe, and SHA-256 checksums
+
+## FAQ
+
+### My Mac or PC warns me when I open it. Is it safe?
+
+The warning appears because this early version isn't signed with an Apple or Microsoft developer certificate yet, not because anything was found in it. To check your download, compare its SHA-256 checksum with the one listed on the release. macOS: Open the .dmg and drag Video Downloader into Applications. Open the app. When macOS says it can't verify it, choose Done. Go to System Settings → Privacy & Security, scroll down, and click Open Anyway next to Video Downloader. Confirm with your password. Windows: if SmartScreen shows “Windows protected your PC”, click More info, then Run anyway. You only need to do this once.
+
+### Which websites does it work with?
+
+Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites, and when a page isn't directly supported it loads the page and looks for the video stream itself. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used.
+
+### Can I download anything I like?
+
+Only what you have the right to. You alone are responsible for what you download: content you own, content the rights holder lets you download, or content the law allows you to save. Respect each website's terms. See the Terms of Use.
+
+### Why only four options?
+
+Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size and format before you download.
+
+### What formats does it save?
+
+Video is saved as MP4, audio as M4A. The app prefers codecs your computer's built-in player can play. If none of the available formats can be played natively, the options are labeled “May need VLC”.
+
+### Does it download protected (DRM) videos or playlists?
+
+No. Copy-protected videos are labeled as such and are not downloaded, and playlists aren't supported: the app saves one video at a time.
+
+### Where do my files go?
+
+To your Downloads folder by default, named after the video. You can choose another folder in Settings. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten.
+
+### A video needs me to sign in. What do I do?
+
+Choose Sign in to site. The page opens in the app's own window, where you sign in with your account, under that site's terms. The sign-in is kept separate from your browser, and Clear site sign-ins in Settings removes it.
+
+### Does the app collect my data?
+
+No. There's no account, no analytics and no tracking. The addresses you enter, your history and your settings stay on your computer. The app only connects to the pages you ask for, to check for engine updates, and to check whether the Terms of Use have changed.
+
+### Is there a Linux version?
+
+It's on the way, as an AppImage and a .deb package for 64-bit PCs.
+
+## Optional
+
+- [Terms of Use, machine-readable version info](https://video-downloader.techutil.app/terms.json)
