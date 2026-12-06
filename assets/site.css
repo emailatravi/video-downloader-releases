@@ -10,7 +10,7 @@
   --border-strong: rgba(255, 255, 255, 0.14);
   --text: #f4f6fb;
   --muted: #a3abbb;
-  --faint: #6f7889;
+  --faint: #8590a3;
   --blue: #3b82f6;
   --blue-strong: #2563eb;
   --violet: #8b5cf6;
@@ -57,6 +57,7 @@
 }
 
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 88px;
 }
@@ -1296,10 +1297,20 @@ footer a {
 }
 @media (max-width: 720px) {
   .nav-links {
+    gap: 16px;
+    font-size: 14px;
+  }
+  .nav-links .wide-only {
     display: none;
   }
-  .nav .btn {
-    margin-left: auto;
+  .nav .wrap {
+    gap: 16px;
+  }
+  .platform header {
+    flex-wrap: wrap;
+  }
+  .platform .here {
+    margin-left: 48px;
   }
   .grid,
   .dl-grid,
