@@ -1,0 +1,13 @@
+// Cloudflare deploy settings. Without this file the deploy guesses a framework, and the
+// root config.json (the app's notices file, SPEC §13) makes it guess Hugo and fail.
+// The site is plain static files served from the repo root; there is no build step.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "video-downloader",
+  "compatibility_date": "2026-12-03",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

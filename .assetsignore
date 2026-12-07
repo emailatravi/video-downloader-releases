@@ -1,0 +1,7 @@
+.git/
+.DS_Store
+.nojekyll
+.assetsignore
+wrangler.jsonc
+.wrangler/
+node_modules/
