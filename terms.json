@@ -1,7 +1,10 @@
 {
-  "version": 1,
-  "effectiveDate": "2026-12-06",
+  "version": 2,
+  "effectiveDate": "2026-12-07",
   "url": "https://video-downloader.techutil.app/terms/",
   "textUrl": "https://video-downloader.techutil.app/terms/terms.md",
-  "sha256": "359575615693b12678cdd4445d78ff0fb6935de97a90e614baccb744ddd52014"
+  "sha256": "c48972d1dbc8911bccbb096dcb3c2fd86a9593d4d87ed1147501aa68cd675920",
+  "privacyUrl": "https://video-downloader.techutil.app/privacy/",
+  "privacyTextUrl": "https://video-downloader.techutil.app/privacy/privacy.md",
+  "privacySha256": "76741885db07205c257cb1e2eec5702234ddeaa64b5ef9719c6be55c590ae858"
 }

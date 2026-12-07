@@ -1,17 +1,19 @@
 #!/usr/bin/env node
-// Publishes a version of the Terms of Use.
+// Publishes a version of the Terms of Use and the Privacy Policy (one version covers both).
 //
-//   node scripts/build-terms.mjs <source.md> --date YYYY-MM-DD [--draft]
+//   node scripts/build-terms.mjs <terms.md> --privacy <privacy.md> --date YYYY-MM-DD [--draft]
 //
 // Writes:
-//   terms/terms.md     the exact text the app downloads (its sha256 goes in terms.json)
-//   terms.json         { version, effectiveDate, url, textUrl, sha256 }
-//   terms/index.html   the readable page
+//   terms/terms.md, privacy/privacy.md   the exact texts the app downloads (hashes in terms.json)
+//   terms.json        { version, effectiveDate, url, textUrl, sha256,
+//                       privacyUrl, privacyTextUrl, privacySha256 }
+//   terms/index.html, privacy/index.html   the readable pages
 //
-// The version comes from the "**Version:** N" line of the source. Bump it for any wording
-// change. Without --draft the script refuses to run while [PLACEHOLDERS] remain.
+// The version comes from the "**Version:** N" line of each source; both must match. Bump
+// it for any wording change in either. Without --draft the script refuses to run while
+// [PLACEHOLDERS] remain.
 import { createHash } from 'node:crypto'
-import { readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -19,14 +21,47 @@ const BASE = 'https://video-downloader.techutil.app'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 const args = process.argv.slice(2)
-const src = args.find((a) => !a.startsWith('--') && !/^\d{4}-\d{2}-\d{2}$/.test(a))
 const date = args[args.indexOf('--date') + 1]
+const privacySrc = args.includes('--privacy') ? args[args.indexOf('--privacy') + 1] : undefined
+const src = args.find((a, i) => !a.startsWith('--') && !['--date', '--privacy'].includes(args[i - 1]))
 const draft = args.includes('--draft')
-if (!src || !args.includes('--date') || !/^\d{4}-\d{2}-\d{2}$/.test(date || '')) {
-  console.error('usage: build-terms.mjs <source.md> --date YYYY-MM-DD [--draft]')
+if (!src || !privacySrc || !args.includes('--date') || !/^\d{4}-\d{2}-\d{2}$/.test(date || '')) {
+  console.error('usage: build-terms.mjs <terms.md> --privacy <privacy.md> --date YYYY-MM-DD [--draft]')
   process.exit(2)
 }
 
+const DOCS = {
+  terms: { src, dir: 'terms', file: 'terms.md', title: 'Terms of Use', nav: 'Terms' },
+  privacy: { src: privacySrc, dir: 'privacy', file: 'privacy.md', title: 'Privacy Policy', nav: 'Privacy' },
+}
+const built = {}
+for (const [kind, doc] of Object.entries(DOCS)) built[kind] = build(doc)
+if (built.terms.version !== built.privacy.version) {
+  console.error(`Version mismatch: Terms v${built.terms.version}, Privacy Policy v${built.privacy.version}.`)
+  process.exit(1)
+}
+writeFileSync(
+  join(root, 'terms.json'),
+  JSON.stringify(
+    {
+      version: built.terms.version,
+      effectiveDate: date,
+      url: `${BASE}/terms/`,
+      textUrl: `${BASE}/terms/terms.md`,
+      sha256: built.terms.sha256,
+      privacyUrl: `${BASE}/privacy/`,
+      privacyTextUrl: `${BASE}/privacy/privacy.md`,
+      privacySha256: built.privacy.sha256,
+    },
+    null,
+    2,
+  ) + '\n',
+)
+for (const [kind, b] of Object.entries(built)) {
+  console.log(`${DOCS[kind].title} v${b.version} (${date})${draft ? ' DRAFT' : ''} sha256 ${b.sha256}`)
+}
+
+function build({ src, dir, file, title: docTitle, nav }) {
 let text = readFileSync(src, 'utf8')
   .replace(/^<!--[\s\S]*?-->\s*/, '') // drafting notes
   .replace('[YYYY-MM-DD]', date)
@@ -35,7 +70,7 @@ let text = readFileSync(src, 'utf8')
 
 const left = [...new Set(text.match(/\[[A-Z][A-Z -]+\]/g) || [])]
 if (left.length && !draft) {
-  console.error(`Placeholders still in the terms: ${left.join(', ')}. Fill them, or pass --draft.`)
+  console.error(`Placeholders still in ${src}: ${left.join(', ')}. Fill them, or pass --draft.`)
   process.exit(1)
 }
 const version = Number(text.match(/\*\*Version:\*\*\s*(\d+)/)?.[1])
@@ -45,23 +80,21 @@ if (!Number.isInteger(version) || version < 1) {
 }
 
 const sha256 = createHash('sha256').update(text, 'utf8').digest('hex')
-writeFileSync(join(root, 'terms/terms.md'), text)
-writeFileSync(
-  join(root, 'terms.json'),
-  JSON.stringify({ version, effectiveDate: date, url: `${BASE}/terms/`, textUrl: `${BASE}/terms/terms.md`, sha256 }, null, 2) + '\n',
-)
+mkdirSync(join(root, dir), { recursive: true })
+writeFileSync(join(root, dir, file), text)
 
 // ---- Minimal Markdown to HTML (headings, paragraphs, nested lists, bold) ----
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const inline = (s) =>
   esc(s)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
     .replace(/(https:\/\/[^\s<)]+[^\s<).,])/g, '<a href="$1">$1</a>')
     .replace(/\b([a-z0-9._-]+@[a-z0-9-]+\.[a-z.]*[a-z])\b/gi, '<a href="mailto:$1">$1</a>')
 const slug = (s) => s.toLowerCase().replace(/^\d+\.\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 const lines = text.split('\n')
-let title = 'Terms of Use'
+let title = docTitle
 const toc = []
 const out = []
 const meta = []
@@ -141,16 +174,16 @@ const page = `<!doctype html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Terms of Use · Video Downloader</title>
-  <meta name="description" content="Terms of Use for the Video Downloader desktop app, version ${version}." />
+  <title>${docTitle} · Video Downloader</title>
+  <meta name="description" content="${docTitle} for the Video Downloader desktop app, version ${version}." />
   <meta name="color-scheme" content="dark light" />
-  <link rel="canonical" href="${BASE}/terms/" />
+  <link rel="canonical" href="${BASE}/${dir}/" />
   <meta name="robots" content="${draft ? 'noindex' : 'index, follow'}" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Video Downloader by TechUtil" />
-  <meta property="og:url" content="${BASE}/terms/" />
-  <meta property="og:title" content="Terms of Use · Video Downloader" />
-  <meta property="og:description" content="Terms of Use for the Video Downloader desktop app by TechUtil, version ${version}." />
+  <meta property="og:url" content="${BASE}/${dir}/" />
+  <meta property="og:title" content="${docTitle} · Video Downloader" />
+  <meta property="og:description" content="${docTitle} for the Video Downloader desktop app by TechUtil, version ${version}." />
   <meta property="og:image" content="${BASE}/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -170,7 +203,8 @@ const page = `<!doctype html>
         <a class="wide-only" href="../index.html#features">Features</a>
         <a class="wide-only" href="../index.html#how">How it works</a>
         <a href="../index.html#faq">FAQ</a>
-        <a href="index.html" aria-current="page">Terms</a>
+        <a href="../terms/index.html"${dir === 'terms' ? ' aria-current="page"' : ''}>Terms</a>
+        <a href="../privacy/index.html"${dir === 'privacy' ? ' aria-current="page"' : ''}>Privacy</a>
       </nav>
       <a class="btn btn-primary btn-sm" href="../index.html#download">Download</a>
     </div>
@@ -190,7 +224,7 @@ const page = `<!doctype html>
         <div class="prose">
 ${out.join('\n')}
         </div>
-        <p class="hash mt48">Plain text: <a href="terms.md">terms.md</a> · SHA-256 ${sha256}</p>
+        <p class="hash mt48">Plain text: <a href="${file}">${file}</a> · SHA-256 ${sha256}</p>
       </article>
     </div>
   </main>
@@ -200,15 +234,17 @@ ${out.join('\n')}
       <nav aria-label="Footer">
         <a href="../index.html#download">Download</a>
         <a href="../index.html#faq">FAQ</a>
-        <a href="index.html">Terms of Use</a>
+        <a href="../terms/index.html">Terms of Use</a>
+        <a href="../privacy/index.html">Privacy Policy</a>
         <a href="mailto:ravi@techutil.app">Contact</a>
       </nav>
-      <p class="fine">© ${date.slice(0, 4)} TechUtil. This website counts visits with Cloudflare Web Analytics, which uses no cookies and collects no personal data. The app itself has no analytics.</p>
+      <p class="fine">© ${date.slice(0, 4)} TechUtil. This website counts visits with Cloudflare Web Analytics, which uses no cookies and collects no personal data. The app sends usage data and crash reports only if you opt in; see the <a href="../privacy/index.html">Privacy Policy</a>.</p>
     </div>
   </footer>
 </body>
 </html>
 `
-writeFileSync(join(root, 'terms/index.html'), page)
-console.log(`Terms v${version} (${date})${draft ? ' DRAFT' : ''} sha256 ${sha256}`)
-if (left.length) console.log(`Placeholders left: ${left.join(', ')}`)
+writeFileSync(join(root, dir, 'index.html'), page)
+if (left.length) console.log(`Placeholders left in ${file}: ${left.join(', ')}`)
+return { version, sha256 }
+}

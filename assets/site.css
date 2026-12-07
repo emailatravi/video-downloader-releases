@@ -1277,7 +1277,8 @@ h2 {
   margin: 0 0 10px;
   padding-left: 22px;
 }
-.qa code {
+.qa code,
+.prose code {
   font: 13.5px var(--mono);
   padding: 1px 6px;
   border-radius: 6px;

@@ -13,6 +13,13 @@
 /terms/terms.md
   Content-Type: text/markdown; charset=utf-8
   Cache-Control: public, max-age=300
+/privacy/privacy.md
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=300
+/config.json
+  Content-Type: application/json
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
 
 # Not part of the website.
 /scripts/*

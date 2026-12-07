@@ -1,51 +1,66 @@
 # Video Downloader: Terms of Use
 
-**Version:** 1
-**Effective date:** 2026-12-06
+**Version:** 2
+**Effective date:** 2026-12-07
 **Latest version:** https://video-downloader.techutil.app/terms/
 
 These Terms of Use ("Terms") are an agreement between you and TechUtil (the
 "Developer", "we", "us") about your use of the Video Downloader application and any updates
 to it (the "App"). Please read them carefully.
 
-**By selecting "I agree", or by using the App, you accept these Terms. If you do not agree,
-do not use the App.**
+**By selecting "I agree", you accept these Terms. The App cannot be used until you do. If
+you do not agree, do not use the App.**
 
 ## 1. Summary
 
 This summary is part of the Terms, but the full sections below control.
 
-- The App is a tool. You decide what to download, and **you alone are responsible** for it.
+- The App is a tool. **You are responsible for choosing what to access or download and
+  for making sure that your use of the App is lawful.**
 - Only download content you own, content you have permission to download, or content
   that the law lets you download.
 - The Developer does not host, provide, choose, check, or control any content you access
-  or download with the App, and is not responsible for it.
-- The App is provided "as is", without warranties, and the Developer's liability is
-  limited as far as the law allows.
+  or download with the App. Downloads run on your device at your direction.
+- The App sends usage data and crash reports only if you are 18 or older and choose to.
+  The Privacy Policy explains what is collected and how to change your choice.
+- The App is free and provided "as is", without warranties. As far as the law allows,
+  the Developer is not liable for how you use the App or what you download, and its total
+  liability is limited to USD 10 (Section 11).
+- Disputes are resolved under Indian law, by arbitration seated at Noida, Uttar Pradesh,
+  India (Section 15).
 
 ## 2. Eligibility
 
 You must be old enough to enter a binding contract where you live (or have permission
 from a parent or guardian who accepts these Terms for you). You may not use the App where
-the law forbids it.
+the law forbids it. Sharing usage data or crash reports, and giving an email address with
+feedback or including diagnostic info with it, and sending feedback at all, are only for
+people aged 18 or older.
 
 ## 3. What the App does
 
 The App lets you enter the address of a web page, finds media that the page makes
 available, and saves a copy of it to your device. To do this it uses bundled third-party
-open-source tools (such as yt-dlp and FFmpeg). The App does not circumvent DRM or other
-copy protection; it labels DRM-protected media and does not download it.
+open-source tools (such as yt-dlp and FFmpeg). The App does not decrypt DRM-protected
+media; it labels such media and does not download it.
 
 The App runs on your device. The Developer does not run a service that downloads, stores,
 converts, or passes on content for you, and has no access to what you download.
+
+The App is free. The bundled tools are updated from their own open-source projects; the
+Developer does not write or control them. The Developer does not promise that the App
+will work with any website, and may change, limit, or stop offering the App or any
+feature at any time. The Developer does not have to provide support.
 
 ## 4. Your responsibility for what you download
 
 You, not the Developer, choose every web page, item, and format you use with the App. You
 agree that:
 
-1. **You are solely responsible** for all content you access, download, store, copy,
-   share, or otherwise use with the App, and for making sure that your use is lawful.
+1. **You are responsible** for choosing what to access or download and for making sure
+   that your use of the App is lawful, including how you store, copy, share, or otherwise
+   use what you download. Being able to view content on a website does not by itself mean
+   you may download it.
 2. You will only download content that:
    - you own the rights to;
    - the rights holder has licensed or permitted you to download (for example, under a
@@ -62,6 +77,10 @@ agree that:
    under that website's terms. You are responsible for your accounts and for anything
    done with them through the App.
 
+Downloads run on your device at your direction; the Developer does not host or transfer the
+media for you. Nothing in these Terms limits any responsibility that cannot lawfully be
+limited.
+
 The Developer does not give legal advice. If you are unsure whether you may download
 something, do not download it, or get advice from a qualified lawyer.
 
@@ -70,8 +89,11 @@ something, do not download it, or get advice from a qualified lawyer.
 You must not use the App to:
 
 - download, copy, or distribute content in a way that infringes anyone's rights;
-- circumvent, or attempt to circumvent, DRM, paywalls, access controls, or other
-  technical protection measures;
+- get around DRM, a paywall, or any other access control, or use a sign-in or
+  subscription that is not yours (this is forbidden on its own, whether or not you may
+  view or download the content);
+- download content you have no permission or lawful basis to download (Section 4), even
+  if you are allowed to view it;
 - distribute, sell, publicly perform, or re-upload content you do not have the rights to;
 - collect personal data about others, harass anyone, or break any law; or
 - overload, disrupt, or attack any website or service.
@@ -82,9 +104,9 @@ You must not use the App to:
   with the App. Names of websites are the trademarks of their owners.
 - The Developer does not host, index, link to, select, recommend, or check any content,
   and is not responsible for its legality, accuracy, quality, or safety.
-- **The Developer is not responsible or liable for any content you download, or for any
-  infringement, claim, loss, or penalty arising from what you download or how you use
-  it.** That responsibility is entirely yours.
+- You are responsible for what you choose to download and how you use it (Section 4),
+  including claims that arise from that use (Section 12). The Developer's own liability
+  is limited as Section 11 describes.
 - Websites may change or block access at any time, so the App may stop working with some
   of them.
 
@@ -101,19 +123,35 @@ which is licensed under its own terms. Those licenses govern your use of those
 components, and nothing in these Terms limits your rights under them. The Developer does
 not own those components.
 
-## 9. Updates and network use
+## 9. Updates, network use and your data
 
 The App connects to the internet to:
 
 - load the web pages and media you ask it to;
-- check for and download updates to its bundled download tools; and
-- check whether these Terms have changed.
+- check for and download updates to its bundled download tools;
+- check whether these Terms or the Privacy Policy have changed, and read short notices
+  from the Developer's website (for example about a new version); and
+- if you choose to, send usage data and crash reports, and send the feedback you write;
+  and
+- send a request to delete usage data already sent, when you turn usage data off or ask
+  for it.
 
-The App does not send the Developer your browsing history, your download history, or
-the addresses you enter, and has no analytics or tracking. Your settings, history, and
-website sign-ins are stored only on your device. The services you connect to (for example
-the websites you visit, and GitHub for tool updates) receive normal connection
-information such as your IP address, under their own privacy policies.
+On first launch you choose whether to share usage data and crash reports. Both are off
+unless you turn them on, only people aged 18 or older can turn them on, and you can change
+your choice at any time in Settings → Privacy. The App does not automatically send the
+Developer the addresses of the pages or videos you open, video titles, file names, folder paths, your
+download history, or the contents of the App's memory. Usage data and crash reports name
+only the domain of popular video sites such as youtube.com, and `other` for every other
+site. Feedback contains what you write and, if you choose to include diagnostic info
+(which you can read before sending), the domains of sites where errors happened and the
+App's recent log lines.
+Your settings, history, and website sign-ins are stored only on your device.
+
+How the Developer collects, uses and keeps this data, and your rights, are described in
+the Privacy Policy at https://video-downloader.techutil.app/privacy/, which is part of
+these Terms. The services you connect to (for example the websites you visit, and GitHub
+for tool updates) receive normal connection information such as your IP address, under
+their own privacy policies.
 
 ## 10. Disclaimer of warranties
 
@@ -122,6 +160,12 @@ fullest extent allowed by law, the Developer disclaims all warranties, express o
 implied, including warranties of merchantability, fitness for a particular purpose,
 title, non-infringement, and that the App will be error-free, secure, uninterrupted, or
 work with any particular website. You use the App at your own risk.
+
+In particular, the Developer is not responsible for: content you download (including
+whether you may download it, and any harmful files it contains); action a website takes
+against you or your account (for example blocking or suspending it); lost, damaged or
+incomplete files; or anything the bundled third-party tools or their updates do. Keep
+your own backups.
 
 ## 11. Limitation of liability
 
@@ -132,9 +176,11 @@ claim of copyright infringement) arising from or related to your use of the App 
 content you access or download with it, even if advised of the possibility of such
 damages.
 
-Where liability cannot be excluded, the Developer's total liability for all claims
-related to the App is limited to the greater of the amount you paid for the App (if
-any) and USD 10.
+The Developer's total liability for all claims related to the App or these Terms,
+together, is limited to USD 10 (or its equivalent in Indian rupees), whatever the type of
+claim (contract, tort including negligence, statute, or otherwise).
+
+The App is free, and these limits are part of the basis on which it is offered.
 
 Some jurisdictions do not allow certain exclusions or limits. In those places, the
 exclusions and limits above apply only as far as the law permits, and nothing in these
@@ -142,17 +188,18 @@ Terms limits rights that cannot be limited by contract (such as certain consumer
 
 ## 12. Indemnity
 
-To the extent allowed by law, you agree to defend, indemnify, and hold harmless the
-Developer from any claim, demand, loss, liability, damage, fine, or expense (including
-reasonable legal fees) brought by a third party or a public authority that arises from:
-(a) content you accessed, downloaded, stored, or shared using the App; (b) your breach
-of these Terms; or (c) your breach of any law or of any third party's rights, including
-copyright and website terms of service.
+To the extent allowed by law, you agree to compensate the Developer for the reasonable
+costs (including reasonable legal fees), and any amount the Developer is ordered to pay
+or pays in a settlement you agree to, for any claim brought by a third party (for example
+a rights holder or a website) or a public authority that is caused by: (a) your unlawful use of the App, including downloading,
+storing, sharing or otherwise using content in breach of copyright or another person's
+rights; or (b) your material breach of these Terms.
 
 ## 13. Changes to these Terms
 
-The Developer may update these Terms. The latest version is always available at
-https://video-downloader.techutil.app/terms/ and from Settings in the App. When the Terms change, the App will show the
+The Developer may update these Terms or the Privacy Policy. The latest versions are always
+available at https://video-downloader.techutil.app/terms/ and
+https://video-downloader.techutil.app/privacy/, and from Settings in the App. When the Terms change, the App will show the
 new version and ask you to accept it again before you continue using the App. If you
 do not accept the updated Terms, you must stop using the App.
 
@@ -165,21 +212,38 @@ continue to apply after that.
 ## 15. Governing law and disputes
 
 These Terms are governed by the laws of the Republic of India, without regard to its
-conflict-of-laws rules. The courts at Noida, Gautam Buddha Nagar, Uttar Pradesh, India, have exclusive jurisdiction over any
-dispute arising from these Terms or the App, unless the law of your country of
-residence gives you the right to bring a claim in your local courts.
+conflict-of-laws rules.
+
+1. **Talk to us first.** Before starting any claim, write to ravi@techutil.app describing
+   the problem. If it is not resolved within 30 days, either side may continue.
+2. **Arbitration.** Any dispute arising from or related to these Terms or the App is
+   finally resolved by arbitration under the Arbitration and Conciliation Act, 1996, by a
+   sole arbitrator appointed by agreement of both sides (or, failing that, as the Act
+   provides). The seat and venue of arbitration is Noida, Gautam Buddha Nagar, Uttar
+   Pradesh, India, and the language is English. Hearings may be held online.
+3. **Courts.** Subject to the above, the courts at Noida, Gautam Buddha Nagar, Uttar
+   Pradesh, India, have exclusive jurisdiction, including over interim relief and over
+   the arbitration.
+4. **Individual claims only.** To the extent allowed by law, claims may be brought only
+   individually, not as a class, collective, or representative action.
+
+This section does not take away any right you have under mandatory consumer protection
+law, including the right to bring a claim in the courts or consumer forum where you live.
 
 ## 16. General
 
-- **Entire agreement.** These Terms, together with the licenses of the third-party
-  components in Section 8, are the whole agreement between you and the Developer about
+- **Entire agreement.** These Terms, together with the Privacy Policy (Section 9) and
+  the licenses of the third-party components in Section 8, are the whole agreement between you and the Developer about
   the App.
 - **Severability.** If any part of these Terms is found unenforceable, it is limited to
   the minimum extent necessary, and the rest stays in effect.
 - **No waiver.** Not enforcing a part of these Terms is not a waiver of it.
+- **Language.** These Terms are written in English. If they are translated, the English
+  version controls.
 - **Assignment.** You may not transfer these Terms. The Developer may transfer them as
   part of a transfer of the App.
 
 ## 17. Contact
 
-TechUtil, ravi@techutil.app
+TechUtil (Ravi Sahu), 3/503 EastEnd Apartment, Mayur Vihar Phase 1 Extension, New Delhi 110096, India.
+ravi@techutil.app
