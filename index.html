@@ -69,7 +69,7 @@
    "description": "Free, private desktop video downloader for Mac, Windows and Linux. Paste a link, pick from four clear choices and save the video as MP4 or the audio as M4A, MP3, Opus or WAV. No account, no tracking.",
    "applicationCategory": "MultimediaApplication",
    "operatingSystem": "macOS 12 or later, Windows 10 or 11 (64-bit), Linux x64 (AppImage, .deb)",
-   "softwareVersion": "0.2.3",
+   "softwareVersion": "0.2.4",
    "url": "https://video-downloader.techutil.app/",
    "downloadUrl": "https://github.com/emailatravi/video-downloader-releases/releases/latest",
    "image": "https://video-downloader.techutil.app/assets/icon-512.png",
@@ -95,6 +95,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "The warning appears because this early version isn't signed with an Apple or Microsoft developer certificate yet, not because anything was found in it. To check your download, compare its SHA-256 checksum with the one listed on the release. macOS: Open the .dmg and drag Video Downloader into Applications. Open the app. When macOS says it can't verify it, choose Done. Go to System Settings → Privacy & Security, scroll down, and click Open Anyway next to Video Downloader. Confirm with your password. Windows: if SmartScreen shows “Windows protected your PC”, click More info, then Run anyway. You only need to do this once."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check that a download is genuine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each release lists the SHA-256 checksum of every file in SHA256SUMS.txt. From version 0.2.4 on, that list is signed with our release key (release-key.asc on this site, fingerprint 6B7D 1BCB FCEC D297 8AED F981 D900 5AAF 5E28 F312). Verify it with gpg --verify, then compare your file's SHA-256 checksum with its line in the list."
      }
     },
     {
@@ -205,7 +213,7 @@
     <section class="hero">
       <div class="wrap">
         <div class="hero-copy">
-          <span class="pill"><b>New</b><span>Version <span data-version>0.2.3</span> for macOS, Windows and Linux</span></span>
+          <span class="pill"><b>New</b><span>Version <span data-version>0.2.4</span> for macOS, Windows and Linux</span></span>
           <h1>Paste a link.<br /><span class="grad">Get the video.</span></h1>
           <p class="lede">Video Downloader finds the video on a web page and gives you four clear choices
             instead of forty confusing ones. Pick one, and it lands in your Downloads folder as a file
@@ -393,7 +401,7 @@
         <div class="section-head center reveal">
           <span class="eyebrow">Download</span>
           <h2>Get Video Downloader</h2>
-          <p>Version <span data-version>0.2.3</span><span data-date></span>. By downloading, you agree to the <a href="terms/index.html">Terms of Use</a>.</p>
+          <p>Version <span data-version>0.2.4</span><span data-date></span>. By downloading, you agree to the <a href="terms/index.html">Terms of Use</a>.</p>
         </div>
 
         <div class="dl-grid">
@@ -468,6 +476,18 @@
               </ol>
               <p><strong>Windows:</strong> if SmartScreen shows “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
               <p>You only need to do this once.</p>
+            </div>
+          </details>
+          <details id="faq-verify">
+            <summary>How do I check that a download is genuine?</summary>
+            <div class="a">
+              <p>Each release lists the SHA-256 checksum of every file in <code>SHA256SUMS.txt</code>. From version 0.2.4 on, that list is signed with our release key, so you can check that it came from us and wasn't changed.</p>
+              <ol>
+                <li>Download the installer, <code>SHA256SUMS.txt</code> and <code>SHA256SUMS.txt.asc</code> from the release, and our <a href="release-key.asc">release key</a>.</li>
+                <li>With GnuPG installed: <code>gpg --import release-key.asc</code>, then <code>gpg --verify Video-Downloader-0.2.4-SHA256SUMS.txt.asc</code>. It should say “Good signature from Video Downloader Releases (TechUtil)”.</li>
+                <li>Check the key's fingerprint is <code>6B7D 1BCB FCEC D297 8AED  F981 D900 5AAF 5E28 F312</code>.</li>
+                <li>Check your file: <code>shasum -a 256 &lt;file&gt;</code> on macOS or Linux, <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, and compare it with its line in <code>SHA256SUMS.txt</code>.</li>
+              </ol>
             </div>
           </details>
           <details>
