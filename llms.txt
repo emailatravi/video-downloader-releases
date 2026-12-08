@@ -5,7 +5,7 @@
 Key facts:
 
 - Publisher: TechUtil (contact: ravi@techutil.app)
-- Current version: 0.2.2
+- Current version: 0.2.3
 - Platforms: macOS 12 or later (Apple Silicon and Intel), Windows 10 or 11 (64-bit), Linux x64 (AppImage or .deb).
 - Price: free
 - Engine: the open-source yt-dlp, which supports a large number of sites; for other pages the app looks for the video stream itself
