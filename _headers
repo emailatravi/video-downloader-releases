@@ -20,6 +20,9 @@
   Content-Type: application/json
   Cache-Control: public, max-age=300
   Access-Control-Allow-Origin: *
+/extension/firefox/updates.json
+  Content-Type: application/json
+  Cache-Control: public, max-age=300
 
 # Not part of the website.
 /scripts/*
