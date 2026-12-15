@@ -49,7 +49,9 @@
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then((rel) => {
       const assets = rel.assets || []
-      const find = (suffix) => assets.find((a) => a.name.endsWith(suffix) && !a.name.includes('-qa.'))
+      // `suffix` may list alternatives with `|`: Tauri builds (0.3.0 on) are named darwin-*/win32-x64/linux-x64,
+      // the Electron ones (0.2.x) mac-*/win-x64/linux-x86_64/amd64.
+      const find = (suffix) => suffix.split('|').map((s) => assets.find((a) => a.name.endsWith(s) && !a.name.includes('-qa.'))).find(Boolean)
       const version = String(rel.tag_name || '').replace(/^v/, '')
       if (version) document.querySelectorAll('[data-version]').forEach((el) => (el.textContent = version))
       if (rel.published_at) {
@@ -69,8 +71,8 @@
 
       // Hero button downloads the right file directly.
       let primary = null
-      if (os === 'mac') primary = find(`mac-${macArch()}.dmg`)
-      if (os === 'win') primary = find('win-x64.exe')
+      if (os === 'mac') primary = find(`darwin-${macArch()}.dmg|mac-${macArch()}.dmg`)
+      if (os === 'win') primary = find('win32-x64.exe|win-x64.exe')
       if (os === 'linux') primary = find('.AppImage')
       if (primary) document.querySelectorAll('.hero [data-primary-dl]').forEach((a) => (a.href = primary.browser_download_url))
     })
