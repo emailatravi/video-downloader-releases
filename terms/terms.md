@@ -1,12 +1,12 @@
 # Video Downloader: Terms of Use
 
-**Version:** 2
-**Effective date:** 2026-12-07
+**Version:** 3
+**Effective date:** 2026-12-15
 **Latest version:** https://video-downloader.techutil.app/terms/
 
 These Terms of Use ("Terms") are an agreement between you and TechUtil (the
-"Developer", "we", "us") about your use of the Video Downloader application and any updates
-to it (the "App"). Please read them carefully.
+"Developer", "we", "us") about your use of the Video Downloader application, its browser extension, and any updates
+to them (together, the "App"). Please read them carefully.
 
 **By selecting "I agree", you accept these Terms. The App cannot be used until you do. If
 you do not agree, do not use the App.**
@@ -44,6 +44,10 @@ available, and saves a copy of it to your device. To do this it uses bundled thi
 open-source tools (such as yt-dlp and FFmpeg). The App does not decrypt DRM-protected
 media; it labels such media and does not download it.
 
+The browser extension lists the videos the pages you visit play and sends the one you choose
+to the App on your own computer, together with that site's cookies so that videos you can
+watch while signed in can be downloaded. It sends nothing to the Developer.
+
 The App runs on your device. The Developer does not run a service that downloads, stores,
 converts, or passes on content for you, and has no access to what you download.
 
@@ -73,9 +77,9 @@ agree that:
    breaking those terms is your responsibility.
 4. You will not use the App to infringe copyright, trademark, privacy, publicity, or
    any other right of any person.
-5. Any sign-in you perform in the App's "Open page" window is your own account, used
-   under that website's terms. You are responsible for your accounts and for anything
-   done with them through the App.
+5. Any sign-in the App uses through the browser extension is your own account in your
+   own browser, used under that website's terms. You are responsible for your accounts and
+   for anything done with them through the App.
 
 Downloads run on your device at your direction; the Developer does not host or transfer the
 media for you. Nothing in these Terms limits any responsibility that cannot lawfully be
@@ -145,7 +149,8 @@ only the domain of popular video sites such as youtube.com, and `other` for ever
 site. Feedback contains what you write and, if you choose to include diagnostic info
 (which you can read before sending), the domains of sites where errors happened and the
 App's recent log lines.
-Your settings, history, and website sign-ins are stored only on your device.
+Your settings and history are stored only on your device; the App keeps no website
+sign-ins of its own. The browser extension talks only to the App on your computer.
 
 How the Developer collects, uses and keeps this data, and your rights, are described in
 the Privacy Policy at https://video-downloader.techutil.app/privacy/, which is part of

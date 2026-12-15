@@ -1,11 +1,11 @@
 # Video Downloader: Privacy Policy
 
-**Version:** 2
-**Effective date:** 2026-12-07
+**Version:** 3
+**Effective date:** 2026-12-15
 **Latest version:** https://video-downloader.techutil.app/privacy/
 
-This Privacy Policy explains what data the Video Downloader application (the "App")
-sends to TechUtil (the "Developer", "we", "us"), why, and what you can do about it. It
+This Privacy Policy explains what data the Video Downloader application and its browser
+extension (together, the "App") send to TechUtil (the "Developer", "we", "us"), why, and what you can do about it. It
 is part of the Terms of Use.
 
 **Who is responsible for your data:** TechUtil (Ravi Sahu), 3/503 EastEnd Apartment, Mayur Vihar Phase 1 Extension, New Delhi 110096, India.
@@ -16,7 +16,7 @@ Contact: ravi@techutil.app.
 - The App works fully without sending us any usage data or crash reports. Both are **off
   unless you turn them on**, and only people aged 18 or older can turn them on.
 - The App never sends us, on its own, the addresses of the pages or videos you open,
-  video titles, file names, folder paths, your download history, your website sign-ins,
+  video titles, file names, folder paths, your download history, your browser's cookies,
   or the contents of the App's memory. Only what you choose to write or include in
   feedback (section 5) can contain more.
 - If you share usage data, events are linked by a random ID created on your device. Usage
@@ -27,16 +27,17 @@ Contact: ravi@techutil.app.
 - Feedback (only from people aged 18 or older) is sent only when you press Send, and is
   not linked to your usage
   data.
+- The browser extension sends nothing to us or anyone else: it talks only to the App on
+  your own computer (section 2).
 - We do not sell your data, use it for advertising, or combine it with other data to find
   out who you are.
 
 ## 2. What stays on your device
 
-Your settings, download history, downloaded files and website sign-ins (cookies) are
-stored only on your device. So is the App's diagnostic log, unless you choose to include
-its last lines with feedback (section 5). Uninstalling the App does not delete
-them; you can delete them from the App (History, Settings → Clear site sign-ins) or from
-your user data folder.
+Your settings, download history and downloaded files are stored only on your device. So is
+the App's diagnostic log, unless you choose to include its last lines with feedback
+(section 5). The App keeps no website sign-ins of its own. Uninstalling the App does not
+delete these; you can delete them from the App (History) or from your user data folder.
 
 So that deletion works, the App also keeps on your device the usage data IDs it has used
 (section 3), until it has sent a deletion request for them (section 10).
@@ -46,12 +47,39 @@ update its download tools, and to our website to check for updated Terms and not
 (section 6). Those requests carry no data about you beyond normal connection information
 (section 8).
 
+### The browser extension
+
+The extension (for Chrome, Edge, Firefox and Safari) lets you send a video from your browser
+to the App. It sends nothing to us or to anyone else.
+
+- **What it reads:** the addresses of the videos and audio the pages you visit load, and the
+  page title, so it can list them. The list stays in your browser's memory and is cleared
+  when the tab loads or reloads a page.
+- **What it sends, only to the App on the same computer (`127.0.0.1`):** when you open its
+  popup, the page address and title, your browser's user agent, the addresses of the videos
+  it lists (at most 10) and the cookies of that page and those videos, so the App can check
+  them and download videos that need you to be signed in. When you press **Download**, only
+  which video and which quality you chose. When you connect it to the App, your browser's
+  name. It reads cookies only when you open the popup, for the tab you have open, and the
+  Chrome version does not work on YouTube.
+- **What the App does with it:** it keeps the cookies in memory with the check for 10
+  minutes, and while a video you chose downloads also in a temporary file that is deleted
+  afterwards. It fetches the site's preview picture itself and passes it to the popup.
+- **Finding the App:** when the App isn't answering, the extension asks your browser (native
+  messaging) whether the App is installed and can start it; only "hello" and "open" are sent.
+- **What it stores:** a pairing code and the App's local port, in your browser's extension
+  storage. Removing the extension deletes them; disconnecting the browser in the App makes
+  the code useless.
+
+No accounts, ads, analytics, tracking or remote code in the extension.
+
 ## 3. Usage data (only if you turn it on)
 
 What is sent:
 - app version, operating system and its version, processor type, and language setting;
 - which features you use (for example analyzing a link, the download option chosen,
-  signing in to a site, History);
+  sending a video from the browser extension, History);
+- for the browser extension, your browser's name (Chrome, Edge, Firefox, Safari or other);
 - how analyses and downloads end: success, or the kind of error;
 - for sites on our list, the name of the part of the download tool that handled the site
   (for example "Youtube"); for other sites, only whether the general one was used;
@@ -79,10 +107,8 @@ time. Legal basis: your consent, which you can withdraw at any time.
 ## 4. Crash reports (only if you turn them on)
 
 When the App crashes or hits an unexpected error, it sends: app version, operating
-system, the versions of the App's runtime (Electron, Chrome and Node.js), processor type,
-number of processor cores and amount of memory, the error and where in the App's code it
-happened, and a short list of the App's recent window and app events (for example "window
-opened"). Before the report is sent, web addresses are reduced to the domain for sites on
+system and its version, processor type, the error and where in the App's code it
+happened, and which part of the App it happened in. Before the report is sent, web addresses are reduced to the domain for sites on
 our list of popular video sites (Annex) and to `other` for any other site, and file paths
 and your computer's user name are removed.
 

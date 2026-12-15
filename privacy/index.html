@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy · Video Downloader</title>
-  <meta name="description" content="Privacy Policy for the Video Downloader desktop app, version 2." />
+  <meta name="description" content="Privacy Policy for the Video Downloader desktop app, version 3." />
   <meta name="color-scheme" content="dark light" />
   <link rel="canonical" href="https://video-downloader.techutil.app/privacy/" />
   <meta name="robots" content="index, follow" />
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Video Downloader by TechUtil" />
   <meta property="og:url" content="https://video-downloader.techutil.app/privacy/" />
   <meta property="og:title" content="Privacy Policy · Video Downloader" />
-  <meta property="og:description" content="Privacy Policy for the Video Downloader desktop app by TechUtil, version 2." />
+  <meta property="og:description" content="Privacy Policy for the Video Downloader desktop app by TechUtil, version 3." />
   <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -48,10 +48,10 @@
         <div class="doc-head">
           <span class="eyebrow">Legal</span>
           <h1>Privacy Policy</h1>
-          <div class="doc-meta"><span>Version: 2</span><span>Effective date: 2026-12-07</span></div>
+          <div class="doc-meta"><span>Version: 3</span><span>Effective date: 2026-12-15</span></div>
         </div>
         <div class="prose">
-<p>This Privacy Policy explains what data the Video Downloader application (the &quot;App&quot;) sends to TechUtil (the &quot;Developer&quot;, &quot;we&quot;, &quot;us&quot;), why, and what you can do about it. It is part of the Terms of Use.</p>
+<p>This Privacy Policy explains what data the Video Downloader application and its browser extension (together, the &quot;App&quot;) send to TechUtil (the &quot;Developer&quot;, &quot;we&quot;, &quot;us&quot;), why, and what you can do about it. It is part of the Terms of Use.</p>
 <p><strong>Who is responsible for your data:</strong> TechUtil (Ravi Sahu), 3/503 EastEnd Apartment, Mayur Vihar Phase 1 Extension, New Delhi 110096, India. Contact: <a href="mailto:ravi@techutil.app">ravi@techutil.app</a>.</p>
 <div class="summary">
 <h2 id="summary">1. Summary</h2>
@@ -60,7 +60,7 @@ The App works fully without sending us any usage data or crash reports. Both are
  unless you turn them on**, and only people aged 18 or older can turn them on.
 </li><li>
 The App never sends us, on its own, the addresses of the pages or videos you open,
- video titles, file names, folder paths, your download history, your website sign-ins,
+ video titles, file names, folder paths, your download history, your browser's cookies,
  or the contents of the App's memory. Only what you choose to write or include in
  feedback (section 5) can contain more.
 </li><li>
@@ -75,21 +75,53 @@ Feedback (only from people aged 18 or older) is sent only when you press Send, a
  not linked to your usage
  data.
 </li><li>
+The browser extension sends nothing to us or anyone else: it talks only to the App on
+ your own computer (section 2).
+</li><li>
 We do not sell your data, use it for advertising, or combine it with other data to find
  out who you are.
 </li></ul>
 </div>
 <h2 id="what-stays-on-your-device">2. What stays on your device</h2>
-<p>Your settings, download history, downloaded files and website sign-ins (cookies) are stored only on your device. So is the App's diagnostic log, unless you choose to include its last lines with feedback (section 5). Uninstalling the App does not delete them; you can delete them from the App (History, Settings → Clear site sign-ins) or from your user data folder.</p>
+<p>Your settings, download history and downloaded files are stored only on your device. So is the App's diagnostic log, unless you choose to include its last lines with feedback (section 5). The App keeps no website sign-ins of its own. Uninstalling the App does not delete these; you can delete them from the App (History) or from your user data folder.</p>
 <p>So that deletion works, the App also keeps on your device the usage data IDs it has used (section 3), until it has sent a deletion request for them (section 10).</p>
 <p>Even with everything off, the App connects to the websites you ask it to, to GitHub to update its download tools, and to our website to check for updated Terms and notices (section 6). Those requests carry no data about you beyond normal connection information (section 8).</p>
+<p>### The browser extension</p>
+<p>The extension (for Chrome, Edge, Firefox and Safari) lets you send a video from your browser to the App. It sends nothing to us or to anyone else.</p>
+<ul><li>
+<strong>What it reads:</strong> the addresses of the videos and audio the pages you visit load, and the
+ page title, so it can list them. The list stays in your browser's memory and is cleared
+ when the tab loads or reloads a page.
+</li><li>
+<strong>What it sends, only to the App on the same computer (<code>127.0.0.1</code>):</strong> when you open its
+ popup, the page address and title, your browser's user agent, the addresses of the videos
+ it lists (at most 10) and the cookies of that page and those videos, so the App can check
+ them and download videos that need you to be signed in. When you press <strong>Download</strong>, only
+ which video and which quality you chose. When you connect it to the App, your browser's
+ name. It reads cookies only when you open the popup, for the tab you have open, and the
+ Chrome version does not work on YouTube.
+</li><li>
+<strong>What the App does with it:</strong> it keeps the cookies in memory with the check for 10
+ minutes, and while a video you chose downloads also in a temporary file that is deleted
+ afterwards. It fetches the site's preview picture itself and passes it to the popup.
+</li><li>
+<strong>Finding the App:</strong> when the App isn't answering, the extension asks your browser (native
+ messaging) whether the App is installed and can start it; only &quot;hello&quot; and &quot;open&quot; are sent.
+</li><li>
+<strong>What it stores:</strong> a pairing code and the App's local port, in your browser's extension
+ storage. Removing the extension deletes them; disconnecting the browser in the App makes
+ the code useless.
+</li></ul>
+<p>No accounts, ads, analytics, tracking or remote code in the extension.</p>
 <h2 id="usage-data-only-if-you-turn-it-on">3. Usage data (only if you turn it on)</h2>
 <p>What is sent:</p>
 <ul><li>
 app version, operating system and its version, processor type, and language setting;
 </li><li>
 which features you use (for example analyzing a link, the download option chosen,
- signing in to a site, History);
+ sending a video from the browser extension, History);
+</li><li>
+for the browser extension, your browser's name (Chrome, Edge, Firefox, Safari or other);
 </li><li>
 how analyses and downloads end: success, or the kind of error;
 </li><li>
@@ -107,7 +139,7 @@ a random <strong>usage data ID</strong> created on your device, which links your
 <p>What is never sent: anything in a web address after the domain, subdomains, the domain of sites not on our list, video titles, file names, folder paths, your computer's user name, cookies, or clipboard contents. Your IP address is not part of the data the App sends; our analytics service sees it as part of the connection (section 8), is set to discard it rather than store it, and does not look up your location.</p>
 <p>Why: to learn which features are used, which popular sites fail, and where to spend our time. Legal basis: your consent, which you can withdraw at any time.</p>
 <h2 id="crash-reports-only-if-you-turn-them-on">4. Crash reports (only if you turn them on)</h2>
-<p>When the App crashes or hits an unexpected error, it sends: app version, operating system, the versions of the App's runtime (Electron, Chrome and Node.js), processor type, number of processor cores and amount of memory, the error and where in the App's code it happened, and a short list of the App's recent window and app events (for example &quot;window opened&quot;). Before the report is sent, web addresses are reduced to the domain for sites on our list of popular video sites (Annex) and to <code>other</code> for any other site, and file paths and your computer's user name are removed.</p>
+<p>When the App crashes or hits an unexpected error, it sends: app version, operating system and its version, processor type, the error and where in the App's code it happened, and which part of the App it happened in. Before the report is sent, web addresses are reduced to the domain for sites on our list of popular video sites (Annex) and to <code>other</code> for any other site, and file paths and your computer's user name are removed.</p>
 <p>When part of the App crashes, the report says only which part ended and why. The App never sends crash dumps or any other copy of its memory; dumps it finds are deleted.</p>
 <p>If crash reports are off and the App crashes, the next launch asks you once whether to send a report of that crash only. This does not change your setting. Saying no sends nothing. If you have not confirmed that you are 18 or older, the App does not ask and deletes the information about the crash.</p>
 <p>Why: to find and fix crashes. Legal basis: your consent.</p>
@@ -203,7 +235,7 @@ Audio: soundcloud.com, bandcamp.com, mixcloud.com.
 News and broadcasters: bbc.co.uk, bbc.com, cnn.com, nytimes.com, theguardian.com, reuters.com, aljazeera.com, dw.com, france24.com, nbcnews.com, cbsnews.com, espn.com, ndtv.com, indiatoday.in, aajtak.in, hindustantimes.com, indiatimes.com.
 </li></ul>
         </div>
-        <p class="hash mt48">Plain text: <a href="privacy.md">privacy.md</a> · SHA-256 76741885db07205c257cb1e2eec5702234ddeaa64b5ef9719c6be55c590ae858</p>
+        <p class="hash mt48">Plain text: <a href="privacy.md">privacy.md</a> · SHA-256 44e5fc304620e73cd4e9d921334822576043f6c70bf71bef8b4e40bd21e7e680</p>
       </article>
     </div>
   </main>

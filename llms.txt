@@ -5,13 +5,14 @@
 Key facts:
 
 - Publisher: TechUtil (contact: ravi@techutil.app)
-- Current version: 0.2.4
+- Current version: 0.3.0
 - Platforms: macOS 12 or later (Apple Silicon and Intel), Windows 10 or 11 (64-bit), Linux x64 (AppImage or .deb).
 - Price: free
-- Engine: the open-source yt-dlp, which supports a large number of sites; for other pages the app looks for the video stream itself
+- Engine: the open-source yt-dlp, which supports a large number of sites; for other pages, the browser extension sends the video the page plays
+- Browser extension: Chrome, Edge, Firefox and Safari; lists the videos a page plays (quality, size, preview) and sends the chosen one to the app; talks only to the app on the same computer; the Chrome version ignores YouTube (https://video-downloader.techutil.app/extension/)
 - Output: MP4 (video); AAC (M4A), MP3, Opus or WAV (audio, user's choice, remembered; default AAC on macOS, MP3 on Windows and Linux); file names come from the video title, existing files are never overwritten
 - Not supported: copy-protected (DRM) videos and playlists (one video at a time)
-- Privacy: history, settings and sign-ins stay on the user's computer; usage data and crash reports are off unless an adult user turns them on; page and video addresses are never sent (Privacy Policy: https://video-downloader.techutil.app/privacy/)
+- Privacy: history and settings stay on the user's computer and the app keeps no sign-ins of its own; usage data and crash reports are off unless an adult user turns them on; page and video addresses are never sent (Privacy Policy: https://video-downloader.techutil.app/privacy/)
 - Builds are not yet code-signed, so macOS and Windows show a first-launch warning; the FAQ explains how to open the app
 - Users are responsible for downloading only content they own, have permission for, or that the law allows them to save
 
@@ -21,6 +22,7 @@ Key facts:
 - [Download](https://video-downloader.techutil.app/#download): installers for macOS, Windows and Linux
 - [FAQ](https://video-downloader.techutil.app/#faq): common questions, including the first-launch security warning
 - [Terms of Use](https://video-downloader.techutil.app/terms/): legal terms (plain text: https://video-downloader.techutil.app/terms/terms.md)
+- [Browser extension](https://video-downloader.techutil.app/extension/): add it to Chrome, Edge, Firefox or Safari (privacy: https://video-downloader.techutil.app/extension/privacy/)
 - [Privacy Policy](https://video-downloader.techutil.app/privacy/): what the app sends and only if the user opts in (plain text: https://video-downloader.techutil.app/privacy/privacy.md)
 
 ## Downloads
@@ -35,7 +37,7 @@ The warning appears because this early version isn't signed with an Apple or Mic
 
 ### Which websites does it work with?
 
-Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites, and when a page isn't directly supported it loads the page and looks for the video stream itself. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used.
+Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites. For other pages, play the video in your browser and send it with the browser extension. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used.
 
 ### Can I download anything I like?
 
@@ -43,7 +45,7 @@ Only what you have the right to. You alone are responsible for what you download
 
 ### Why only four options?
 
-Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size and format before you download.
+Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size and format before you download. Need another height? Other formats lists every other one as an MP4.
 
 ### What formats does it save?
 
@@ -59,11 +61,15 @@ To your Downloads folder by default, named after the video. You can choose anoth
 
 ### A video needs me to sign in. What do I do?
 
-Choose Sign in to site. The page opens in the app's own window, where you sign in with your account, under that site's terms. The sign-in is kept separate from your browser, and Clear site sign-ins in Settings removes it.
+Use the browser extension. Open the page in your browser, where you are already signed in, play the video and open the extension: it lists the video, and Download sends it to the app with that site's sign-in. The app keeps no sign-ins of its own. Use only your own account, under the site's terms.
 
 ### Does the app collect my data?
 
 Only if you choose to share it. Usage data and crash reports are off unless you turn them on (you must be 18 or older), and you can change that at any time in Settings → Privacy. The app never sends the addresses of the pages or videos you open, video titles, file names or your history, and feedback is sent only when you press Send. The Privacy Policy lists exactly what is sent.
+
+### Is there a browser extension?
+
+Yes, for Chrome, Edge, Firefox and Safari (https://video-downloader.techutil.app/extension/). It lists the videos the page you are on plays, with their quality, size and a preview, and Download sends the one you pick to the app. It talks only to the app on your computer and sends nothing to us. The Chrome version doesn't work on YouTube; paste YouTube links into the app instead.
 
 ### Is there a Linux version?
 

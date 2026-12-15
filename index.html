@@ -69,7 +69,7 @@
    "description": "Free, private desktop video downloader for Mac, Windows and Linux. Paste a link, pick from four clear choices and save the video as MP4 or the audio as M4A, MP3, Opus or WAV. No account, no tracking.",
    "applicationCategory": "MultimediaApplication",
    "operatingSystem": "macOS 12 or later, Windows 10 or 11 (64-bit), Linux x64 (AppImage, .deb)",
-   "softwareVersion": "0.2.4",
+   "softwareVersion": "0.3.0",
    "url": "https://video-downloader.techutil.app/",
    "downloadUrl": "https://github.com/emailatravi/video-downloader-releases/releases/latest",
    "image": "https://video-downloader.techutil.app/assets/icon-512.png",
@@ -110,7 +110,7 @@
      "name": "Which websites does it work with?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites, and when a page isn't directly supported it loads the page and looks for the video stream itself. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used."
+      "text": "Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites. For other pages, play the video in your browser and send it with the browser extension. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used."
      }
     },
     {
@@ -158,7 +158,7 @@
      "name": "A video needs me to sign in. What do I do?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Choose Sign in to site. The page opens in the app's own window, where you sign in with your account, under that site's terms. The sign-in is kept separate from your browser, and Clear site sign-ins in Settings removes it."
+      "text": "Use the browser extension. Open the page in your browser, where you are already signed in, play the video and open the extension: it lists the video, and Download sends it to the app with that site's sign-in. The app keeps no sign-ins of its own. Use only your own account, under the site's terms."
      }
     },
     {
@@ -175,6 +175,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Only anonymous visit counts. The website uses Cloudflare Web Analytics, which sets no cookies, doesn't fingerprint you and collects no personal data. What the app sends, only if you opt in, is in the Privacy Policy."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a browser extension?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, for Chrome, Edge, Firefox and Safari. It lists the videos the page you are on plays, with their quality, size and a preview, and Download sends the one you pick to the app. It talks only to the app on your computer and sends nothing to us. The Chrome version doesn't work on YouTube; paste YouTube links into the app instead."
      }
     },
     {
@@ -213,7 +221,7 @@
     <section class="hero">
       <div class="wrap">
         <div class="hero-copy">
-          <span class="pill"><b>New</b><span>Version <span data-version>0.2.4</span> for macOS, Windows and Linux</span></span>
+          <span class="pill"><b>New</b><span>Version <span data-version>0.3.0</span> for macOS, Windows and Linux</span></span>
           <h1>Paste a link.<br /><span class="grad">Get the video.</span></h1>
           <p class="lede">Video Downloader finds the video on a web page and gives you four clear choices
             instead of forty confusing ones. Pick one, and it lands in your Downloads folder as a file
@@ -359,12 +367,12 @@
           <article class="feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
             <h3>Private by design</h3>
-            <p>No account, and nothing is shared unless you opt in. Your history, settings and site sign-ins stay on your computer.</p>
+            <p>No account, and nothing is shared unless you opt in. Your history and settings stay on your computer, and the app keeps no sign-ins of its own.</p>
           </article>
           <article class="feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-            <h3>Works on more pages</h3>
-            <p>When a page isn't directly supported, the app loads it and watches for the video stream, the way your browser would.</p>
+            <h3>Any height, as an MP4</h3>
+            <p>Other formats offers every other height the site has, saved as an MP4 that plays on phones and in messaging apps; the app converts it when needed.</p>
           </article>
           <article class="feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
@@ -373,8 +381,8 @@
           </article>
           <article class="feature wide reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></div>
-            <h3>Sign in only when a site asks</h3>
-            <p>If a video needs an account, open the page in the app's own window and sign in there, under the site's rules. The sign-in stays in the app, separate from your browser, and you can clear it any time in Settings.</p>
+            <h3>Send videos from your browser</h3>
+            <p>The <a href="extension/index.html">browser extension</a> for Chrome, Edge, Firefox and Safari lists the videos a page plays, with quality, size and a preview. Press Download and the app saves it, even when the video needs you to be signed in to the site.</p>
           </article>
         </div>
       </div>
@@ -401,7 +409,7 @@
         <div class="section-head center reveal">
           <span class="eyebrow">Download</span>
           <h2>Get Video Downloader</h2>
-          <p>Version <span data-version>0.2.4</span><span data-date></span>. By downloading, you agree to the <a href="terms/index.html">Terms of Use</a>.</p>
+          <p>Version <span data-version>0.3.0</span><span data-date></span>. By downloading, you agree to the <a href="terms/index.html">Terms of Use</a>.</p>
         </div>
 
         <div class="dl-grid">
@@ -484,7 +492,7 @@
               <p>Each release lists the SHA-256 checksum of every file in <code>SHA256SUMS.txt</code>. From version 0.2.4 on, that list is signed with our release key, so you can check that it came from us and wasn't changed.</p>
               <ol>
                 <li>Download the installer, <code>SHA256SUMS.txt</code> and <code>SHA256SUMS.txt.asc</code> from the release, and our <a href="release-key.asc">release key</a>.</li>
-                <li>With GnuPG installed: <code>gpg --import release-key.asc</code>, then <code>gpg --verify Video-Downloader-0.2.4-SHA256SUMS.txt.asc</code>. It should say “Good signature from Video Downloader Releases (TechUtil)”.</li>
+                <li>With GnuPG installed: <code>gpg --import release-key.asc</code>, then <code>gpg --verify Video-Downloader-0.3.0-SHA256SUMS.txt.asc</code>. It should say “Good signature from Video Downloader Releases (TechUtil)”.</li>
                 <li>Check the key's fingerprint is <code>6B7D 1BCB FCEC D297 8AED  F981 D900 5AAF 5E28 F312</code>.</li>
                 <li>Check your file: <code>shasum -a 256 &lt;file&gt;</code> on macOS or Linux, <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, and compare it with its line in <code>SHA256SUMS.txt</code>.</li>
               </ol>
@@ -492,7 +500,7 @@
           </details>
           <details>
             <summary>Which websites does it work with?</summary>
-            <div class="a"><p>Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites, and when a page isn't directly supported it loads the page and looks for the video stream itself. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used.</p></div>
+            <div class="a"><p>Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites. For other pages, play the video in your browser and send it with the <a href="extension/index.html">browser extension</a>. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used.</p></div>
           </details>
           <details>
             <summary>Can I download anything I like?</summary>
@@ -500,7 +508,7 @@
           </details>
           <details>
             <summary>Why only four options?</summary>
-            <div class="a"><p>Because that's all most people need. You get <strong>Best</strong> (the highest quality your screen can show), <strong>Smaller</strong> (one step down), <strong>Data saver</strong> (usually 480p) and <strong>Audio only</strong>. Each shows its estimated size and format before you download.</p></div>
+            <div class="a"><p>Because that's all most people need. You get <strong>Best</strong> (the highest quality your screen can show), <strong>Smaller</strong> (one step down), <strong>Data saver</strong> (usually 480p) and <strong>Audio only</strong>. Each shows its estimated size and format before you download. Need another height? <strong>Other formats</strong> lists every other one as an MP4.</p></div>
           </details>
           <details>
             <summary>What formats does it save?</summary>
@@ -516,7 +524,7 @@
           </details>
           <details>
             <summary>A video needs me to sign in. What do I do?</summary>
-            <div class="a"><p>Choose <strong>Sign in to site</strong>. The page opens in the app's own window, where you sign in with your account, under that site's terms. The sign-in is kept separate from your browser, and <strong>Clear site sign-ins</strong> in Settings removes it.</p></div>
+            <div class="a"><p>Use the <a href="extension/index.html">browser extension</a>. Open the page in your browser, where you are already signed in, play the video and open the extension: it lists the video, and <strong>Download</strong> sends it to the app with that site's sign-in. The app keeps no sign-ins of its own. Use only your own account, under the site's terms.</p></div>
           </details>
           <details>
             <summary>Does the app collect my data?</summary>
@@ -525,6 +533,10 @@
           <details>
             <summary>Does this website track me?</summary>
             <div class="a"><p>Only anonymous visit counts. The website uses Cloudflare Web Analytics, which sets no cookies, doesn't fingerprint you and collects no personal data. What the app sends, only if you opt in, is in the <a href="privacy/index.html">Privacy Policy</a>.</p></div>
+          </details>
+          <details>
+            <summary>Is there a browser extension?</summary>
+            <div class="a"><p>Yes, for Chrome, Edge, Firefox and Safari: see <a href="extension/index.html">the extension page</a>. It lists the videos the page you are on plays, with their quality, size and a preview, and <strong>Download</strong> sends the one you pick to the app. It talks only to the app on your computer and sends nothing to us (<a href="extension/privacy/index.html">extension privacy</a>). The Chrome version doesn't work on YouTube; paste YouTube links into the app instead.</p></div>
           </details>
           <details>
             <summary>Is there a Linux version?</summary>
