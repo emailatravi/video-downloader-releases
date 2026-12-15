@@ -1,7 +1,13 @@
 {
   "addons": {
     "video-downloader@techutil.app": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.3.1",
+          "update_link": "https://video-downloader.techutil.app/extension/firefox/video-downloader-0.3.1.xpi",
+          "update_hash": "sha256:a534419e35ab8c8bcb6fb6be1599ce63251c1beab96634153cbe9d2fed3d6842"
+        }
+      ]
     }
   }
 }

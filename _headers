@@ -23,6 +23,8 @@
 /extension/firefox/updates.json
   Content-Type: application/json
   Cache-Control: public, max-age=300
+/extension/firefox/*.xpi
+  Content-Type: application/x-xpinstall
 
 # Not part of the website.
 /scripts/*
