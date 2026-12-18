@@ -9,7 +9,7 @@ extension (together, the "App") send to TechUtil (the "Developer", "we", "us"), 
 is part of the Terms of Use.
 
 **Who is responsible for your data:** TechUtil (Ravi Sahu), 3/503 EastEnd Apartment, Mayur Vihar Phase 1 Extension, New Delhi 110096, India.
-Contact: ravi@techutil.app.
+Contact: video.downloader@techutil.app.
 
 ## 1. Summary
 
@@ -179,7 +179,7 @@ Where the data is and who can see it:
   purposes in this policy.
 
 You can ask for a copy of these safeguards (with commercial details removed) at
-ravi@techutil.app.
+video.downloader@techutil.app.
 
 ## 8. Connection information
 
@@ -215,14 +215,14 @@ tell you and the authorities as the law requires.
   IDs and the record our analytics service keeps for each ID. If the request cannot be
   sent (for example, offline), the App keeps the IDs, tries again at each launch, and the
   button stays so you can try again yourself. To delete a crash report or feedback, write to
-  ravi@techutil.app (for feedback, from the email address you used, or describe the
+  video.downloader@techutil.app (for feedback, from the email address you used, or describe the
   message).
 - Depending on where you live, you may have the right to: be told what data we hold
   about you and get a copy; have it corrected, completed, updated or deleted; restrict
   or object to its use; receive it in a portable format; withdraw your consent at any
   time (this does not affect what was done before); and, under Indian law, nominate
   another person to exercise your rights if you die or become unable to.
-- Write to ravi@techutil.app for any of these, or with a complaint (grievance). We reply
+- Write to video.downloader@techutil.app for any of these, or with a complaint (grievance). We reply
   within 30 days. If you are not satisfied, you may complain to the Data Protection Board
   of India, or, in the European Union or the United Kingdom, to your data protection
   authority.
@@ -254,7 +254,7 @@ on.
 
 ## 14. Contact
 
-TechUtil, ravi@techutil.app (also the contact for data protection requests and
+TechUtil, video.downloader@techutil.app (also the contact for data protection requests and
 grievances).
 
 ## Annex: popular video sites

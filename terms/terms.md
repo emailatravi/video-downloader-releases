@@ -118,7 +118,7 @@ You must not use the App to:
 
 The Developer does not store or host content and cannot remove content from any website
 or from a user's device. Copyright complaints about content should go to the website
-that hosts it. Questions about the App itself can be sent to ravi@techutil.app.
+that hosts it. Questions about the App itself can be sent to video.downloader@techutil.app.
 
 ## 8. Third-party software
 
@@ -219,7 +219,7 @@ continue to apply after that.
 These Terms are governed by the laws of the Republic of India, without regard to its
 conflict-of-laws rules.
 
-1. **Talk to us first.** Before starting any claim, write to ravi@techutil.app describing
+1. **Talk to us first.** Before starting any claim, write to video.downloader@techutil.app describing
    the problem. If it is not resolved within 30 days, either side may continue.
 2. **Arbitration.** Any dispute arising from or related to these Terms or the App is
    finally resolved by arbitration under the Arbitration and Conciliation Act, 1996, by a
@@ -251,4 +251,4 @@ law, including the right to bring a claim in the courts or consumer forum where 
 ## 17. Contact
 
 TechUtil (Ravi Sahu), 3/503 EastEnd Apartment, Mayur Vihar Phase 1 Extension, New Delhi 110096, India.
-ravi@techutil.app
+video.downloader@techutil.app
