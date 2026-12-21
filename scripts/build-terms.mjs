@@ -129,7 +129,7 @@ const page = `<!doctype html>
         <a href="../terms/index.html"${dir === 'terms' ? ' aria-current="page"' : ''}>Terms</a>
         <a href="../privacy/index.html"${dir === 'privacy' ? ' aria-current="page"' : ''}>Privacy</a>
       </nav>
-      <a class="btn btn-primary btn-sm" href="../index.html#download">Download</a>
+      <a class="btn btn-primary btn-sm" href="../index.html#download">Get the extension</a>
     </div>
   </header>
   <main id="main" class="doc">
@@ -144,6 +144,7 @@ const page = `<!doctype html>
           <h1>${esc(title.replace(/^Video Downloader:\s*/, ''))}</h1>
           <div class="doc-meta">${metaHtml}${draft ? '<span>Draft</span>' : ''}</div>
         </div>
+        <div class="callout"><p><strong>For the retired desktop app</strong> and the 0.3.x extension that worked with it. Using the extension 0.4.0 or later? Read its <a href="../extension/${dir}/index.html">${docTitle}</a>.</p></div>
         <div class="prose">
 ${html}
         </div>
@@ -155,7 +156,7 @@ ${html}
     <div class="wrap">
       <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
       <nav aria-label="Footer">
-        <a href="../index.html#download">Download</a>
+        <a href="../index.html#download">Get the extension</a>
         <a href="../index.html#faq">FAQ</a>
         <a href="../terms/index.html">Terms of Use</a>
         <a href="../privacy/index.html">Privacy Policy</a>

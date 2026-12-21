@@ -12,6 +12,14 @@ the Firefox `.xpi` with `extension/firefox/updates.json`, and the retired deskto
 (attached to [Releases](https://github.com/emailatravi/video-downloader-releases/releases); v0.3.0 was
 the last). The source code is not here.
 
+## The home page
+
+When a store approves the extension, replace the browser's "Coming soon" text in `index.html` (its
+`data-browser` card) with `<a class="btn btn-primary" href="<store address>">Add to <browser></a>`: `assets/site.js`
+then points the main button there for that browser. Also update the note under the main button, `extension/index.html` and
+`llms.txt`. The pictures of the popup are HTML drawn after `extension/src/popup.css` in the source
+repo: change them when the popup's design changes.
+
 ## Notices to desktop-app users
 
 The desktop app (v0.2.x, v0.3.0) reads `config.json` at launch and once a day:

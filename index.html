@@ -206,56 +206,46 @@
     <section class="hero">
       <div class="wrap">
         <div class="hero-copy">
-          <span class="pill"><b>New</b><span>Now a browser extension for Chrome, Edge, Firefox and Safari</span></span>
+          <span class="pill"><b>Free</b><span>No account needed</span></span>
           <h1>Play a video.<br /><span class="grad">Download it.</span></h1>
           <p class="lede">Video Downloader finds the videos on the page you're watching and gives you four
             clear choices instead of forty confusing ones. Pick one, and it downloads right in your
             browser.</p>
           <div class="cta-row">
-            <a class="btn btn-primary btn-lg" href="#download">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-              <span>Get the extension</span>
+              <span data-get-label>Get the extension</span>
             </a>
             <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
           </div>
-          <p class="cta-note">Chrome · Edge · Firefox · Safari (macOS) · Free</p>
+          <p class="cta-note" data-get-note>Available now for Firefox. Chrome, Edge and Safari are coming soon.</p>
         </div>
 
         <div class="stage" id="stage" aria-hidden="true">
-          <div class="window">
-            <div class="titlebar"><div class="dots"><i></i><i></i><i></i></div></div>
-            <div class="app">
-              <div class="app-head">
-                <img src="assets/logo.svg" alt="" width="28" height="28" />
-                <strong>Video Downloader</strong>
+          <div class="browser">
+            <div class="toolbar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg>
+              <span class="address">lakesidefilms.example/sunrise</span>
+              <span class="ext-icon"><img src="assets/logo.svg" alt="" /><b>1</b></span>
+            </div>
+            <div class="site">
+              <p class="site-name">Lakeside Films</p>
+              <div class="player"><img src="assets/scene.svg" alt="" /><i></i></div>
+              <p class="site-title">Sunrise over the lake</p>
+              <p class="site-text">A quiet morning by the water, filmed as the sun comes up behind the hills.</p>
+            </div>
+            <div class="pop">
+              <div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>Video Downloader</b><span class="p-btn">Settings</span></div>
+              <div class="p-item">
+                <div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p Best · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div>
               </div>
-              <div class="app-main">
-                <div class="app-left">
-                  <div class="m-label">On this page</div>
-                  <div class="video">
-                    <div class="thumb"><em>12:47</em></div>
-                    <div>
-                      <h4>Mountain timelapse: sunrise over the ridge in 4K</h4>
-                      <p><i class="src"></i>example.com</p>
-                    </div>
-                  </div>
-                  <div class="m-h">Download option</div>
-                  <div class="opts">
-                    <div class="opt"><div class="o-top"><b>1080p</b><small>Best</small></div><span class="o-size">~84 MB</span><span class="o-btn primary">Download</span></div>
-                    <div class="opt"><div class="o-top"><b>720p</b><small>Smaller</small></div><span class="o-size">~41 MB</span><span class="o-btn">Download</span></div>
-                    <div class="opt"><div class="o-top"><b>480p</b><small>Data saver</small></div><span class="o-size">~22 MB</span><span class="o-btn">Download</span></div>
-                    <div class="opt"><div class="o-top"><b>Audio only</b></div><span class="o-size">~6 MB</span><span class="o-btn">Download</span></div>
-                  </div>
-                </div>
-                <div class="queue">
-                  <div class="q-head"><b>Downloads</b><span class="count">2</span></div>
-                  <div class="qi">
-                    <div class="row"><i class="qt t1"></i><div class="qm"><div class="t-row"><span class="t">Mountain timelapse — 1080p</span><span class="tag dl">Downloading</span></div><div class="p-row"><div class="bar"><i></i></div><span class="pct">64%</span></div></div></div>
-                  </div>
-                  <div class="qi">
-                    <div class="row"><i class="qt t3"></i><div class="qm"><div class="t-row"><span class="t">Ocean waves — Audio only</span><span class="tag done">Done</span></div><div class="p-row"><div class="bar full"><i></i></div><span class="pct">100%</span></div></div></div>
-                  </div>
-                </div>
+              <div class="pop-sub"><b>Downloads</b></div>
+              <div class="p-item">
+                <div class="p-text"><b>Evening on the pier</b><small>Downloading 64% · 26.4 MB</small></div>
+                <div class="p-progress"></div>
+                <div class="p-row"><span class="p-btn">Cancel</span></div>
               </div>
             </div>
           </div>
@@ -359,9 +349,27 @@
           <h2>Three steps. <span class="grad">About ten seconds.</span></h2>
         </div>
         <div class="steps">
-          <div class="step reveal"><h3>Play the video</h3><p>Open the page and play the video. The extension's badge shows how many videos it found.</p></div>
-          <div class="step reveal"><h3>Pick one of four</h3><p>Open the extension, see each video with its preview, and choose Best, Smaller, Data saver or Audio only.</p></div>
-          <div class="step reveal"><h3>Watch it anywhere</h3><p>Press Download. The file lands in your browser's download folder, named after the video.</p></div>
+          <div class="step reveal"><h3>Play the video</h3><p>Open the page and play the video. The extension's badge shows how many videos it found.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="assets/logo.svg" alt="" /><b>1</b></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Pick one of four</h3><p>Open the extension, see each video with its preview, and choose Best, Smaller, Data saver or Audio only.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p Best · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Watch it anywhere</h3><p>Press Download. The file lands in your browser's download folder, named after the video.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>Sunrise over the lake</b><small>Done · 84.0 MB</small></div></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -376,31 +384,25 @@
         </div>
 
         <div class="dl-grid four">
-          <article class="platform reveal">
-            <header><div><h3>Chrome</h3><p class="req">Also Brave, Opera, Vivaldi</p></div></header>
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Also Brave, Opera, Vivaldi</p></div><span class="here">Your browser</span></header>
             <div class="btns"><span class="soon">Coming soon to the Chrome Web Store. The Chrome version doesn't work on YouTube.</span></div>
           </article>
-          <article class="platform reveal">
-            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div></header>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">Your browser</span></header>
             <div class="btns"><span class="soon">Coming soon to Edge Add-ons.</span></div>
           </article>
-          <article class="platform reveal">
-            <header><div><h3>Firefox</h3><p class="req">Firefox 128 or later, desktop</p></div></header>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 or later, desktop</p></div><span class="here">Your browser</span></header>
             <div class="btns"><a class="btn btn-primary" href="extension/firefox/video-downloader-0.4.0.xpi">Add to Firefox</a></div>
           </article>
-          <article class="platform reveal">
-            <header><div><h3>Safari</h3><p class="req">macOS 12 or later</p></div></header>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 or later</p></div><span class="here">Your browser</span></header>
             <div class="btns"><span class="soon">Coming soon, inside a small Mac app.</span></div>
           </article>
         </div>
 
-        <div class="callout reveal" id="desktop-app">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-          <p><strong>The desktop app is retired (December 2026).</strong> Version 0.3.0 for macOS, Windows and
-            Linux keeps working but gets no more updates. Its installers stay on
-            <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub releases</a>, and its
-            <a href="terms/index.html">Terms of Use</a> and <a href="privacy/index.html">Privacy Policy</a> stay here.</p>
-        </div>
+        <p class="retired" id="desktop-app">Looking for the desktop app? It was retired in December 2026: <a href="#faq-desktop-app">what that means</a>.</p>
       </div>
     </section>
 
@@ -484,7 +486,7 @@
         <a href="#faq">FAQ</a>
         <a href="extension/terms/index.html">Terms of Use</a>
         <a href="extension/privacy/index.html">Privacy</a>
-        <a href="#desktop-app">Desktop app (retired)</a>
+        <a href="#faq-desktop-app">Desktop app (retired)</a>
         <a href="mailto:video.downloader@techutil.app">Contact</a>
       </nav>
       <p class="fine">© <span data-year>2026</span> TechUtil. Video Downloader is made by TechUtil. Not affiliated with any website. Site names are trademarks of their owners.

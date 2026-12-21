@@ -5,6 +5,29 @@
   // ---- Year ----
   document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()))
 
+  // ---- The visitor's browser: its card is marked, and the main button installs directly ----
+  // Whether a browser's version is out is said once, by its card: a link there means it is.
+  const ua = navigator.userAgent
+  const browser = /Mobi|Android|iPhone|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? undefined
+    : /Edg\//.test(ua) ? 'edge' : /Firefox\//.test(ua) ? 'firefox' : /Chrome\//.test(ua) ? 'chrome' : /Safari\//.test(ua) ? 'safari' : undefined
+  const cards = [...document.querySelectorAll('[data-browser]')]
+  const card = cards.find((c) => c.dataset.browser === browser)
+  const get = document.querySelector('[data-get]')
+  if (card && get) {
+    card.classList.add('current')
+    const nameOf = (c) => c.querySelector('h3').textContent
+    const link = card.querySelector('a.btn')
+    const note = document.querySelector('[data-get-note]')
+    if (link) {
+      get.href = link.href
+      document.querySelector('[data-get-label]').textContent = link.textContent
+      note.textContent = `${card.querySelector('.req').textContent} · Free`
+    } else {
+      const ready = cards.filter((c) => c.querySelector('a.btn')).map(nameOf)
+      note.textContent = `Coming soon for ${nameOf(card)}.${ready.length ? ` Available now for ${ready.join(' and ')}.` : ''}`
+    }
+  }
+
   // ---- Nav border on scroll ----
   const nav = document.querySelector('.nav')
   const onScroll = () => nav && nav.classList.toggle('scrolled', scrollY > 8)
@@ -31,7 +54,7 @@
     items.forEach((el) => io.observe(el))
   }
 
-  // ---- Hero window tilts up into place ----
+  // ---- Hero picture tilts up into place ----
   const stage = document.getElementById('stage')
   if (stage) requestAnimationFrame(() => setTimeout(() => stage.classList.add('in'), reduce ? 0 : 250))
 
@@ -43,17 +66,4 @@
       el.style.setProperty('--my', `${e.clientY - r.top}px`)
     })
   })
-
-  // ---- Typing effect in the mock URL field ----
-  const typed = document.getElementById('typed')
-  if (typed && !reduce) {
-    const full = typed.textContent
-    let i = 0
-    typed.textContent = ''
-    const tick = () => {
-      typed.textContent = full.slice(0, ++i)
-      if (i < full.length) setTimeout(tick, 28 + Math.random() * 40)
-    }
-    setTimeout(tick, 700)
-  }
 })()
