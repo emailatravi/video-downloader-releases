@@ -6,7 +6,7 @@ Key facts:
 
 - Publisher: TechUtil (contact: video.downloader@techutil.app)
 - Current version: 0.4.0
-- Browsers: Chrome and other Chromium browsers (Brave, Opera, Vivaldi; Chrome Web Store, coming soon), Microsoft Edge (Edge Add-ons, coming soon), Firefox 128 or later on the desktop (signed .xpi from the website), Safari on macOS 12 or later (inside a small Mac app named Video Downloader, coming soon)
+- Browsers: Chrome and other Chromium browsers (Brave, Opera, Vivaldi; Chrome Web Store, coming soon), Microsoft Edge ([Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa)), Firefox 128 or later on the desktop (signed .xpi from the website), Safari on macOS 12 or later (inside a small Mac app named Video Downloader, coming soon)
 - Price: free
 - Finds: video and audio files, HLS and DASH streams, videos in frames, YouTube (not in the Chrome Web Store version, a store rule), Facebook and Instagram reels, Kick and Twitch live streams; ads and short clips are left out
 - Options: Best (the highest quality the screen can show), Smaller, Data saver (usually 480p), Audio only, each with its estimated size
