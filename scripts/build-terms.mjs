@@ -16,6 +16,7 @@ import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { esc, renderLegal } from './legal-markdown.mjs'
 
 const BASE = 'https://video-downloader.techutil.app'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -83,86 +84,8 @@ const sha256 = createHash('sha256').update(text, 'utf8').digest('hex')
 mkdirSync(join(root, dir), { recursive: true })
 writeFileSync(join(root, dir, file), text)
 
-// ---- Minimal Markdown to HTML (headings, paragraphs, nested lists, bold) ----
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
-const inline = (s) =>
-  esc(s)
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-    .replace(/`([^`]+)`/g, '<code>$1</code>')
-    .replace(/(https:\/\/[^\s<)]+[^\s<).,])/g, '<a href="$1">$1</a>')
-    .replace(/\b([a-z0-9._-]+@[a-z0-9-]+\.[a-z.]*[a-z])\b/gi, '<a href="mailto:$1">$1</a>')
-const slug = (s) => s.toLowerCase().replace(/^\d+\.\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
-
-const lines = text.split('\n')
-let title = docTitle
-const toc = []
-const out = []
-const meta = []
-let para = []
-const stack = [] // { type: 'ul'|'ol', indent }
-
-const flushPara = () => {
-  if (para.length) out.push(`<p>${inline(para.join(' '))}</p>`)
-  para = []
-}
-const closeLists = (toIndent = -1) => {
-  while (stack.length && stack.at(-1).indent > toIndent) {
-    out.push(`</li></${stack.pop().type}>`)
-  }
-}
-let inSummary = false
-
-for (const raw of lines) {
-  const line = raw.replace(/\s+$/, '')
-  const li = line.match(/^(\s*)(-|\d+\.)\s+(.*)$/)
-  if (/^# /.test(line)) {
-    title = line.slice(2).trim()
-    continue
-  }
-  const m = line.match(/^\*\*(Version|Effective date|Latest version):\*\*\s*(.*)$/)
-  if (m) {
-    meta.push([m[1], m[2]])
-    continue
-  }
-  if (/^## /.test(line)) {
-    flushPara()
-    closeLists()
-    if (inSummary) out.push('</div>'), (inSummary = false)
-    const h = line.slice(3).trim()
-    const id = slug(h)
-    toc.push([id, h])
-    if (/summary/i.test(h)) out.push('<div class="summary">'), (inSummary = true)
-    out.push(`<h2 id="${id}">${inline(h)}</h2>`)
-    continue
-  }
-  if (li) {
-    flushPara()
-    const indent = li[1].length
-    const type = li[2] === '-' ? 'ul' : 'ol'
-    if (!stack.length || indent > stack.at(-1).indent) {
-      out.push(`<${type}><li>`)
-      stack.push({ type, indent })
-    } else {
-      closeLists(indent)
-      out.push('</li><li>')
-    }
-    out.push(inline(li[3]))
-    continue
-  }
-  if (!line.trim()) {
-    flushPara()
-    continue
-  }
-  if (stack.length && /^\s+/.test(line)) {
-    out.push(' ' + inline(line.trim())) // continuation of a list item
-    continue
-  }
-  closeLists()
-  para.push(line.trim())
-}
-flushPara()
-closeLists()
-if (inSummary) out.push('</div>')
+const { title: heading, meta, toc, html } = renderLegal(text)
+const title = heading || docTitle
 
 const metaHtml = meta
   .filter(([k]) => k !== 'Latest version')
@@ -222,7 +145,7 @@ const page = `<!doctype html>
           <div class="doc-meta">${metaHtml}${draft ? '<span>Draft</span>' : ''}</div>
         </div>
         <div class="prose">
-${out.join('\n')}
+${html}
         </div>
         <p class="hash mt48">Plain text: <a href="${file}">${file}</a> · SHA-256 ${sha256}</p>
       </article>

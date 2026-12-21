@@ -1124,6 +1124,13 @@ h2 {
   gap: 16px;
   margin-top: 56px;
 }
+.dl-grid.four {
+  grid-template-columns: repeat(4, 1fr);
+}
+.platform .soon {
+  color: var(--muted);
+  font-size: 14px;
+}
 .platform {
   display: flex;
   flex-direction: column;
@@ -1465,7 +1472,8 @@ footer a {
     position: static;
   }
   .grid,
-  .dl-grid {
+  .dl-grid,
+  .dl-grid.four {
     grid-template-columns: 1fr 1fr;
   }
   .doc-grid {
@@ -1504,6 +1512,7 @@ footer a {
   }
   .grid,
   .dl-grid,
+  .dl-grid.four,
   .steps {
     grid-template-columns: 1fr;
   }
@@ -1533,6 +1542,34 @@ footer a {
   }
   section {
     padding: 84px 0;
+  }
+}
+
+/* Phones: the header shows the logo without its text (still read by screen readers), so the links
+   and the button fit; the narrowest phones drop the button (it is also in the page and footer). */
+@media (max-width: 560px) {
+  .nav .wrap {
+    gap: 12px;
+  }
+  .nav .brand:has(+ .nav-links) {
+    gap: 0;
+    font-size: 0;
+  }
+  .nav .brand img {
+    flex: none;
+  }
+  .nav-links {
+    gap: 12px;
+  }
+  .nav .btn {
+    padding-inline: 10px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 374px) {
+  .nav .btn {
+    display: none;
   }
 }
 

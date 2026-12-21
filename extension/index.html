@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Browser extension · Video Downloader</title>
-  <meta name="description" content="The Video Downloader browser extension for Chrome, Edge, Firefox and Safari: send a video from the page to the app." />
+  <meta name="description" content="The Video Downloader browser extension for Chrome, Edge, Firefox and Safari: it finds the videos on the page and downloads the one you pick, by itself." />
   <meta name="color-scheme" content="dark light" />
   <link rel="canonical" href="https://video-downloader.techutil.app/extension/" />
   <meta name="robots" content="index, follow" />
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Video Downloader by TechUtil" />
   <meta property="og:url" content="https://video-downloader.techutil.app/extension/" />
   <meta property="og:title" content="Browser extension · Video Downloader" />
-  <meta property="og:description" content="The Video Downloader browser extension for Chrome, Edge, Firefox and Safari: send a video from the page to the app." />
+  <meta property="og:description" content="The Video Downloader browser extension for Chrome, Edge, Firefox and Safari: it finds the videos on the page and downloads the one you pick, by itself." />
   <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -32,17 +32,17 @@
         <a class="wide-only" href="../index.html#features">Features</a>
         <a class="wide-only" href="../index.html#how">How it works</a>
         <a href="../index.html#faq">FAQ</a>
-        <a href="../terms/index.html">Terms</a>
-        <a href="../privacy/index.html">Privacy</a>
+        <a href="privacy/index.html">Privacy</a>
+        <a href="terms/index.html">Terms</a>
       </nav>
-      <a class="btn btn-primary btn-sm" href="../index.html#download">Download</a>
+      <a class="btn btn-primary btn-sm" href="../index.html#download">Get the extension</a>
     </div>
   </header>
   <main id="main" class="doc">
     <div class="wrap doc-grid">
       <aside class="toc" aria-label="On this page">
         <b>On this page</b>
-        <ol><li><a href="#chrome">Chrome</a></li><li><a href="#edge">Edge</a></li><li><a href="#firefox">Firefox</a></li><li><a href="#safari">Safari</a></li><li><a href="#connect">Connecting</a></li></ol>
+        <ol><li><a href="#chrome">Chrome</a></li><li><a href="#edge">Edge</a></li><li><a href="#firefox">Firefox</a></li><li><a href="#safari">Safari</a></li><li><a href="#using">Using it</a></li><li><a href="#desktop-app">The desktop app</a></li></ol>
       </aside>
       <article>
         <div class="doc-head">
@@ -51,17 +51,19 @@
           <div class="doc-meta"><span>Chrome · Edge · Firefox · Safari</span></div>
         </div>
         <div class="prose">
-<p>The Video Downloader extension lists the videos a page plays and sends the one you pick to the <a href="../index.html">Video Downloader app</a> on your computer, which downloads it. It needs the app, and it talks only to the app on the same computer: nothing goes to us. Details: <a href="privacy/index.html">extension privacy</a>.</p>
+<p>The Video Downloader extension finds the videos the page you're on plays, lists them with a short choice of qualities and a preview, and downloads the one you pick, by itself, into your browser's download folder. It needs no other app. It works fully with every data choice off; usage data and error reports are sent only if you turn them on. Details: <a href="privacy/index.html">extension privacy</a>.</p>
 <h2 id="chrome">Chrome, Brave and other Chromium browsers</h2>
-<p>Coming to the Chrome Web Store. The Chrome version doesn't work on YouTube (a Chrome Web Store rule); copy a YouTube link and paste it into the app instead.</p>
+<p>Coming soon to the Chrome Web Store. The Chrome version doesn't work on YouTube (a Chrome Web Store rule); the Edge, Firefox and Safari versions do.</p>
 <h2 id="edge">Microsoft Edge</h2>
-<p><a href="https://microsoftedge.microsoft.com/addons/detail/bofnhgieljobiihclbmogdcodbihmmba">Get it from Edge Add-ons</a> (free). Edge keeps the extension up to date by itself.</p>
+<p>Coming soon to Edge Add-ons.</p>
 <h2 id="firefox">Firefox</h2>
-<p><a href="firefox/video-downloader-0.3.1.xpi">Add to Firefox</a> (version 0.3.1, signed by Mozilla; Firefox 128 or newer on the desktop). Firefox asks you to confirm, then keeps the extension up to date by itself.</p>
+<p>Coming soon: version 0.4.0 is with Mozilla for signing. It needs Firefox 128 or newer on the desktop, and then keeps itself up to date. If you have version 0.3.1, remove it before you install 0.4.0 (Add-ons and themes, <b>Extensions</b>): it doesn't update by itself.</p>
 <h2 id="safari">Safari (macOS)</h2>
-<p>Already inside the macOS app. In the app, open <b>Settings → Browsers</b> and press <b>Turn on in Safari</b>.</p>
-<h2 id="connect">Connecting the browser</h2>
-<p>After adding the extension, open the app's <b>Settings → Browsers</b>, press <b>Connect to Video Downloader</b> in the extension, and allow the connection in the app. The app shows the same code as the extension.</p>
+<p>Coming soon. Safari extensions come inside a Mac app, so the Safari version is a small app named Video Downloader (macOS 12 or later): open it once, turn the extension on in Safari's settings, and it saves your downloads into your Downloads folder.</p>
+<h2 id="using">Using it</h2>
+<p>Play a video. The extension's badge shows how many videos it found. Open the extension, choose <b>Best</b>, <b>Smaller</b>, <b>Data saver</b> or <b>Audio only</b>, and press <b>Download</b>. Downloads keep going when you close the popup. On first install a welcome page asks you to agree to the <a href="terms/index.html">Terms of Use</a> (the extension does nothing until you do) and about the optional data choices; you can change them anytime in the popup's <b>Settings</b>.</p>
+<h2 id="desktop-app">The desktop app</h2>
+<p>The Video Downloader desktop app is retired (December 2026). Version 0.3.0 keeps working but gets no more updates; its installers stay on <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub releases</a>, with its <a href="../terms/index.html">Terms of Use</a> and <a href="../privacy/index.html">Privacy Policy</a>. The extension no longer connects to it.</p>
         </div>
       </article>
     </div>
@@ -70,13 +72,14 @@
     <div class="wrap">
       <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
       <nav aria-label="Footer">
-        <a href="../index.html#download">Download</a>
+        <a href="../index.html#download">Get the extension</a>
         <a href="../index.html#faq">FAQ</a>
-        <a href="../terms/index.html">Terms of Use</a>
-        <a href="../privacy/index.html">Privacy Policy</a>
+        <a href="terms/index.html">Terms of Use</a>
+        <a href="privacy/index.html">Privacy</a>
+        <a href="../index.html#desktop-app">Desktop app (retired)</a>
         <a href="mailto:video.downloader@techutil.app">Contact</a>
       </nav>
-      <p class="fine">© 2026 TechUtil. This website counts visits with Cloudflare Web Analytics, which uses no cookies and collects no personal data. The app sends usage data and crash reports only if you opt in; see the <a href="../privacy/index.html">Privacy Policy</a>.</p>
+      <p class="fine">© 2026 TechUtil. This website counts visits with Cloudflare Web Analytics, which uses no cookies and collects no personal data. The extension sends usage data and error reports only if you opt in; see its <a href="privacy/index.html">privacy page</a>.</p>
     </div>
   </footer>
 </body>

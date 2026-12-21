@@ -1,7 +1,7 @@
 {
   "name": "Video Downloader",
   "short_name": "Video Downloader",
-  "description": "Free, private desktop video downloader for Mac and Windows.",
+  "description": "Free, private browser extension that downloads the videos on the page.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#07080b",

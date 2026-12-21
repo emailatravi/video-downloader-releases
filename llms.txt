@@ -1,84 +1,62 @@
 # Video Downloader
 
-> Video Downloader is a free, private desktop app for macOS, Windows and Linux by TechUtil. You paste a link to a web page, it finds the video, and it offers four clear choices (Best, Smaller, Data saver, Audio only). Video is saved as MP4, and audio as AAC (M4A), MP3, Opus or WAV, to the Downloads folder. No account; usage data and crash reports are sent only if the user opts in.
+> Video Downloader is a free, private browser extension for Chrome, Edge, Firefox and Safari by TechUtil. It finds the videos the page you are on plays, lists them with a preview and four clear choices (Best, Smaller, Data saver, Audio only), and downloads the one you pick inside the browser, into the browser's download folder. No account; usage data and error reports are sent only if an adult user opts in. The former desktop app is retired.
 
 Key facts:
 
 - Publisher: TechUtil (contact: video.downloader@techutil.app)
-- Current version: 0.3.0
-- Platforms: macOS 12 or later (Apple Silicon and Intel), Windows 10 or 11 (64-bit), Linux x64 (AppImage or .deb).
+- Current version: 0.4.0
+- Browsers: Chrome and other Chromium browsers (Brave, Opera, Vivaldi; Chrome Web Store, coming soon), Microsoft Edge (Edge Add-ons, coming soon), Firefox 128 or later on the desktop (signed .xpi from the website, coming soon), Safari on macOS 12 or later (inside a small Mac app named Video Downloader, coming soon)
 - Price: free
-- Engine: the open-source yt-dlp, which supports a large number of sites; for other pages, the browser extension sends the video the page plays
-- Browser extension: Chrome, Edge, Firefox and Safari; lists the videos a page plays (quality, size, preview) and sends the chosen one to the app; talks only to the app on the same computer; the Chrome version ignores YouTube (https://video-downloader.techutil.app/extension/)
-- Output: MP4 (video); AAC (M4A), MP3, Opus or WAV (audio, user's choice, remembered; default AAC on macOS, MP3 on Windows and Linux); file names come from the video title, existing files are never overwritten
+- Finds: video and audio files, HLS and DASH streams, videos in frames, YouTube (not in the Chrome Web Store version, a store rule), Facebook and Instagram reels, Kick and Twitch live streams; ads and short clips are left out
+- Options: Best (the highest quality the screen can show), Smaller, Data saver (usually 480p), Audio only, each with its estimated size
+- Output: the video as the site serves it, without converting it (usually MP4, sometimes WebM; audio only as M4A or WebM); file names come from the video title, existing files are never overwritten; in Safari the small Mac app saves the file into the Downloads folder
+- Downloads run in the browser, two at a time, and continue when the popup closes; live streams are recorded until Stop
 - Not supported: copy-protected (DRM) videos and playlists (one video at a time)
-- Privacy: history and settings stay on the user's computer and the app keeps no sign-ins of its own; usage data and crash reports are off unless an adult user turns them on; page and video addresses are never sent (Privacy Policy: https://video-downloader.techutil.app/privacy/)
-- Builds are not yet code-signed, so macOS and Windows show a first-launch warning; the FAQ explains how to open the app
+- Privacy: works fully with every data choice off; usage data and error reports only if a user aged 18 or older turns them on, never page or video addresses, titles, file names or cookies; once a day it asks for updated settings for supported sites without any data about the user (Extension privacy: https://video-downloader.techutil.app/extension/privacy/)
 - Users are responsible for downloading only content they own, have permission for, or that the law allows them to save
+- Desktop app (macOS, Windows, Linux): retired in December 2026; version 0.3.0 keeps working but gets no updates; installers remain on GitHub releases; its Terms of Use and Privacy Policy remain on this website
 
 ## Pages
 
-- [Home](https://video-downloader.techutil.app/): features, how it works, download and FAQ
-- [Download](https://video-downloader.techutil.app/#download): installers for macOS, Windows and Linux
-- [FAQ](https://video-downloader.techutil.app/#faq): common questions, including the first-launch security warning
-- [Terms of Use](https://video-downloader.techutil.app/terms/): legal terms (plain text: https://video-downloader.techutil.app/terms/terms.md)
-- [Browser extension](https://video-downloader.techutil.app/extension/): add it to Chrome, Edge, Firefox or Safari (privacy: https://video-downloader.techutil.app/extension/privacy/)
-- [Privacy Policy](https://video-downloader.techutil.app/privacy/): what the app sends and only if the user opts in (plain text: https://video-downloader.techutil.app/privacy/privacy.md)
-
-## Downloads
-
-- [Latest release on GitHub](https://github.com/emailatravi/video-downloader-releases/releases/latest): macOS Apple Silicon .dmg, macOS Intel .dmg, Windows .exe, Linux .AppImage and .deb, and SHA-256 checksums
+- [Home](https://video-downloader.techutil.app/): features, how it works, where to get the extension, and FAQ
+- [Browser extension](https://video-downloader.techutil.app/extension/): add it to Chrome, Edge, Firefox or Safari
+- [Extension privacy](https://video-downloader.techutil.app/extension/privacy/): what the extension sends, only if the user opts in
+- [FAQ](https://video-downloader.techutil.app/#faq): common questions
+- [Terms of Use](https://video-downloader.techutil.app/extension/terms/): legal terms for the browser extension
+- [Terms of Use of the retired desktop app](https://video-downloader.techutil.app/terms/) (plain text: https://video-downloader.techutil.app/terms/terms.md)
+- [Privacy Policy of the retired desktop app](https://video-downloader.techutil.app/privacy/) (plain text: https://video-downloader.techutil.app/privacy/privacy.md)
 
 ## FAQ
 
-### My Mac or PC warns me when I open it. Is it safe?
+### Which browsers does it work in?
 
-The warning appears because this early version isn't signed with an Apple or Microsoft developer certificate yet, not because anything was found in it. To check your download, compare its SHA-256 checksum with the one listed on the release. macOS: Open the .dmg and drag Video Downloader into Applications. Open the app. When macOS says it can't verify it, choose Done. Go to System Settings → Privacy & Security, scroll down, and click Open Anyway next to Video Downloader. Confirm with your password. Windows: if SmartScreen shows “Windows protected your PC”, click More info, then Run anyway. You only need to do this once.
+Chrome and other Chromium browsers (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 or later on the desktop, and Safari on macOS 12 or later, where it comes inside a small Mac app named Video Downloader.
 
-### Which websites does it work with?
+### Why doesn't the Chrome version work on YouTube?
 
-Many of them. Video Downloader uses the open-source yt-dlp engine, which supports a large number of sites. For other pages, play the video in your browser and send it with the browser extension. Sites change often, so the engine updates itself daily. If a page has several videos, the first one is used.
+The Chrome Web Store doesn't allow extensions that download from YouTube. The Edge, Firefox and Safari versions treat YouTube like any other site.
 
 ### Can I download anything I like?
 
 Only what you have the right to. You alone are responsible for what you download: content you own, content the rights holder lets you download, or content the law allows you to save. Respect each website's terms. See the Terms of Use.
 
-### Why only four options?
-
-Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size and format before you download. Need another height? Other formats lists every other one as an MP4.
-
-### What formats does it save?
-
-Video is saved as MP4. Audio only lets you pick AAC (M4A), MP3, Opus or WAV; the app remembers your choice (AAC by default on Mac, MP3 on Windows and Linux). The app prefers codecs your computer's built-in player can play. If none of the available formats can be played natively, the options are labeled “May need VLC”.
-
-### Does it download protected (DRM) videos or playlists?
-
-No. Copy-protected videos are labeled as such and are not downloaded, and playlists aren't supported: the app saves one video at a time.
-
 ### Where do my files go?
 
-To your Downloads folder by default, named after the video. You can choose another folder in Settings. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten.
+To the browser's download folder, named after the video; in Safari, to the Downloads folder. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten.
 
-### A video needs me to sign in. What do I do?
+### Does the extension collect my data?
 
-Use the browser extension. Open the page in your browser, where you are already signed in, play the video and open the extension: it lists the video, and Download sends it to the app with that site's sign-in. The app keeps no sign-ins of its own. Use only your own account, under the site's terms.
+Only if you choose to share it. Usage data and error reports are off unless you turn them on (you must be 18 or older), and you can change that at any time in the popup's Settings. The extension never sends the addresses of the pages or videos you open, video titles, file names or your history.
 
-### Does the app collect my data?
+### What happened to the desktop app?
 
-Only if you choose to share it. Usage data and crash reports are off unless you turn them on (you must be 18 or older), and you can change that at any time in Settings → Privacy. The app never sends the addresses of the pages or videos you open, video titles, file names or your history, and feedback is sent only when you press Send. The Privacy Policy lists exactly what is sent.
-
-### Is there a browser extension?
-
-Yes, for Chrome, Edge, Firefox and Safari (https://video-downloader.techutil.app/extension/). It lists the videos the page you are on plays, with their quality, size and a preview, and Download sends the one you pick to the app. It talks only to the app on your computer and sends nothing to us. The Chrome version doesn't work on YouTube; paste YouTube links into the app instead.
-
-### Is there a Linux version?
-
-Yes. Download the AppImage, which runs on most distributions (make it executable, then open it), or the .deb package for Ubuntu, Debian, Linux Mint and similar. Both are for 64-bit (x64) PCs.
+It was retired in December 2026: the browser extension now does everything by itself. Version 0.3.0 keeps working but gets no more updates. Its installers stay on GitHub releases: https://github.com/emailatravi/video-downloader-releases/releases
 
 ### Does this website track me?
 
-Only anonymous visit counts. The website uses Cloudflare Web Analytics, which sets no cookies, doesn't fingerprint you and collects no personal data. What the app sends, only if you opt in, is in the Privacy Policy.
+Only anonymous visit counts. The website uses Cloudflare Web Analytics, which sets no cookies, doesn't fingerprint you and collects no personal data.
 
 ## Optional
 
-- [Terms of Use, machine-readable version info](https://video-downloader.techutil.app/terms.json)
+- [Terms of Use of the retired desktop app, machine-readable version info](https://video-downloader.techutil.app/terms.json)
