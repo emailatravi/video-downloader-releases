@@ -5,7 +5,7 @@
 Key facts:
 
 - Publisher: TechUtil (contact: video.downloader@techutil.app)
-- Current version: 0.5.0 (Firefox). On Microsoft Edge it is in review; until it is approved, Edge Add-ons gives 0.4.1
+- Current version: 0.5.0 (Microsoft Edge and Firefox)
 - Name: Video Downloader before version 0.5.0. Those versions have no Save a part, show the number of videos found on the toolbar button, and open a welcome page after installing
 - Browsers: Chrome and other Chromium browsers (Brave, Opera, Vivaldi; Chrome Web Store, coming soon), Microsoft Edge ([Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa)), Firefox 128 or later on the desktop (signed .xpi from the website), Safari on macOS 12 or later (inside a small Mac app named PartSave, coming soon)
 - Price: free
