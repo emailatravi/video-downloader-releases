@@ -1,6 +1,6 @@
-# Video Downloader: website and releases
+# PartSave – Video Downloader: website and releases
 
-Public home of Video Downloader, the browser extension for Chrome, Edge, Firefox and Safari:
+Public home of PartSave – Video Downloader (before version 0.5.0: Video Downloader), the browser extension for Chrome, Edge, Firefox and Safari:
 
 - Website: https://video-downloader.techutil.app/
 - Extension: https://video-downloader.techutil.app/extension/ (privacy: `/extension/privacy/`, a
@@ -30,7 +30,8 @@ user has not dismissed.
 ## Publishing the extension's Terms
 
 Set the text's effective date, then `node scripts/build-extension-terms.mjs <path to extension-terms.md>`
-writes `extension/terms/index.html` from `legal/extension-terms.md` in the source repo (`--draft` marks the page as a draft and keeps it out of search engines). Raise the text's
+writes `extension/terms/index.html` from `legal/extension-terms.md` in the source repo (`--draft` marks the page as a draft and keeps it out of search engines;
+`--date-later` shows "[set on release day]" in place of the date: never push such a page). Raise the text's
 `**Version:**` together with `TERMS_VERSION` in the extension; every user is then asked to agree again.
 
 ## Publishing a new version of the desktop app's Terms

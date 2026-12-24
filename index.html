@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Video Downloader: a free, private browser extension for Chrome, Edge, Firefox and Safari</title>
-  <meta name="description" content="Free, private browser extension that finds the videos on the page you are watching and downloads the one you pick, with four clear choices. For Chrome, Edge, Firefox and Safari. No account, nothing shared unless you opt in." />
+  <title>PartSave – Video Downloader: save a whole video, or just a part of it</title>
+  <meta name="description" content="Free, private video downloader extension for Chrome, Edge, Firefox and Safari. Save a video from the page you're watching: all of it, or just the part you need. No account, nothing about you shared unless you opt in." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="TechUtil" />
-  <meta name="application-name" content="Video Downloader" />
-  <meta name="apple-mobile-web-app-title" content="Video Downloader" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
   <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
   <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
@@ -16,23 +16,23 @@
 
   <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Video Downloader by TechUtil" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://video-downloader.techutil.app/" />
-  <meta property="og:title" content="Video Downloader: play a video, download it" />
-  <meta property="og:description" content="A free, private browser extension for Chrome, Edge, Firefox and Safari. It finds the videos on the page and offers four clear choices. No account, nothing shared unless you opt in." />
+  <meta property="og:title" content="PartSave – Video Downloader: all of a video, or just the part you need" />
+  <meta property="og:description" content="Free, private video downloader extension for Chrome, Edge, Firefox and Safari. Save a video from the page you're watching: all of it, or just the part you need. No account, nothing about you shared unless you opt in." />
   <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
   <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Video Downloader icon" />
+  <meta property="og:image:alt" content="PartSave icon" />
   <!-- X (Twitter) -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Video Downloader: play a video, download it" />
-  <meta name="twitter:description" content="A free, private browser extension for Chrome, Edge, Firefox and Safari. Four clear choices, no account, nothing shared unless you opt in." />
+  <meta name="twitter:title" content="PartSave – Video Downloader: all of a video, or just the part you need" />
+  <meta name="twitter:description" content="Free, private video downloader extension for Chrome, Edge, Firefox and Safari. Save a video from the page you're watching: all of it, or just the part you need. No account, nothing about you shared unless you opt in." />
   <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
-  <meta name="twitter:image:alt" content="Video Downloader icon" />
+  <meta name="twitter:image:alt" content="PartSave icon" />
 
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
@@ -56,7 +56,8 @@
    "@type": "WebSite",
    "@id": "https://video-downloader.techutil.app/#website",
    "url": "https://video-downloader.techutil.app/",
-   "name": "Video Downloader",
+   "name": "PartSave",
+   "alternateName": "PartSave – Video Downloader",
    "publisher": {
     "@id": "https://video-downloader.techutil.app/#org"
    },
@@ -65,11 +66,12 @@
   {
    "@type": "SoftwareApplication",
    "@id": "https://video-downloader.techutil.app/#app",
-   "name": "Video Downloader",
-   "description": "Free, private browser extension that finds the videos on the page you are watching and downloads the one you pick, with four clear choices. For Chrome, Edge, Firefox and Safari. No account, nothing shared unless you opt in.",
+   "name": "PartSave – Video Downloader",
+   "alternateName": "PartSave",
+   "description": "Free, private video downloader extension for Chrome, Edge, Firefox and Safari. Save a video from the page you're watching: all of it, or just the part you need. No account, nothing about you shared unless you opt in.",
    "applicationCategory": "BrowserApplication",
    "operatingSystem": "Chrome, Edge, Firefox 128 or later, Safari on macOS 12 or later",
-   "softwareVersion": "0.4.1",
+   "softwareVersion": "0.5.0",
    "url": "https://video-downloader.techutil.app/",
    "downloadUrl": "https://video-downloader.techutil.app/extension/",
    "image": "https://video-downloader.techutil.app/assets/icon-512.png",
@@ -94,7 +96,7 @@
      "name": "Which browsers does it work in?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Chrome and other Chromium browsers (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 or later on the desktop, and Safari on macOS 12 or later, where it comes inside a small Mac app named Video Downloader."
+      "text": "Chrome and other Chromium browsers (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 or later on the desktop, and Safari on macOS 12 or later, where it comes inside a small Mac app named PartSave."
      }
     },
     {
@@ -103,6 +105,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Most pages that play a video: it finds video and audio files and HLS and DASH streams the page loads, also inside frames. It also handles YouTube (not in the Chrome Web Store version), Facebook and Instagram reels, and Kick and Twitch live streams. Sites change often, so the extension gets updated settings for supported sites once a day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I save just a part of a video?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, from version 0.5.0. Press Save a part under the video, and type a start and an end time or take them from where the player stands. Playback starts and ends at the times you choose. Nothing is converted, so the quality stays the same. The file may contain a little more before the start, which most players skip. It's not for live streams, or a video whose length isn't known."
      }
     },
     {
@@ -123,10 +133,10 @@
     },
     {
      "@type": "Question",
-     "name": "Why only four options?",
+     "name": "Why no more than four options?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size before you download."
+      "text": "Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size before you download, when it can be worked out."
      }
     },
     {
@@ -163,6 +173,14 @@
     },
     {
      "@type": "Question",
+     "name": "My extension is named Video Downloader. Is it the same one?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It was named Video Downloader before version 0.5.0. Those versions have no Save a part, show the number of videos found on the toolbar button, and open a welcome page after installing. Edge and Firefox update the extension by themselves when a new version is out for them."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "What happened to the desktop app?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -189,7 +207,7 @@
 
   <header class="nav" id="top">
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
       <nav class="nav-links" aria-label="Primary">
         <a class="wide-only" href="#features">Features</a>
         <a class="wide-only" href="#how">How it works</a>
@@ -207,10 +225,10 @@
       <div class="wrap">
         <div class="hero-copy">
           <span class="pill"><b>Free</b><span>No account needed</span></span>
-          <h1>Play a video.<br /><span class="grad">Download it.</span></h1>
-          <p class="lede">Video Downloader finds the videos on the page you're watching and gives you four
-            clear choices instead of forty confusing ones. Pick one, and it downloads right in your
-            browser.</p>
+          <h1>Play a video.<br /><span class="grad">Save all of it, or a part.</span></h1>
+          <p class="lede">PartSave – Video Downloader finds the videos on the page you're watching and gives you
+            up to four clear choices instead of forty confusing ones. Save the whole video, or just the part you
+            need, right in your browser.</p>
           <div class="cta-row">
             <a class="btn btn-primary btn-lg" href="#download" data-get>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
@@ -227,7 +245,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg>
               <span class="address">lakesidefilms.example/sunrise</span>
-              <span class="ext-icon"><img src="assets/logo.svg" alt="" /><b>1</b></span>
+              <span class="ext-icon"><img src="assets/logo.svg" alt="" /></span>
             </div>
             <div class="site">
               <p class="site-name">Lakeside Films</p>
@@ -236,10 +254,14 @@
               <p class="site-text">A quiet morning by the water, filmed as the sun comes up behind the hills.</p>
             </div>
             <div class="pop">
-              <div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>Video Downloader</b><span class="p-btn">Settings</span></div>
+              <div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Settings</span></div>
               <div class="p-item">
                 <div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
-                <div class="p-row"><span class="p-select">1080p Best · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div>
+                <div class="p-row"><span class="p-select">1080p Best · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div>
+                <div class="p-part"><span class="p-btn">Save a part ▴</span>
+                  <div class="p-field"><span>Start</span><span class="p-input">0:42</span><span class="p-btn">Use current time</span></div>
+                  <div class="p-field"><span>End</span><span class="p-input">1:15</span><span class="p-btn">Use current time</span></div>
+                  <small>Length: 0:33</small></div>
               </div>
               <div class="pop-sub"><b>Downloads</b></div>
               <div class="p-item">
@@ -267,14 +289,14 @@
     <section id="choices">
       <div class="wrap split">
         <div class="reveal">
-          <span class="eyebrow">Four choices, not forty</span>
+          <span class="eyebrow">Up to four choices, not forty</span>
           <h2>The right file, <span class="grad">without the format soup.</span></h2>
-          <p class="intro">Sites offer a pile of versions of every video. Video Downloader reads them all,
+          <p class="intro">Sites offer a pile of versions of every video. PartSave reads them all,
             then shows only what makes sense on <em>your</em> screen.</p>
           <ul class="ticks">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Sized to your screen.</strong> No 4K files for a 1080p display unless your display can show them.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Plays everywhere.</strong> Prefers H.264 video up to 1080p, the kind every player can play.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Honest sizes.</strong> Each choice shows its estimated size before you download.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Honest sizes.</strong> Each choice shows its estimated size before you download, when it can be worked out.</span></li>
           </ul>
         </div>
         <div class="compare reveal" aria-hidden="true">
@@ -304,13 +326,18 @@
         <div class="section-head center reveal">
           <span class="eyebrow">Features</span>
           <h2>Small extension. <span class="grad">Thoughtful details.</span></h2>
-          <p>Everything you need to save a video, and nothing you have to learn.</p>
+          <p>Everything you need to save a video or a part of it, and nothing you have to learn.</p>
         </div>
         <div class="grid">
           <article class="feature wide reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
             <h3>Finds the page's videos</h3>
-            <p>Video files, HLS and DASH streams, videos inside frames, YouTube (not in the Chrome Web Store version), Facebook and Instagram reels, and Kick and Twitch live streams. The toolbar badge counts them; ads and short clips are left out.</p>
+            <p>Video files, HLS and DASH streams, videos inside frames, YouTube (not in the Chrome Web Store version), Facebook and Instagram reels, and Kick and Twitch live streams. Ads it recognizes and clips of a few seconds are left out.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+            <h3>Save a part</h3>
+            <p>Just the part you need, from version 0.5.0. Playback starts and ends at the times you choose, and nothing is converted, so the quality stays the same.</p>
           </article>
           <article class="feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
@@ -327,15 +354,15 @@
             <h3>Live streams</h3>
             <p>Record a live stream from the moment you press Download until you press Stop.</p>
           </article>
-          <article class="feature reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-            <h3>Private by default</h3>
-            <p>No account. It works fully with every data choice off; usage data and error reports only if you turn them on, never page addresses, titles or file names.</p>
-          </article>
           <article class="feature wide reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
             <h3>Keeps up with sites</h3>
             <p>Sites change how they serve videos. Once a day the extension picks up updated settings for supported sites, without sending anything about you.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Private by default</h3>
+            <p>No account. It works fully with every data choice off; usage data and error reports only if you turn them on, never page addresses, titles or file names.</p>
           </article>
         </div>
       </div>
@@ -349,15 +376,15 @@
           <h2>Three steps. <span class="grad">About ten seconds.</span></h2>
         </div>
         <div class="steps">
-          <div class="step reveal"><h3>Play the video</h3><p>Open the page and play the video. The extension's badge shows how many videos it found.</p>
+          <div class="step reveal"><h3>Play the video</h3><p>Open the page and play the video. Then click the PartSave button in your browser's toolbar.</p>
             <div class="fig" aria-hidden="true">
               <div class="toolbar">
                 <span class="address">lakesidefilms.example/sunrise</span>
-                <span class="ext-icon"><img src="assets/logo.svg" alt="" /><b>1</b></span>
+                <span class="ext-icon"><img src="assets/logo.svg" alt="" /></span>
               </div>
             </div>
           </div>
-          <div class="step reveal"><h3>Pick one of four</h3><p>Open the extension, see each video with its preview, and choose Best, Smaller, Data saver or Audio only.</p>
+          <div class="step reveal"><h3>Pick your download</h3><p>See each video with its preview, and choose Best, Smaller, Data saver or Audio only. For just a part, press Save a part and set its start and end.</p>
             <div class="fig" aria-hidden="true">
               <div class="p-item">
                 <div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
@@ -379,8 +406,8 @@
       <div class="wrap">
         <div class="section-head center reveal">
           <span class="eyebrow">Get it</span>
-          <h2>Add Video Downloader to your browser</h2>
-          <p>Free. It asks you to agree to the <a href="extension/terms/index.html">Terms of Use</a> before it works. More on the <a href="extension/index.html">extension page</a>.</p>
+          <h2>Add PartSave to your browser</h2>
+          <p>Free. It asks you to agree to the <a href="extension/terms/index.html">Terms of Use</a> before it works; reload a page that was already open when you agreed. More on the <a href="extension/index.html">extension page</a>.</p>
         </div>
 
         <div class="dl-grid four">
@@ -394,7 +421,7 @@
           </article>
           <article class="platform reveal" data-browser="firefox">
             <header><div><h3>Firefox</h3><p class="req">Firefox 128 or later, desktop</p></div><span class="here">Your browser</span></header>
-            <div class="btns"><a class="btn btn-primary" href="extension/firefox/video-downloader-0.4.1.xpi">Add to Firefox</a></div>
+            <div class="btns"><a class="btn btn-primary" href="extension/firefox/video-downloader-0.5.0.xpi">Add to Firefox</a></div>
           </article>
           <article class="platform reveal" data-browser="safari">
             <header><div><h3>Safari</h3><p class="req">macOS 12 or later</p></div><span class="here">Your browser</span></header>
@@ -402,6 +429,7 @@
           </article>
         </div>
 
+        <p class="retired">Yours is named Video Downloader, or has no <b>Save a part</b>? It is a version before 0.5.0: <a href="extension/index.html#older-versions">what is different</a>.</p>
         <p class="retired" id="desktop-app">Looking for the desktop app? It was retired in December 2026: <a href="#faq-desktop-app">what that means</a>.</p>
       </div>
     </section>
@@ -417,11 +445,15 @@
         <div class="qa reveal">
           <details>
             <summary>Which browsers does it work in?</summary>
-            <div class="a"><p>Chrome and other Chromium browsers (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 or later on the desktop, and Safari on macOS 12 or later, where it comes inside a small Mac app named Video Downloader.</p></div>
+            <div class="a"><p>Chrome and other Chromium browsers (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 or later on the desktop, and Safari on macOS 12 or later, where it comes inside a small Mac app named PartSave.</p></div>
           </details>
           <details>
             <summary>Which websites does it work with?</summary>
             <div class="a"><p>Most pages that play a video: it finds video and audio files and HLS and DASH streams the page loads, also inside frames. It also handles YouTube (not in the Chrome Web Store version), Facebook and Instagram reels, and Kick and Twitch live streams. Sites change often, so the extension gets updated settings for supported sites once a day.</p></div>
+          </details>
+          <details>
+            <summary>Can I save just a part of a video?</summary>
+            <div class="a"><p>Yes, from version 0.5.0. Press <strong>Save a part</strong> under the video, and type a start and an end time or take them from where the player stands. Playback starts and ends at the times you choose. Nothing is converted, so the quality stays the same. The file may contain a little more before the start, which most players skip. It's not for live streams, or a video whose length isn't known.</p></div>
           </details>
           <details>
             <summary>Why doesn't the Chrome version work on YouTube?</summary>
@@ -432,8 +464,8 @@
             <div class="a"><p>Only what you have the right to. You alone are responsible for what you download: content you own, content the rights holder lets you download, or content the law allows you to save. Respect each website's terms. See the <a href="extension/terms/index.html">Terms of Use</a>.</p></div>
           </details>
           <details>
-            <summary>Why only four options?</summary>
-            <div class="a"><p>Because that's all most people need. You get <strong>Best</strong> (the highest quality your screen can show), <strong>Smaller</strong> (one step down), <strong>Data saver</strong> (usually 480p) and <strong>Audio only</strong>. Each shows its estimated size before you download.</p></div>
+            <summary>Why no more than four options?</summary>
+            <div class="a"><p>Because that's all most people need. You get <strong>Best</strong> (the highest quality your screen can show), <strong>Smaller</strong> (one step down), <strong>Data saver</strong> (usually 480p) and <strong>Audio only</strong>. Each shows its estimated size before you download, when it can be worked out.</p></div>
           </details>
           <details>
             <summary>What formats does it save?</summary>
@@ -450,6 +482,10 @@
           <details>
             <summary>Does the extension collect my data?</summary>
             <div class="a"><p>Only if you choose to share it. Usage data and error reports are off unless you turn them on (you must be 18 or older), and you can change that at any time in the popup's <strong>Settings</strong>. The extension never sends the addresses of the pages or videos you open, video titles, file names or your history. The <a href="extension/privacy/index.html">extension's privacy page</a> lists exactly what is sent.</p></div>
+          </details>
+          <details>
+            <summary>My extension is named Video Downloader. Is it the same one?</summary>
+            <div class="a"><p>Yes. It was named Video Downloader before version 0.5.0. Those versions have no Save a part, show the number of videos found on the toolbar button, and open a welcome page after installing. Edge and Firefox update the extension by themselves when a new version is out for them. More on the <a href="extension/index.html#older-versions">extension page</a>.</p></div>
           </details>
           <details id="faq-desktop-app">
             <summary>What happened to the desktop app?</summary>
@@ -480,7 +516,7 @@
 
   <footer>
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
       <nav aria-label="Footer">
         <a href="#download">Get the extension</a>
         <a href="#faq">FAQ</a>
@@ -489,7 +525,7 @@
         <a href="#faq-desktop-app">Desktop app (retired)</a>
         <a href="mailto:video.downloader@techutil.app">Contact</a>
       </nav>
-      <p class="fine">© <span data-year>2026</span> TechUtil. Video Downloader is made by TechUtil. Not affiliated with any website. Site names are trademarks of their owners.
+      <p class="fine">© <span data-year>2026</span> TechUtil. PartSave is made by TechUtil. Not affiliated with any website. Site names are trademarks of their owners.
         This website counts visits with Cloudflare Web Analytics, which uses no cookies and collects no personal data. The extension sends usage data and error reports only if you opt in; see its <a href="extension/privacy/index.html">privacy page</a>.</p>
     </div>
   </footer>

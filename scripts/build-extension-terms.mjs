@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Builds the browser extension's Terms of Use page, extension/terms/index.html.
 //
-//   node scripts/build-extension-terms.mjs <extension-terms.md> [--draft]
+//   node scripts/build-extension-terms.mjs <extension-terms.md> [--draft] [--date-later]
 //
 // The source is legal/extension-terms.md in the source repo, with its "**Version:** N" and
-// "**Effective date:** YYYY-MM-DD" lines. A draft page says so and is kept out of search engines. terms.json and
+// "**Effective date:** YYYY-MM-DD" lines. A draft page says so and is kept out of search engines.
+// --date-later: a page prepared before its release day, with a placeholder for the date; never push it. terms.json and
 // /terms/ belong to the retired desktop app (build-terms.mjs) and are not touched.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -17,9 +18,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 const args = process.argv.slice(2)
 const draft = args.includes('--draft')
+const dateLater = args.includes('--date-later')
 const src = args.find((a) => !a.startsWith('--'))
 if (!src) {
-  console.error('usage: build-extension-terms.mjs <extension-terms.md> [--draft]')
+  console.error('usage: build-extension-terms.mjs <extension-terms.md> [--draft] [--date-later]')
   process.exit(2)
 }
 
@@ -37,9 +39,10 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? '')) {
   process.exit(1)
 }
 
-const description = `Terms of Use for the Video Downloader browser extension for Chrome, Edge, Firefox and Safari, version ${version}.`
+const description = `Terms of Use of PartSave – Video Downloader, the browser extension for Chrome, Edge, Firefox and Safari, version ${version}.`
 const metaHtml = meta
   .filter(([k]) => k !== 'Latest version')
+  .map(([k, v]) => [k, dateLater && k === 'Effective date' ? '[set on release day]' : v])
   .map(([k, v]) => `<span>${esc(k)}: ${esc(v)}</span>`)
   .join('')
 
@@ -48,15 +51,15 @@ const page = `<!doctype html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Terms of Use · Video Downloader</title>
+  <title>Terms of Use · PartSave – Video Downloader</title>
   <meta name="description" content="${description}" />
   <meta name="color-scheme" content="dark light" />
   <link rel="canonical" href="${URL_}" />
   <meta name="robots" content="${draft ? 'noindex' : 'index, follow'}" />
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Video Downloader by TechUtil" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
   <meta property="og:url" content="${URL_}" />
-  <meta property="og:title" content="Terms of Use · Video Downloader" />
+  <meta property="og:title" content="Terms of Use · PartSave – Video Downloader" />
   <meta property="og:description" content="${description}" />
   <meta property="og:image" content="${BASE}/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -72,7 +75,7 @@ const page = `<!doctype html>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav scrolled">
     <div class="wrap">
-      <a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
+      <a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
       <nav class="nav-links" aria-label="Primary">
         <a class="wide-only" href="../../index.html#features">Features</a>
         <a class="wide-only" href="../../index.html#how">How it works</a>
@@ -103,7 +106,7 @@ ${html}
   </main>
   <footer>
     <div class="wrap">
-      <a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
+      <a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
       <nav aria-label="Footer">
         <a href="../../index.html#download">Get the extension</a>
         <a href="../../index.html#faq">FAQ</a>

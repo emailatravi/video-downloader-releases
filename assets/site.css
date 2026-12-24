@@ -411,19 +411,6 @@ h1 {
   width: 22px;
   height: 22px;
 }
-.ext-icon b {
-  position: absolute;
-  right: -3px;
-  bottom: -3px;
-  min-width: 17px;
-  padding: 0 4px;
-  border-radius: 5px;
-  background: #2563eb;
-  color: #fff;
-  font-size: 11px;
-  line-height: 16px;
-  text-align: center;
-}
 .site {
   padding: 26px 30px 30px;
 }
@@ -570,6 +557,38 @@ h1 {
   flex: none;
   width: 13px;
   height: 13px;
+}
+/* Save a part, open */
+.p-part {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+  font-size: 13px;
+}
+.p-part .p-btn {
+  padding: 3px 8px;
+  font-size: 12px;
+}
+.p-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.p-field > :first-child {
+  flex: none;
+  width: 34px;
+}
+.p-input {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 8px;
+  border: 1px solid var(--p-line);
+  border-radius: 8px;
+  background: var(--p-bg);
+}
+.p-part small {
+  color: var(--p-muted);
 }
 .p-progress {
   height: 6px;
@@ -954,6 +973,9 @@ h2 {
 }
 .platform.current .here {
   display: inline-block;
+}
+.retired + .retired {
+  margin-top: 8px;
 }
 .retired {
   margin: 28px 0 0;

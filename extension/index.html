@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Browser extension · Video Downloader</title>
-  <meta name="description" content="The Video Downloader browser extension for Chrome, Edge, Firefox and Safari: it finds the videos on the page and downloads the one you pick, by itself." />
+  <title>PartSave – Video Downloader: the browser extension</title>
+  <meta name="description" content="The browser extension PartSave – Video Downloader, for Chrome, Edge, Firefox and Safari: save a video from the page you're watching, all of it or just the part you need." />
   <meta name="color-scheme" content="dark light" />
   <link rel="canonical" href="https://video-downloader.techutil.app/extension/" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Video Downloader by TechUtil" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
   <meta property="og:url" content="https://video-downloader.techutil.app/extension/" />
-  <meta property="og:title" content="Browser extension · Video Downloader" />
-  <meta property="og:description" content="The Video Downloader browser extension for Chrome, Edge, Firefox and Safari: it finds the videos on the page and downloads the one you pick, by itself." />
+  <meta property="og:title" content="PartSave – Video Downloader: the browser extension" />
+  <meta property="og:description" content="The browser extension PartSave – Video Downloader, for Chrome, Edge, Firefox and Safari: save a video from the page you're watching, all of it or just the part you need." />
   <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -27,7 +27,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav scrolled">
     <div class="wrap">
-      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
+      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
       <nav class="nav-links" aria-label="Primary">
         <a class="wide-only" href="../index.html#features">Features</a>
         <a class="wide-only" href="../index.html#how">How it works</a>
@@ -42,26 +42,32 @@
     <div class="wrap doc-grid">
       <aside class="toc" aria-label="On this page">
         <b>On this page</b>
-        <ol><li><a href="#chrome">Chrome</a></li><li><a href="#edge">Edge</a></li><li><a href="#firefox">Firefox</a></li><li><a href="#safari">Safari</a></li><li><a href="#using">Using it</a></li><li><a href="#desktop-app">The desktop app</a></li></ol>
+        <ol><li><a href="#chrome">Chrome</a></li><li><a href="#edge">Edge</a></li><li><a href="#firefox">Firefox</a></li><li><a href="#safari">Safari</a></li><li><a href="#using">Using it</a></li><li><a href="#save-a-part">Save a part</a></li><li><a href="#older-versions">Versions before 0.5.0</a></li><li><a href="#desktop-app">The desktop app</a></li></ol>
       </aside>
       <article>
         <div class="doc-head">
           <span class="eyebrow">Browser extension</span>
-          <h1>Browser extension</h1>
+          <h1>PartSave – Video Downloader</h1>
           <div class="doc-meta"><span>Chrome · Edge · Firefox · Safari</span></div>
         </div>
         <div class="prose">
-<p>The Video Downloader extension finds the videos the page you're on plays, lists them with a short choice of qualities and a preview, and downloads the one you pick, by itself, into your browser's download folder. It needs no other app. It works fully with every data choice off; usage data and error reports are sent only if you turn them on. Details: <a href="privacy/index.html">extension privacy</a>.</p>
+<p>PartSave – Video Downloader is a browser extension that finds the videos the page you're on plays, lists them with a short choice of qualities and a preview, and downloads the one you pick, all of it or just the part you need, into your browser's download folder. It needs no other app. It works fully with every data choice off; usage data and error reports are sent only if you turn them on. Details: <a href="privacy/index.html">extension privacy</a>.</p>
 <h2 id="chrome">Chrome, Brave and other Chromium browsers</h2>
 <p>Coming soon to the Chrome Web Store. The Chrome version doesn't work on YouTube (a Chrome Web Store rule); the Edge, Firefox and Safari versions do.</p>
 <h2 id="edge">Microsoft Edge</h2>
-<p><a href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Add it from Edge Add-ons</a>.</p>
+<p><a href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Add it from Edge Add-ons</a>. Version 0.5.0, with Save a part, is in review there; until it is approved you get <a href="#older-versions">0.4.1</a>, which updates by itself.</p>
 <h2 id="firefox">Firefox</h2>
-<p><a href="firefox/video-downloader-0.4.1.xpi">Add to Firefox</a> (version 0.4.1, signed by Mozilla; Firefox 128 or newer on the desktop). Firefox asks you to confirm, then keeps the extension up to date by itself. If you have version 0.3.1, remove it before you install 0.4.1 (Add-ons and themes, <b>Extensions</b>): it doesn't update by itself.</p>
+<p><a href="firefox/video-downloader-0.5.0.xpi">Add to Firefox</a> (version 0.5.0, signed by Mozilla; Firefox 128 or newer on the desktop). Firefox asks you to confirm, then keeps the extension up to date by itself. If you have version 0.3.1, remove it before you install 0.5.0 (Add-ons and themes, <b>Extensions</b>): it doesn't update by itself.</p>
 <h2 id="safari">Safari (macOS)</h2>
-<p>Coming soon. Safari extensions come inside a Mac app, so the Safari version is a small app named Video Downloader (macOS 12 or later): open it once, turn the extension on in Safari's settings, and it saves your downloads into your Downloads folder.</p>
+<p>Coming soon. Safari extensions come inside a Mac app, so the Safari version is a small app named PartSave (macOS 12 or later): open it once, turn the extension on in Safari's settings, and it saves your downloads into your Downloads folder.</p>
 <h2 id="using">Using it</h2>
-<p>Play a video. The extension's badge shows how many videos it found. Open the extension, choose <b>Best</b>, <b>Smaller</b>, <b>Data saver</b> or <b>Audio only</b>, and press <b>Download</b>. Downloads keep going when you close the popup. On first install a welcome page asks you to agree to the <a href="terms/index.html">Terms of Use</a> (the extension does nothing until you do) and about the optional data choices; you can change them anytime in the popup's <b>Settings</b>.</p>
+<p>Play a video, then click the PartSave button in your browser's toolbar (in Chrome, Edge and Firefox it may be in the <b>Extensions</b> menu). The first time, it asks you to agree to the <a href="terms/index.html">Terms of Use</a> (it lists nothing until you do) and about the optional data choices; you can change those anytime in <b>Settings</b>. A page that was already open when you agreed needs a reload before its video is listed. Choose <b>Best</b>, <b>Smaller</b>, <b>Data saver</b> or <b>Audio only</b>, and press <b>Download</b>. Downloads keep going when you close the popup.</p>
+<h2 id="save-a-part">Save a part</h2>
+<p>From version 0.5.0. Press <b>Save a part</b> under the video, and type a start and an end time or take them from where the player stands. Then press <b>Download</b>.</p>
+<ul><li>Playback starts and ends at the times you choose. Nothing is converted, so the quality stays the same. The file may contain a little more before the start, which most players skip.</li><li>Of a streaming video it usually fetches just the pieces around your part, so a short part of a long video is quick.</li><li>Not for live streams, or a video whose length isn't known.</li></ul>
+<h2 id="older-versions">Versions before 0.5.0</h2>
+<p>Before version 0.5.0 the extension was named <b>Video Downloader</b>. It is the same extension, and Edge and Firefox update it by themselves when a new version is out for them. Until then, in an older version:</p>
+<ul><li>there is no <b>Save a part</b>;</li><li>the toolbar button shows how many videos it found on the page;</li><li>a welcome page opens after you install it, with the Terms of Use and the data choices. If you closed it, the popup asks for the agreement, and the choices are in the popup's <b>Settings</b>.</li></ul>
 <h2 id="desktop-app">The desktop app</h2>
 <p>The Video Downloader desktop app is retired (December 2026). Version 0.3.0 keeps working but gets no more updates; its installers stay on <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub releases</a>, with its <a href="../terms/index.html">Terms of Use</a> and <a href="../privacy/index.html">Privacy Policy</a>. The extension no longer connects to it.</p>
         </div>
@@ -70,7 +76,7 @@
   </main>
   <footer>
     <div class="wrap">
-      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />Video Downloader</a>
+      <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
       <nav aria-label="Footer">
         <a href="../index.html#download">Get the extension</a>
         <a href="../index.html#faq">FAQ</a>

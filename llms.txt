@@ -1,26 +1,28 @@
-# Video Downloader
+# PartSave – Video Downloader
 
-> Video Downloader is a free, private browser extension for Chrome, Edge, Firefox and Safari by TechUtil. It finds the videos the page you are on plays, lists them with a preview and four clear choices (Best, Smaller, Data saver, Audio only), and downloads the one you pick inside the browser, into the browser's download folder. No account; usage data and error reports are sent only if an adult user opts in. The former desktop app is retired.
+> PartSave – Video Downloader (PartSave for short) is a free, private browser extension for Chrome, Edge, Firefox and Safari by TechUtil. It finds the videos the page you are on plays, lists them with a preview and up to four clear choices (Best, Smaller, Data saver, Audio only), and downloads the one you pick, all of it or just the part you need, inside the browser, into the browser's download folder. No account; usage data and error reports are sent only if an adult user opts in. The former desktop app is retired.
 
 Key facts:
 
 - Publisher: TechUtil (contact: video.downloader@techutil.app)
-- Current version: 0.4.1
-- Browsers: Chrome and other Chromium browsers (Brave, Opera, Vivaldi; Chrome Web Store, coming soon), Microsoft Edge ([Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa)), Firefox 128 or later on the desktop (signed .xpi from the website), Safari on macOS 12 or later (inside a small Mac app named Video Downloader, coming soon)
+- Current version: 0.5.0 (Firefox). On Microsoft Edge it is in review; until it is approved, Edge Add-ons gives 0.4.1
+- Name: Video Downloader before version 0.5.0. Those versions have no Save a part, show the number of videos found on the toolbar button, and open a welcome page after installing
+- Browsers: Chrome and other Chromium browsers (Brave, Opera, Vivaldi; Chrome Web Store, coming soon), Microsoft Edge ([Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa)), Firefox 128 or later on the desktop (signed .xpi from the website), Safari on macOS 12 or later (inside a small Mac app named PartSave, coming soon)
 - Price: free
-- Finds: video and audio files, HLS and DASH streams, videos in frames, YouTube (not in the Chrome Web Store version, a store rule), Facebook and Instagram reels, Kick and Twitch live streams; ads and short clips are left out
-- Options: Best (the highest quality the screen can show), Smaller, Data saver (usually 480p), Audio only, each with its estimated size
+- Finds: video and audio files, HLS and DASH streams, videos in frames, YouTube (not in the Chrome Web Store version, a store rule), Facebook and Instagram reels, Kick and Twitch live streams; ads it recognizes and clips of a few seconds are left out
+- Options: Best (the highest quality the screen can show), Smaller, Data saver (usually 480p), Audio only, each with its estimated size when it can be worked out; a video can offer fewer
+- Save a part (from version 0.5.0): a start and an end time, typed or taken from where the player stands. Playback starts and ends at the times you choose. Nothing is converted, so the quality stays the same. The file may contain a little more before the start, which most players skip. Not for live streams, or a video whose length isn't known
 - Output: the video as the site serves it, without converting it (usually MP4, sometimes WebM; audio only as M4A or WebM); file names come from the video title, existing files are never overwritten; in Safari the small Mac app saves the file into the Downloads folder
 - Downloads run in the browser, two at a time, and continue when the popup closes; live streams are recorded until Stop
 - Not supported: copy-protected (DRM) videos and playlists (one video at a time)
-- Privacy: works fully with every data choice off; usage data and error reports only if a user aged 18 or older turns them on, never page or video addresses, titles, file names or cookies; once a day it asks for updated settings for supported sites without any data about the user (Extension privacy: https://video-downloader.techutil.app/extension/privacy/)
+- Privacy: works fully with every data choice off; usage data and error reports only if a user aged 18 or older turns them on, never page or video addresses, titles, file names or cookies; once the user has agreed to the Terms of Use, it asks once a day for updated settings for supported sites without any data about the user (Extension privacy: https://video-downloader.techutil.app/extension/privacy/)
 - Users are responsible for downloading only content they own, have permission for, or that the law allows them to save
 - Desktop app (macOS, Windows, Linux): retired in December 2026; version 0.3.0 keeps working but gets no updates; installers remain on GitHub releases; its Terms of Use and Privacy Policy remain on this website
 
 ## Pages
 
 - [Home](https://video-downloader.techutil.app/): features, how it works, where to get the extension, and FAQ
-- [Browser extension](https://video-downloader.techutil.app/extension/): add it to Chrome, Edge, Firefox or Safari
+- [Browser extension](https://video-downloader.techutil.app/extension/): add it to Chrome, Edge, Firefox or Safari, how to use it, and how versions before 0.5.0 differ
 - [Extension privacy](https://video-downloader.techutil.app/extension/privacy/): what the extension sends, only if the user opts in
 - [FAQ](https://video-downloader.techutil.app/#faq): common questions
 - [Terms of Use](https://video-downloader.techutil.app/extension/terms/): legal terms for the browser extension
@@ -31,7 +33,11 @@ Key facts:
 
 ### Which browsers does it work in?
 
-Chrome and other Chromium browsers (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 or later on the desktop, and Safari on macOS 12 or later, where it comes inside a small Mac app named Video Downloader.
+Chrome and other Chromium browsers (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 or later on the desktop, and Safari on macOS 12 or later, where it comes inside a small Mac app named PartSave.
+
+### Can I save just a part of a video?
+
+Yes, from version 0.5.0. Press Save a part under the video, and type a start and an end time or take them from where the player stands. Playback starts and ends at the times you choose. Nothing is converted, so the quality stays the same. The file may contain a little more before the start, which most players skip. It's not for live streams, or a video whose length isn't known.
 
 ### Why doesn't the Chrome version work on YouTube?
 
@@ -48,6 +54,10 @@ To the browser's download folder, named after the video; in Safari, to the Downl
 ### Does the extension collect my data?
 
 Only if you choose to share it. Usage data and error reports are off unless you turn them on (you must be 18 or older), and you can change that at any time in the popup's Settings. The extension never sends the addresses of the pages or videos you open, video titles, file names or your history.
+
+### My extension is named Video Downloader. Is it the same one?
+
+Yes. It was named Video Downloader before version 0.5.0. Those versions have no Save a part, show the number of videos found on the toolbar button, and open a welcome page after installing. Edge and Firefox update the extension by themselves when a new version is out for them.
 
 ### What happened to the desktop app?
 

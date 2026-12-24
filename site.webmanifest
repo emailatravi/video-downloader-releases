@@ -1,7 +1,7 @@
 {
-  "name": "Video Downloader",
-  "short_name": "Video Downloader",
-  "description": "Free, private browser extension that downloads the videos on the page.",
+  "name": "PartSave – Video Downloader",
+  "short_name": "PartSave",
+  "description": "Free, private browser extension that saves a video from the page you're watching: all of it, or just the part you need.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#07080b",

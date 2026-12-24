@@ -20,6 +20,11 @@
           "version": "0.4.1",
           "update_link": "https://video-downloader.techutil.app/extension/firefox/video-downloader-0.4.1.xpi",
           "update_hash": "sha256:7caa31f159ad2ba72df33f43e7b86707507ce541a541273d21f537b8f8cb312e"
+        },
+        {
+          "version": "0.5.0",
+          "update_link": "https://video-downloader.techutil.app/extension/firefox/video-downloader-0.5.0.xpi",
+          "update_hash": "sha256:ffcaec4235a5d5d047e6dacbc35865944984137656e136ef0c83888b57a7da53"
         }
       ]
     }
