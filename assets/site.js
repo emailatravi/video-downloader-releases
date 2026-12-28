@@ -24,7 +24,7 @@
       note.textContent = `${card.querySelector('.req').textContent} · Free`
     } else {
       const ready = cards.filter((c) => c.querySelector('a.btn')).map(nameOf)
-      note.textContent = `Coming soon for ${nameOf(card)}.${ready.length ? ` Available now for ${ready.join(' and ')}.` : ''}`
+      note.textContent = `Coming soon for ${nameOf(card)}.${ready.length ? ` Available now for ${new Intl.ListFormat('en').format(ready)}.` : ''}`
     }
   }
 
