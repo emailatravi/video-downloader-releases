@@ -75,7 +75,13 @@
    "url": "https://video-downloader.techutil.app/",
    "downloadUrl": "https://video-downloader.techutil.app/extension/",
    "image": "https://video-downloader.techutil.app/assets/icon-512.png",
-   "screenshot": "https://video-downloader.techutil.app/assets/og-image.png",
+   "screenshot": [
+    "https://video-downloader.techutil.app/assets/shots/save-a-part.png",
+    "https://video-downloader.techutil.app/assets/shots/fit-a-size.png",
+    "https://video-downloader.techutil.app/assets/shots/languages.png",
+    "https://video-downloader.techutil.app/assets/shots/name-and-folder.png",
+    "https://video-downloader.techutil.app/assets/shots/continue.png"
+   ],
    "offers": {
     "@type": "Offer",
     "price": "0",
@@ -210,6 +216,7 @@
       <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
       <nav class="nav-links" aria-label="Primary">
         <a class="wide-only" href="#features">Features</a>
+        <a class="wide-only" href="#new">What's new</a>
         <a class="wide-only" href="#how">How it works</a>
         <a href="#faq">FAQ</a>
         <a href="extension/privacy/index.html">Privacy</a>
@@ -227,8 +234,8 @@
           <span class="pill"><b>Free</b><span>No account needed</span></span>
           <h1>Play a video.<br /><span class="grad">Save all of it, or a part.</span></h1>
           <p class="lede">PartSave – Video Downloader finds the videos on the page you're watching and gives you
-            up to four clear choices instead of forty confusing ones. Save the whole video, or just the part you
-            need, right in your browser.</p>
+            a few clear choices instead of forty confusing ones. Save the whole video or just the part you need, at
+            the size you need, with subtitles when the site gives them.</p>
           <div class="cta-row">
             <a class="btn btn-primary btn-lg" href="#download" data-get>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
@@ -258,7 +265,8 @@
               <div class="p-item">
                 <div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
                 <div class="p-row"><span class="p-select">1080p Best · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div>
-                <div class="p-part"><span class="p-btn">Save a part ▴</span>
+                <div class="p-field p-lang"><span>Subtitles</span><span class="p-select">English <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
+                <div class="p-part"><div class="p-row"><span class="p-btn">Save a part ▴</span><span class="p-btn">Name and folder ▾</span></div>
                   <div class="p-field"><span>Start</span><span class="p-input">0:42</span><span class="p-btn">Use current time</span></div>
                   <div class="p-field"><span>End</span><span class="p-input">1:15</span><span class="p-btn">Use current time</span></div>
                   <small>Length: 0:33</small></div>
@@ -289,12 +297,12 @@
     <section id="choices">
       <div class="wrap split">
         <div class="reveal">
-          <span class="eyebrow">Up to four choices, not forty</span>
+          <span class="eyebrow">A few choices, not forty</span>
           <h2>The right file, <span class="grad">without the format soup.</span></h2>
           <p class="intro">Sites offer a pile of versions of every video. PartSave reads them all,
             then shows only what makes sense on <em>your</em> screen.</p>
           <ul class="ticks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Sized to your screen.</strong> No 4K files for a 1080p display unless your display can show them.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Sized to your screen.</strong> The menu starts on the best quality your screen can show. Higher ones are listed apart, if you want them.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Plays everywhere.</strong> Prefers H.264 video up to 1080p, the kind every player can play.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Honest sizes.</strong> Each choice shows its estimated size before you download, when it can be worked out.</span></li>
           </ul>
@@ -354,27 +362,7 @@
             <h3>Live streams</h3>
             <p>Record a live stream from the moment you press Download until you press Stop.</p>
           </article>
-          <article class="feature reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></div>
-            <h3>Fit a size</h3>
-            <p>Type the largest size in MB, and it picks the best quality whose estimated size fits. From version 0.6.0.</p>
-          </article>
-          <article class="feature reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M14 15h3M7 11h2M12 11h5"/></svg></div>
-            <h3>Languages and subtitles</h3>
-            <p>Choose the language of the sound, and save subtitles beside the video, when the site gives them. From version 0.6.0.</p>
-          </article>
-          <article class="feature reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
-            <h3>Name and folder</h3>
-            <p>Change the file's name, and choose a folder inside your download folder. From version 0.6.0.</p>
-          </article>
-          <article class="feature reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v5h-5"/></svg></div>
-            <h3>Continue</h3>
-            <p>The connection broke? Continue fetches only what is missing, when the site can send the rest. From version 0.6.0.</p>
-          </article>
-          <article class="feature reveal">
+          <article class="feature wide reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
             <h3>Keeps up with sites</h3>
             <p>Sites change how they serve videos. Once a day the extension picks up updated settings for supported sites, without sending anything about you.</p>
@@ -385,6 +373,40 @@
             <p>No account. It works fully with every data choice off; usage data and error reports only if you turn them on, never page addresses, titles or file names.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- New in 0.6.0 -->
+    <section id="new" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">New in version 0.6.0</span>
+          <h2>More say in <span class="grad">what you save.</span></h2>
+          <p>The size, the language, the name and the folder.</p>
+        </div>
+        <div class="shots">
+          <article class="shot reveal">
+            <h3>Fit a size</h3>
+            <p>Type the largest size in MB, for a mail or a chat. It picks the best quality whose estimated size fits, also for just a part.</p>
+            <img src="assets/shots/fit-a-size.png" alt="The PartSave popup with Fit a size chosen, 50 MB typed, and 720p picked at about 41 MB" width="340" height="351" loading="lazy" />
+          </article>
+          <article class="shot reveal">
+            <h3>Name and folder</h3>
+            <p>Change the file's name, and choose a folder inside your download folder. It is remembered for the next download.</p>
+            <img src="assets/shots/name-and-folder.png" alt="The PartSave popup with Name and folder open: Lake at sunrise, saved to Downloads, Travel, Goa" width="340" height="387" loading="lazy" />
+          </article>
+          <article class="shot reveal">
+            <h3>Languages and subtitles</h3>
+            <p>Choose the language of the sound, and save subtitles as an <code>.srt</code> file beside the video, when the site gives them.</p>
+            <img src="assets/shots/languages.png" alt="The PartSave popup with Español chosen as audio language and English subtitles" width="340" height="292" loading="lazy" />
+          </article>
+          <article class="shot reveal">
+            <h3>Continue</h3>
+            <p>The connection broke? Continue fetches only what is missing, when the site can send the rest. If not, it starts again.</p>
+            <img src="assets/shots/continue.png" alt="The PartSave popup with a download that failed at 64% and its Continue button" width="340" height="371" loading="lazy" />
+          </article>
+        </div>
+        <p class="shots-more reveal">Also new: qualities higher than your screen shows, listed apart, and in Chrome and Edge a warning when your disk looks too full. <a href="extension/index.html#fit-a-size">How each one works</a>.</p>
       </div>
     </section>
 
@@ -404,7 +426,7 @@
               </div>
             </div>
           </div>
-          <div class="step reveal"><h3>Pick your download</h3><p>See each video with its preview, and choose Best, Smaller, Data saver or Audio only. For just a part, press Save a part and set its start and end.</p>
+          <div class="step reveal"><h3>Pick your download</h3><p>See each video with its preview, and choose Best, Smaller, Data saver, Audio only or a size to fit. For just a part, press Save a part.</p>
             <div class="fig" aria-hidden="true">
               <div class="p-item">
                 <div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
@@ -412,9 +434,9 @@
               </div>
             </div>
           </div>
-          <div class="step reveal"><h3>Watch it anywhere</h3><p>Press Download. The file lands in your browser's download folder, named after the video.</p>
+          <div class="step reveal"><h3>Watch it anywhere</h3><p>Press Download. The file lands in your browser's download folder, or the folder in it you chose, named after the video.</p>
             <div class="fig" aria-hidden="true">
-              <div class="p-item"><div class="p-text"><b>Sunrise over the lake</b><small>Done · 84.0 MB</small></div></div>
+              <div class="p-item"><div class="p-text"><b>Sunrise over the lake</b><small>Done · 84.0 MB · in Travel</small></div></div>
             </div>
           </div>
         </div>
