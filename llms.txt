@@ -1,17 +1,18 @@
 # PartSave – Video Downloader
 
-> PartSave – Video Downloader (PartSave for short) is a free, private browser extension for Chrome, Edge, Firefox and Safari by TechUtil. It finds the videos the page you are on plays, lists them with a preview and up to four clear choices (Best, Smaller, Data saver, Audio only), and downloads the one you pick, all of it or just the part you need, inside the browser, into the browser's download folder. No account; usage data and error reports are sent only if an adult user opts in. The former desktop app is retired.
+> PartSave – Video Downloader (PartSave for short) is a free, private browser extension for Chrome, Edge, Firefox and Safari by TechUtil. It finds the videos the page you are on plays, lists them with a preview and a short choice of qualities (Best, Smaller, Data saver, Audio only, higher ones apart), and downloads the one you pick, all of it or just the part you need, inside the browser, into the browser's download folder. No account; usage data and error reports are sent only if an adult user opts in. The former desktop app is retired.
 
 Key facts:
 
 - Publisher: TechUtil (contact: video.downloader@techutil.app)
-- Current version: 0.5.0 (Microsoft Edge and Firefox)
+- Current version: 0.6.0 (Chrome and Edge show 0.5.0 until their stores have reviewed it)
 - Name: Video Downloader before version 0.5.0. Those versions have no Save a part, show the number of videos found on the toolbar button, and open a welcome page after installing
 - Browsers: Chrome and other Chromium browsers (Brave, Opera, Vivaldi; [Chrome Web Store](https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama)), Microsoft Edge ([Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa)), Firefox 128 or later on the desktop (signed .xpi from the website), Safari on macOS 12 or later (inside a small Mac app named PartSave, coming soon)
 - Price: free
 - Finds: video and audio files, HLS and DASH streams, videos in frames, YouTube (not in the Chrome Web Store version, a store rule), Facebook and Instagram reels, Kick and Twitch live streams; ads it recognizes and clips of a few seconds are left out
-- Options: Best (the highest quality the screen can show), Smaller, Data saver (usually 480p), Audio only, each with its estimated size when it can be worked out; a video can offer fewer
+- Options: Best (the highest quality the screen can show; on a Mac, one QuickTime opens when there is one of 720p or more), Smaller, Data saver (usually 480p), Audio only, each with its estimated size when it can be worked out; a video can offer fewer
 - Save a part (from version 0.5.0): a start and an end time, typed or taken from where the player stands. Playback starts and ends at the times you choose. Nothing is converted, so the quality stays the same. The file may contain a little more before the start, which most players skip. Not for live streams, or a video whose length isn't known
+- From version 0.6.0: Fit a size (the best quality whose estimated size fits a limit in MB); the language of the sound and subtitles as an .srt file, when the site gives them; the file's name and a folder inside the download folder; qualities higher than the screen shows, listed apart; Continue for a failed download, which fetches only what is missing when the site can send the rest
 - Output: the video as the site serves it, without converting it (usually MP4, sometimes WebM; audio only as M4A or WebM); file names come from the video title, existing files are never overwritten; in Safari the small Mac app saves the file into the Downloads folder
 - Downloads run in the browser, two at a time, and continue when the popup closes; live streams are recorded until Stop
 - Not supported: copy-protected (DRM) videos and playlists (one video at a time)
@@ -49,7 +50,7 @@ Only what you have the right to. You alone are responsible for what you download
 
 ### Where do my files go?
 
-To the browser's download folder, named after the video; in Safari, to the Downloads folder. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten.
+To the browser's download folder, named after the video; in Safari, to the Downloads folder. From version 0.6.0 you can change the name and choose a folder inside it. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten.
 
 ### Does the extension collect my data?
 

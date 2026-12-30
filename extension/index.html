@@ -42,7 +42,7 @@
     <div class="wrap doc-grid">
       <aside class="toc" aria-label="On this page">
         <b>On this page</b>
-        <ol><li><a href="#chrome">Chrome</a></li><li><a href="#edge">Edge</a></li><li><a href="#firefox">Firefox</a></li><li><a href="#safari">Safari</a></li><li><a href="#using">Using it</a></li><li><a href="#save-a-part">Save a part</a></li><li><a href="#older-versions">Versions before 0.5.0</a></li><li><a href="#desktop-app">The desktop app</a></li></ol>
+        <ol><li><a href="#chrome">Chrome</a></li><li><a href="#edge">Edge</a></li><li><a href="#firefox">Firefox</a></li><li><a href="#safari">Safari</a></li><li><a href="#using">Using it</a></li><li><a href="#save-a-part">Save a part</a></li><li><a href="#fit-a-size">Fit a size</a></li><li><a href="#languages">Audio language and subtitles</a></li><li><a href="#name-and-folder">Name and folder</a></li><li><a href="#higher-qualities">Higher qualities</a></li><li><a href="#continue">When a download fails</a></li><li><a href="#older-versions">Versions before 0.5.0</a></li><li><a href="#desktop-app">The desktop app</a></li></ol>
       </aside>
       <article>
         <div class="doc-head">
@@ -53,11 +53,11 @@
         <div class="prose">
 <p>PartSave – Video Downloader is a browser extension that finds the videos the page you're on plays, lists them with a short choice of qualities and a preview, and downloads the one you pick, all of it or just the part you need, into your browser's download folder. It needs no other app. It works fully with every data choice off; usage data and error reports are sent only if you turn them on. Details: <a href="privacy/index.html">extension privacy</a>.</p>
 <h2 id="chrome">Chrome, Brave and other Chromium browsers</h2>
-<p><a href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Add it from the Chrome Web Store</a> (version 0.5.0). Chrome keeps the extension up to date by itself. The Chrome version doesn't work on YouTube (a Chrome Web Store rule); the Edge, Firefox and Safari versions do.</p>
+<p><a href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Add it from the Chrome Web Store</a> (version 0.6.0; until Google has reviewed it, 0.5.0). Chrome keeps the extension up to date by itself. The Chrome version doesn't work on YouTube (a Chrome Web Store rule); the Edge, Firefox and Safari versions do.</p>
 <h2 id="edge">Microsoft Edge</h2>
-<p><a href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Add it from Edge Add-ons</a> (version 0.5.0). Edge keeps the extension up to date by itself.</p>
+<p><a href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Add it from Edge Add-ons</a> (version 0.6.0; until Microsoft has reviewed it, 0.5.0). Edge keeps the extension up to date by itself.</p>
 <h2 id="firefox">Firefox</h2>
-<p><a href="firefox/video-downloader-0.5.0.xpi">Add to Firefox</a> (version 0.5.0, signed by Mozilla; Firefox 128 or newer on the desktop). Firefox asks you to confirm, then keeps the extension up to date by itself. If you have version 0.3.1, remove it before you install 0.5.0 (Add-ons and themes, <b>Extensions</b>): it doesn't update by itself.</p>
+<p><a href="firefox/video-downloader-0.6.0.xpi">Add to Firefox</a> (version 0.6.0, signed by Mozilla; Firefox 128 or newer on the desktop). Firefox asks you to confirm, then keeps the extension up to date by itself. If you have version 0.3.1, remove it before you install 0.6.0 (Add-ons and themes, <b>Extensions</b>): it doesn't update by itself.</p>
 <h2 id="safari">Safari (macOS)</h2>
 <p>Coming soon. Safari extensions come inside a Mac app, so the Safari version is a small app named PartSave (macOS 12 or later): open it once, turn the extension on in Safari's settings, and it saves your downloads into your Downloads folder.</p>
 <h2 id="using">Using it</h2>
@@ -65,6 +65,16 @@
 <h2 id="save-a-part">Save a part</h2>
 <p>From version 0.5.0. Press <b>Save a part</b> under the video, and type a start and an end time or take them from where the player stands. Then press <b>Download</b>.</p>
 <ul><li>Playback starts and ends at the times you choose. Nothing is converted, so the quality stays the same. The file may contain a little more before the start, which most players skip.</li><li>Of a streaming video it usually fetches just the pieces around your part, so a short part of a long video is quick.</li><li>Not for live streams, or a video whose length isn't known.</li></ul>
+<h2 id="fit-a-size">Fit a size</h2>
+<p>From version 0.6.0. Choose <b>Fit a size…</b>, the last entry of the quality menu, and type the largest size in MB, for example 25 for a mail attachment. It picks the best quality whose estimated size fits, also for just a part. Nothing is converted, and the sizes are estimates: when the file turns out larger, its row says so.</p>
+<h2 id="languages">Audio language and subtitles</h2>
+<p>From version 0.6.0. When a video has sound in more than one language, <b>Audio language</b> lets you choose. When the site gives subtitles in a form the extension can read, <b>Subtitles</b> saves the ones you choose as an <code>.srt</code> file beside the video. With <b>Save a part</b> they are timed to the part. Live streams have neither.</p>
+<h2 id="name-and-folder">Name and folder</h2>
+<p>From version 0.6.0. <b>Name and folder</b>, beside <b>Save a part</b>, changes the file's name and saves it in a folder inside your browser's download folder, for example <code>Travel</code> or <code>Travel/Goa</code>. The folder is remembered for your next downloads. Browsers don't let an extension save anywhere else.</p>
+<h2 id="higher-qualities">Higher qualities</h2>
+<p>From version 0.6.0. When a video has more than your screen can show (4K on a 1080p screen), those qualities are at the end of the menu, in a group of their own. On a Mac the menu starts on the best quality QuickTime opens, when there is one of 720p or more; the higher ones often need another player, such as VLC, and the extension says so when it knows.</p>
+<h2 id="continue">When a download fails</h2>
+<p>From version 0.6.0. The row says why in plain words. When the site or the connection failed, <b>Continue</b> fetches only what is missing, if the site still has the same video and can send the rest; otherwise it starts again from the beginning. The unfinished files are kept until you close the browser, for the last three failed downloads. When a lower quality could help, the row offers it. In Chrome and Edge the extension also warns you before a download when your disk looks too full.</p>
 <h2 id="older-versions">Versions before 0.5.0</h2>
 <p>Before version 0.5.0 the extension was named <b>Video Downloader</b>. It is the same extension, and Edge and Firefox update it by themselves when a new version is out for them. Until then, in an older version:</p>
 <ul><li>there is no <b>Save a part</b>;</li><li>the toolbar button shows how many videos it found on the page;</li><li>a welcome page opens after you install it, with the Terms of Use and the data choices. If you closed it, the popup asks for the agreement, and the choices are in the popup's <b>Settings</b>.</li></ul>

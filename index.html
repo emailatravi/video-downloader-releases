@@ -71,7 +71,7 @@
    "description": "Free, private video downloader extension for Chrome, Edge, Firefox and Safari. Save a video from the page you're watching: all of it, or just the part you need. No account, nothing about you shared unless you opt in.",
    "applicationCategory": "BrowserApplication",
    "operatingSystem": "Chrome, Edge, Firefox 128 or later, Safari on macOS 12 or later",
-   "softwareVersion": "0.5.0",
+   "softwareVersion": "0.6.0",
    "url": "https://video-downloader.techutil.app/",
    "downloadUrl": "https://video-downloader.techutil.app/extension/",
    "image": "https://video-downloader.techutil.app/assets/icon-512.png",
@@ -133,10 +133,10 @@
     },
     {
      "@type": "Question",
-     "name": "Why no more than four options?",
+     "name": "Which qualities can I choose?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Because that's all most people need. You get Best (the highest quality your screen can show), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size before you download, when it can be worked out."
+      "text": "A short list, as that's all most people need: Best (the highest quality your screen can show; on a Mac, one QuickTime opens when there is one of 720p or more), Smaller (one step down), Data saver (usually 480p) and Audio only. Each shows its estimated size before you download, when it can be worked out. Higher qualities than your screen shows are listed apart, and Fit a size picks the best one under a size you type."
      }
     },
     {
@@ -160,7 +160,7 @@
      "name": "Where do my files go?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "To your browser's download folder, named after the video; in Safari, to your Downloads folder. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten."
+      "text": "To your browser's download folder, named after the video; in Safari, to your Downloads folder. From version 0.6.0 you can change the name and choose a folder inside it. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten."
      }
     },
     {
@@ -354,7 +354,27 @@
             <h3>Live streams</h3>
             <p>Record a live stream from the moment you press Download until you press Stop.</p>
           </article>
-          <article class="feature wide reveal">
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></div>
+            <h3>Fit a size</h3>
+            <p>Type the largest size in MB, and it picks the best quality whose estimated size fits. From version 0.6.0.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M14 15h3M7 11h2M12 11h5"/></svg></div>
+            <h3>Languages and subtitles</h3>
+            <p>Choose the language of the sound, and save subtitles beside the video, when the site gives them. From version 0.6.0.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>Name and folder</h3>
+            <p>Change the file's name, and choose a folder inside your download folder. From version 0.6.0.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v5h-5"/></svg></div>
+            <h3>Continue</h3>
+            <p>The connection broke? Continue fetches only what is missing, when the site can send the rest. From version 0.6.0.</p>
+          </article>
+          <article class="feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
             <h3>Keeps up with sites</h3>
             <p>Sites change how they serve videos. Once a day the extension picks up updated settings for supported sites, without sending anything about you.</p>
@@ -421,7 +441,7 @@
           </article>
           <article class="platform reveal" data-browser="firefox">
             <header><div><h3>Firefox</h3><p class="req">Firefox 128 or later, desktop</p></div><span class="here">Your browser</span></header>
-            <div class="btns"><a class="btn btn-primary" href="extension/firefox/video-downloader-0.5.0.xpi">Add to Firefox</a></div>
+            <div class="btns"><a class="btn btn-primary" href="extension/firefox/video-downloader-0.6.0.xpi">Add to Firefox</a></div>
           </article>
           <article class="platform reveal" data-browser="safari">
             <header><div><h3>Safari</h3><p class="req">macOS 12 or later</p></div><span class="here">Your browser</span></header>
@@ -464,8 +484,8 @@
             <div class="a"><p>Only what you have the right to. You alone are responsible for what you download: content you own, content the rights holder lets you download, or content the law allows you to save. Respect each website's terms. See the <a href="extension/terms/index.html">Terms of Use</a>.</p></div>
           </details>
           <details>
-            <summary>Why no more than four options?</summary>
-            <div class="a"><p>Because that's all most people need. You get <strong>Best</strong> (the highest quality your screen can show), <strong>Smaller</strong> (one step down), <strong>Data saver</strong> (usually 480p) and <strong>Audio only</strong>. Each shows its estimated size before you download, when it can be worked out.</p></div>
+            <summary>Which qualities can I choose?</summary>
+            <div class="a"><p>A short list, as that's all most people need: <strong>Best</strong> (the highest quality your screen can show; on a Mac, one QuickTime opens when there is one of 720p or more), <strong>Smaller</strong> (one step down), <strong>Data saver</strong> (usually 480p) and <strong>Audio only</strong>. Each shows its estimated size before you download, when it can be worked out. Higher qualities than your screen shows are listed apart, and <strong>Fit a size</strong> picks the best one under a size you type.</p></div>
           </details>
           <details>
             <summary>What formats does it save?</summary>
@@ -477,7 +497,7 @@
           </details>
           <details>
             <summary>Where do my files go?</summary>
-            <div class="a"><p>To your browser's download folder, named after the video; in Safari, to your Downloads folder. If a file with that name exists, the new one gets <code>(1)</code>, <code>(2)</code> and so on, so nothing is overwritten.</p></div>
+            <div class="a"><p>To your browser's download folder, named after the video; in Safari, to your Downloads folder. From version 0.6.0 you can change the name and choose a folder inside it. If a file with that name exists, the new one gets <code>(1)</code>, <code>(2)</code> and so on, so nothing is overwritten.</p></div>
           </details>
           <details>
             <summary>Does the extension collect my data?</summary>
