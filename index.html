@@ -40,6 +40,7 @@
   <link rel="manifest" href="site.webmanifest" />
   <link rel="alternate" type="text/plain" title="Summary for AI assistants (llms.txt)" href="llms.txt" />
   <link rel="stylesheet" href="assets/site.css" />
+  <link rel="stylesheet" href="assets/tour.css" />
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -235,67 +236,53 @@
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
       <div class="wrap">
-        <div class="hero-copy">
-          <span class="pill"><b>Free</b><span>No account needed</span></span>
+        <div class="tour-copy">
           <h1>Play a video.<br /><span class="grad">Save all of it, or a part.</span></h1>
-          <p class="lede">PartSave – Video Downloader finds the videos on the page you're watching and gives you
-            a few clear choices instead of forty confusing ones. Save the whole video or just the part you need, at
-            the size you need, with subtitles when the site gives them.</p>
           <div class="cta-row">
             <a class="btn btn-primary btn-lg" href="#download" data-get>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
               <span data-get-label>Get the extension</span>
             </a>
-            <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
-          </div>
-          <p class="cta-note" data-get-note>Available now for Chrome, Edge and Firefox. Safari is coming soon.</p>
-        </div>
-
-        <div class="stage" id="stage" aria-hidden="true">
-          <div class="browser">
-            <div class="toolbar">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg>
-              <span class="address">lakesidefilms.example/sunrise</span>
-              <span class="ext-icon"><img src="assets/logo.svg" alt="" /></span>
-            </div>
-            <div class="site">
-              <p class="site-name">Lakeside Films</p>
-              <div class="player"><img src="assets/scene.svg" alt="" /><i></i></div>
-              <p class="site-title">Sunrise over the lake</p>
-              <p class="site-text">A quiet morning by the water, filmed as the sun comes up behind the hills.</p>
-            </div>
-            <div class="pop">
-              <div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Settings</span></div>
-              <div class="p-item">
-                <div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
-                <div class="p-row"><span class="p-select">1080p Best · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div>
-                <div class="p-field p-lang"><span>Subtitles</span><span class="p-select">English <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div>
-                <div class="p-part"><div class="p-row"><span class="p-btn">Save a part ▴</span><span class="p-btn">Name and folder ▾</span></div>
-                  <div class="p-field"><span>Start</span><span class="p-input">0:42</span><span class="p-btn">Use current time</span></div>
-                  <div class="p-field"><span>End</span><span class="p-input">1:15</span><span class="p-btn">Use current time</span></div>
-                  <small>Length: 0:33</small></div>
-              </div>
-              <div class="pop-sub"><b>Downloads</b></div>
-              <div class="p-item">
-                <div class="p-text"><b>Evening on the pier</b><small>Downloading 64% · 26.4 MB</small></div>
-                <div class="p-progress"></div>
-                <div class="p-row"><span class="p-btn">Cancel</span></div>
-              </div>
-            </div>
+            <p class="cta-note" data-get-note>Available now for Chrome, Edge and Firefox. Safari is coming soon.</p>
           </div>
         </div>
-
-        <div class="logos">
-          Runs in your browser, not in the cloud
-          <div class="os-row">
-            <span>Chrome</span>
-            <span>Edge</span>
-            <span>Firefox</span>
-            <span>Safari</span>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="What PartSave does">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>Save a part</b><span>Only need half a minute? Set a start and an end, and just that piece is saved.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>Pick a quality</b><span>A few clear choices with their sizes, up to 4K or 8K when the site has it.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>Fit a size</b><span>Sending it by email or chat? Type the limit, and PartSave picks the best quality that fits.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>Audio as MP3</b><span>Keep just the sound, with its title, artist and picture for your music player.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>Several subtitles</b><span>Tick every language you want. Each one is saved as its own file beside the video.</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause">Pause</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="PartSave's window: Save a part"><div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Settings</span></div><div class="p-item"><div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Best · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div><div class="p-row"><span class="p-btn t-fold">Save a part ▴</span><span class="p-btn t-fold">Name and folder ▾</span></div><div class="p-field t-time t-hot"><span>Start</span><span class="p-input">0:42</span><span class="p-btn t-fold">Use current time</span></div><div class="p-field t-time t-hot"><span>End</span><span class="p-input">1:15</span><span class="p-btn t-fold">Use current time</span></div><small class="t-note">Length: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Sunrise over the lake (1080p, 0.42-1.15).mp4</b><small>3.6 MB instead of 84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="PartSave's window: Pick a quality"><div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Settings</span></div><div class="p-item"><div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Best for this screen · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div><div class="t-menu"><span class="on">1080p Best for this screen · ~84 MB</span><span>720p Smaller · ~41 MB</span><span>480p Data saver · ~22 MB</span><span>Audio only · ~12 MB</span><span>2160p · ~310 MB</span><span>Fit a size…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Sunrise over the lake (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="PartSave's window: Fit a size"><div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Settings</span></div><div class="p-item"><div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Fit a size… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div><div class="p-field t-fit t-hot"><span>Largest size (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">Save a part ▾</span><span class="p-btn t-fold">Name and folder ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Sunrise over the lake (480p).mp4</b><small>22 MB, under your 25 MB</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="PartSave's window: Audio as MP3"><div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Settings</span></div><div class="p-item"><div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Audio only · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div><div class="p-field p-lang t-hot"><span>Audio format</span><span class="p-select">MP3 · 192 kb/s <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">Converted on your computer. Plays on older devices too.</small><div class="p-row"><span class="p-btn t-fold">Save a part ▾</span><span class="p-btn t-fold">Name and folder ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Sunrise over the lake.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="PartSave's window: Several subtitles"><div class="pop-head"><img src="assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Settings</span></div><div class="p-item"><div class="p-row"><img src="assets/scene.svg" alt="" /><div class="p-text"><b>Sunrise over the lake</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Best · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Download</span></div><div class="p-field p-lang t-hot"><span>Subtitles</span><span class="p-select">English, Hindi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>English</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Hindi</span><span><i class="t-box"></i>Spanish</span><span><i class="t-box"></i>French</span></div><small class="t-note">2 files beside the video</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Sunrise over the lake (1080p).mp4</b><small>and .en.srt, .hi.srt</small></div></div>
+              </div>
           </div>
         </div>
       </div>
@@ -585,5 +572,6 @@
   </footer>
 
   <script src="assets/site.js" defer></script>
+  <script src="assets/tour.js" defer></script>
 </body>
 </html>
