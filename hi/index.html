@@ -1,0 +1,394 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/hi.json: change those. -->
+<html lang="hi" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: पूरा वीडियो डाउनलोड करें, या उसका सिर्फ़ एक हिस्सा</title>
+  <meta name="description" content="Chrome, Edge, Firefox और Safari के लिए मुफ़्त और प्राइवेट वीडियो डाउनलोडर एक्सटेंशन। जो वीडियो देख रहे हैं, उसे सेव करें: पूरा, या सिर्फ़ ज़रूरी हिस्सा। कोई खाता नहीं, और आपकी मंज़ूरी के बिना आपके बारे में कुछ शेयर नहीं होता।" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/hi/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="hi_IN" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/hi/" />
+  <meta property="og:title" content="PartSave – Video Downloader: पूरा वीडियो, या सिर्फ़ वह हिस्सा जो आपको चाहिए" />
+  <meta property="og:description" content="Chrome, Edge, Firefox और Safari के लिए मुफ़्त और प्राइवेट वीडियो डाउनलोडर एक्सटेंशन। जो वीडियो देख रहे हैं, उसे सेव करें: पूरा, या सिर्फ़ ज़रूरी हिस्सा। कोई खाता नहीं, और आपकी मंज़ूरी के बिना आपके बारे में कुछ शेयर नहीं होता।" />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PartSave का आइकॉन" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: पूरा वीडियो, या सिर्फ़ वह हिस्सा जो आपको चाहिए" />
+  <meta name="twitter:description" content="Chrome, Edge, Firefox और Safari के लिए मुफ़्त और प्राइवेट वीडियो डाउनलोडर एक्सटेंशन। जो वीडियो देख रहे हैं, उसे सेव करें: पूरा, या सिर्फ़ ज़रूरी हिस्सा। कोई खाता नहीं, और आपकी मंज़ूरी के बिना आपके बारे में कुछ शेयर नहीं होता।" />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="PartSave का आइकॉन" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="AI असिस्टेंट के लिए सारांश (llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="hi" href="https://video-downloader.techutil.app/hi/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">सीधे मुख्य सामग्री पर जाएँ</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/hi/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="मुख्य मेन्यू">
+        <a class="wide-only" href="#features">सुविधाएँ</a> <a class="wide-only" href="#how">यह कैसे काम करता है</a> <a href="#faq">सवाल-जवाब</a> <a href="/extension/privacy/">निजता</a> <a href="/extension/terms/">शर्तें</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">एक्सटेंशन पाएँ</a>
+      <!-- languages --><details class="languages"><summary aria-label="भाषा"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="भाषा"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/hi/" hreflang="hi" lang="hi" aria-current="page">हिन्दी</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>वीडियो चलाएँ।<br /><span class="grad">पूरा सेव करें, या बस एक हिस्सा।</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>एक्सटेंशन पाएँ</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · मुफ़्त" data-say-soon="{browser} के लिए जल्द आ रहा है।" data-say-ready="{browsers} के लिए उपलब्ध है।">Chrome, Edge और Firefox के लिए उपलब्ध है। Safari के लिए जल्द आ रहा है।</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="PartSave क्या करता है">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>एक हिस्सा सेव करें</b><span>बस आधे मिनट का वीडियो चाहिए? शुरुआत और अंत तय करें, सिर्फ़ उतना ही हिस्सा सेव होगा।</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>क्वालिटी चुनें</b><span>साइज़ के साथ कुछ आसान विकल्प, और साइट पर हो तो 4K या 8K तक।</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>साइज़ तय करें</b><span>ईमेल या चैट से भेजना है? साइज़ की सीमा डालें, PartSave उसमें आने वाली सबसे अच्छी क्वालिटी चुन लेगा।</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>MP3 में ऑडियो</b><span>सिर्फ़ आवाज़ रखें, आपके म्यूज़िक प्लेयर के लिए टाइटल, कलाकार और तस्वीर के साथ।</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>कई सबटाइटल</b><span>जो भी भाषाएँ चाहिए, उन पर निशान लगाएँ। हर भाषा की अलग फ़ाइल वीडियो के साथ सेव होती है।</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="चलाएँ" data-say-pause="रोकें">रोकें</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="PartSave की विंडो: एक हिस्सा सेव करें"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">सेटिंग</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>झील पर सूर्योदय</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p सबसे बढ़िया · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">डाउनलोड करें</span></div><div class="p-row"><span class="p-btn t-fold">एक हिस्सा सेव करें ▴</span><span class="p-btn t-fold">नाम और फ़ोल्डर ▾</span></div><div class="p-field t-time t-hot"><span>शुरुआत</span><span class="p-input">0:42</span><span class="p-btn t-fold">मौजूदा समय लें</span></div><div class="p-field t-time t-hot"><span>अंत</span><span class="p-input">1:15</span><span class="p-btn t-fold">मौजूदा समय लें</span></div><small class="t-note">अवधि: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>झील पर सूर्योदय (1080p, 0m42s-1m15s).mp4</b><small>84 MB की जगह सिर्फ़ 3.6 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="PartSave की विंडो: क्वालिटी चुनें"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">सेटिंग</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>झील पर सूर्योदय</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p इस स्क्रीन के लिए सबसे बढ़िया · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">डाउनलोड करें</span></div><div class="t-menu"><span class="on">1080p इस स्क्रीन के लिए सबसे बढ़िया · ~84 MB</span><span>720p छोटा साइज़ · ~41 MB</span><span>480p डेटा सेवर · ~22 MB</span><span>सिर्फ़ ऑडियो · ~12 MB</span><span>2160p · ~310 MB</span><span>साइज़ तय करें…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>झील पर सूर्योदय (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="PartSave की विंडो: साइज़ तय करें"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">सेटिंग</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>झील पर सूर्योदय</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">साइज़ तय करें… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">डाउनलोड करें</span></div><div class="p-field t-fit t-hot"><span>ज़्यादा से ज़्यादा साइज़ (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">एक हिस्सा सेव करें ▾</span><span class="p-btn t-fold">नाम और फ़ोल्डर ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>झील पर सूर्योदय (480p).mp4</b><small>22 MB, आपकी 25 MB की सीमा से कम</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="PartSave की विंडो: MP3 में ऑडियो"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">सेटिंग</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>झील पर सूर्योदय</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">सिर्फ़ ऑडियो · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">डाउनलोड करें</span></div><div class="p-field p-lang t-hot"><span>ऑडियो फ़ॉर्मैट</span><span class="p-select">MP3 · 192 kb/s <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">आपके कंप्यूटर पर ही बदला जाता है। पुराने डिवाइस पर भी चलता है।</small><div class="p-row"><span class="p-btn t-fold">एक हिस्सा सेव करें ▾</span><span class="p-btn t-fold">नाम और फ़ोल्डर ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>झील पर सूर्योदय.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="PartSave की विंडो: कई सबटाइटल"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">सेटिंग</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>झील पर सूर्योदय</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p सबसे बढ़िया · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">डाउनलोड करें</span></div><div class="p-field p-lang t-hot"><span>सबटाइटल</span><span class="p-select">अंग्रेज़ी, हिन्दी <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>अंग्रेज़ी</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>हिन्दी</span><span><i class="t-box"></i>स्पेनिश</span><span><i class="t-box"></i>फ़्रेंच</span></div><small class="t-note">वीडियो के साथ 2 फ़ाइलें</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>झील पर सूर्योदय (1080p).mp4</b><small>और .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">चालीस नहीं, बस कुछ विकल्प</span>
+          <h2>सही फ़ाइल चुनें, <span class="grad">फ़ॉर्मैट की उलझन के बिना।</span></h2>
+          <p class="intro">साइटें हर वीडियो के ढेरों वर्शन देती हैं। PartSave उन सबको पढ़ता है, फिर सिर्फ़ वही दिखाता है जो <em>आपकी</em> स्क्रीन के काम के हैं।</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>आपकी स्क्रीन के हिसाब से।</strong> मेन्यू उस सबसे अच्छी क्वालिटी से शुरू होता है जो आपकी स्क्रीन दिखा सकती है। उससे ऊँची क्वालिटी अलग से दी जाती हैं, अगर आपको चाहिए।</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>हर जगह चलता है।</strong> 1080p तक H.264 वीडियो को प्राथमिकता देता है, जिसे हर प्लेयर चला सकता है।</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>साइज़ पहले से पता।</strong> जब भी हिसाब लगाया जा सके, हर विकल्प का अनुमानित साइज़ डाउनलोड से पहले ही दिखता है।</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>सबसे बढ़िया</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>छोटा साइज़</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>डेटा सेवर</i></div>
+            <div class="o"><b>सिर्फ़ ऑडियो</b><span>~12 MB</span><i>ऑडियो</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">सुविधाएँ</span>
+          <h2>छोटा-सा एक्सटेंशन। <span class="grad">हर बारीकी का ध्यान।</span></h2>
+          <p>वह सब कुछ जो वीडियो सेव करना आसान बनाता है। <a href="/hi/extension/">हर सुविधा कैसे काम करती है</a>।</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>पेज के वीडियो ढूँढता है</h3>
+            <p>वीडियो फ़ाइलें, HLS और DASH स्ट्रीम, फ़्रेम के अंदर के वीडियो, YouTube (Chrome Web Store वाले वर्शन में नहीं), Facebook और Instagram की रील, और Kick और Twitch की लाइव स्ट्रीम। जिन विज्ञापनों को यह पहचान लेता है और कुछ सेकंड की क्लिप सूची में नहीं आतीं।</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>नाम और फ़ोल्डर</h3>
+            <p>फ़ाइल का नाम बदलें और अपने डाउनलोड फ़ोल्डर के अंदर कोई फ़ोल्डर चुनें। अगले डाउनलोड के लिए फ़ोल्डर याद रखा जाता है।</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>झलक</h3>
+            <p>हर वीडियो की एक तस्वीर, फिर दो सेकंड की क्लिप, ताकि आपको पता हो कि आप कौन-सा वीडियो सेव कर रहे हैं।</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>डाउनलोड ब्राउज़र में ही</h3>
+            <p>स्ट्रीम एक्सटेंशन के अंदर ही डाउनलोड होकर जुड़ती हैं, एक बार में दो, और प्रोग्रेस दिखती रहती है। पॉपअप बंद करने पर भी डाउनलोड चलते रहते हैं।</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>लाइव स्ट्रीम</h3>
+            <p>लाइव स्ट्रीम रिकॉर्ड करें: “डाउनलोड करें” दबाने से लेकर “रोकें” दबाने तक।</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>साइटों के बदलाव के साथ अपडेट</h3>
+            <p>साइटें वीडियो दिखाने का तरीका बदलती रहती हैं। एक्सटेंशन दिन में एक बार, जिन साइटों पर यह काम करता है उनकी नई सेटिंग लेता है, आपके बारे में कुछ भी भेजे बिना।</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>शुरू से ही प्राइवेट</h3>
+            <p>कोई खाता नहीं। डेटा के सभी विकल्प बंद रखने पर भी यह पूरी तरह काम करता है; इस्तेमाल का डेटा और गड़बड़ी की रिपोर्ट तभी जाती हैं जब आप उन्हें चालू करें, और पेज के पते, टाइटल या फ़ाइलों के नाम कभी नहीं।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">यह कैसे काम करता है</span>
+          <h2>बस तीन कदम। <span class="grad">करीब दस सेकंड।</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>वीडियो चलाएँ</h3><p>पेज खोलें और वीडियो चलाएँ। फिर अपने ब्राउज़र के टूलबार में PartSave के बटन पर क्लिक करें।</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>अपना डाउनलोड चुनें</h3><p>हर वीडियो को उसकी झलक के साथ देखें, और “सबसे बढ़िया”, “छोटा साइज़”, “डेटा सेवर”, “सिर्फ़ ऑडियो” या अपनी सीमा का साइज़ चुनें। सिर्फ़ एक हिस्सा चाहिए, तो “एक हिस्सा सेव करें” दबाएँ।</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>झील पर सूर्योदय</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p सबसे बढ़िया · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">डाउनलोड करें</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>कहीं भी देखें</h3><p>“डाउनलोड करें” दबाएँ। फ़ाइल आपके ब्राउज़र के डाउनलोड फ़ोल्डर में, या उसमें आपके चुने हुए फ़ोल्डर में, वीडियो के नाम से सेव होती है।</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>झील पर सूर्योदय</b><small>पूरा हुआ · 84.0 MB · यात्रा में</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">इसे पाएँ</span>
+          <h2>PartSave को अपने ब्राउज़र में जोड़ें</h2>
+          <p>मुफ़्त। काम शुरू करने से पहले यह आपसे <a href="/extension/terms/">उपयोग की शर्तों (अंग्रेज़ी में)</a> पर सहमति माँगता है; सहमति देते समय जो पेज पहले से खुला था, उसे फिर से लोड करें। ज़्यादा जानकारी <a href="/hi/extension/">एक्सटेंशन के पेज</a> पर है।</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Brave, Opera, Vivaldi में भी</p></div><span class="here">आपका ब्राउज़र</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Chrome में जोड़ें</a><span class="soon">Chrome वाला वर्शन YouTube पर काम नहीं करता।</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">आपका ब्राउज़र</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Edge में जोड़ें</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 या उसके बाद का, डेस्कटॉप पर</p></div><span class="here">आपका ब्राउज़र</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">Firefox में जोड़ें</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 या उसके बाद का</p></div><span class="here">आपका ब्राउज़र</span></header>
+            <div class="btns"><span class="soon">जल्द आ रहा है, एक छोटे Mac ऐप के अंदर।</span></div>
+          </article>
+        </div>
+
+        <p class="retired">आपके एक्सटेंशन का नाम Video Downloader है, या उसमें <b>एक हिस्सा सेव करें</b> नहीं है? वह 0.5.0 से पहले का वर्शन है: <a href="/hi/extension/#older-versions">जानें कि क्या अलग है</a>।</p>
+        <p class="retired" id="desktop-app">डेस्कटॉप ऐप ढूँढ रहे हैं? उसे दिसंबर 2026 में बंद कर दिया गया: <a href="#faq-desktop-app">इसका क्या मतलब है</a>।</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">सवाल-जवाब</span>
+          <h2>आपके सवाल, <span class="grad">हमारे जवाब।</span></h2>
+          <p>कुछ और पूछना है? <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a> पर लिखें, या कानूनी जानकारी के लिए <a href="/extension/terms/">उपयोग की शर्तें (अंग्रेज़ी में)</a> देखें।</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>यह किन ब्राउज़र में काम करता है?</summary>
+            <div class="a"><p>Chrome और Chromium पर बने दूसरे ब्राउज़र (Brave, Opera, Vivaldi), Microsoft Edge, डेस्कटॉप पर Firefox 128 या उसके बाद का वर्शन, और macOS 12 या उसके बाद के वर्शन पर Safari, जहाँ यह PartSave नाम के एक छोटे Mac ऐप के अंदर आता है।</p></div>
+          </details>
+          <details>
+            <summary>यह किन वेबसाइटों पर काम करता है?</summary>
+            <div class="a"><p>वीडियो चलाने वाले ज़्यादातर पेजों पर: यह पेज पर लोड होने वाली वीडियो और ऑडियो फ़ाइलें और HLS और DASH स्ट्रीम ढूँढता है, फ़्रेम के अंदर भी। यह YouTube (Chrome Web Store वाले वर्शन में नहीं), Facebook और Instagram की रील, और Kick और Twitch की लाइव स्ट्रीम पर भी काम करता है। साइटें अक्सर बदलती हैं, इसलिए एक्सटेंशन दिन में एक बार, जिन साइटों पर यह काम करता है उनकी नई सेटिंग लेता है।</p></div>
+          </details>
+          <details>
+            <summary>क्या वीडियो का सिर्फ़ एक हिस्सा सेव किया जा सकता है?</summary>
+            <div class="a"><p>हाँ, वर्शन 0.5.0 से। वीडियो के नीचे <strong>एक हिस्सा सेव करें</strong> दबाएँ, और शुरुआत और अंत का समय डालें, या प्लेयर जहाँ है वहाँ का समय ले लें। वीडियो आपके चुने हुए समय पर ही शुरू और खत्म होता है। कुछ भी कन्वर्ट नहीं होता, इसलिए क्वालिटी वही रहती है। फ़ाइल में शुरुआत से पहले का थोड़ा-सा हिस्सा हो सकता है, जिसे ज़्यादातर प्लेयर छोड़ देते हैं। यह लाइव स्ट्रीम के लिए नहीं है, और न ही ऐसे वीडियो के लिए जिसकी अवधि पता न हो।</p></div>
+          </details>
+          <details>
+            <summary>Chrome वाला वर्शन YouTube पर काम क्यों नहीं करता?</summary>
+            <div class="a"><p>Chrome Web Store ऐसे एक्सटेंशन की अनुमति नहीं देता जो YouTube से डाउनलोड करते हैं। Edge, Firefox और Safari वाले वर्शन के लिए YouTube बाकी साइटों जैसा ही है।</p></div>
+          </details>
+          <details>
+            <summary>क्या इससे कुछ भी डाउनलोड किया जा सकता है?</summary>
+            <div class="a"><p>सिर्फ़ वही, जिसे डाउनलोड करने का आपको अधिकार है। आप जो डाउनलोड करते हैं, उसकी ज़िम्मेदारी सिर्फ़ आपकी है: आपका अपना कॉन्टेंट, ऐसा कॉन्टेंट जिसे डाउनलोड करने की अनुमति उसके अधिकार रखने वाले ने दी हो, या ऐसा कॉन्टेंट जिसे सेव करने की इजाज़त कानून देता हो। हर वेबसाइट की शर्तों का पालन करें। देखें: <a href="/extension/terms/">उपयोग की शर्तें (अंग्रेज़ी में)</a>।</p></div>
+          </details>
+          <details>
+            <summary>इसमें कौन-सी क्वालिटी मिलती हैं?</summary>
+            <div class="a"><p>एक छोटी सूची, क्योंकि ज़्यादातर लोगों को इतना ही चाहिए: <strong>सबसे बढ़िया</strong> (सबसे ऊँची क्वालिटी जो आपकी स्क्रीन दिखा सकती है; Mac पर, अगर 720p या उससे ऊपर की कोई ऐसी क्वालिटी हो जिसे QuickTime खोल सके, तो वह), <strong>छोटा साइज़</strong> (एक स्तर नीचे), <strong>डेटा सेवर</strong> (आम तौर पर 480p) और <strong>सिर्फ़ ऑडियो</strong>। जब भी हिसाब लगाया जा सके, हर विकल्प का अनुमानित साइज़ डाउनलोड से पहले दिखता है। आपकी स्क्रीन से ऊँची क्वालिटी अलग से दी जाती हैं, और <strong>साइज़ तय करें</strong> आपके डाले हुए साइज़ के अंदर की सबसे अच्छी क्वालिटी चुनता है।</p></div>
+          </details>
+          <details>
+            <summary>यह किन फ़ॉर्मैट में सेव करता है?</summary>
+            <div class="a"><p>वीडियो वैसा ही, जैसा साइट देती है, बिना कन्वर्ट किए: आम तौर पर <code>MP4</code>, कभी-कभी <code>WebM</code>। <strong>सिर्फ़ ऑडियो</strong> <code>M4A</code> या <code>WebM</code> में सेव होता है, या वर्शन 0.8.0 से, आपके चुनने पर <code>MP3</code> में: वह आवाज़ आपके डिवाइस पर ही कन्वर्ट होती है।</p></div>
+          </details>
+          <details>
+            <summary>4K वीडियो QuickTime में क्यों नहीं चलता?</summary>
+            <div class="a"><p>QuickTime हर तरह का वीडियो नहीं चला सकता। YouTube समेत कई साइटें 1080p से ऊपर की क्वालिटी ज़्यादातर VP9 नाम के फ़ॉर्मैट में देती हैं, जिसे QuickTime नहीं खोलता; फ़ाइल में कोई खराबी नहीं होती और वह, मसलन, VLC में चलती है। वर्शन 0.8.0 से, जब भी साइट ऐसा वर्शन देती है जिसे आपके Mac का QuickTime चला सके, PartSave वही लेता है, और ऐसा वर्शन न होने पर मेन्यू के नीचे बता देता है। 1080p तक के ज़्यादातर वीडियो QuickTime में चलते हैं।</p></div>
+          </details>
+          <details>
+            <summary>क्या यह सुरक्षित (DRM) वीडियो या प्लेलिस्ट डाउनलोड करता है?</summary>
+            <div class="a"><p>नहीं। कॉपी से सुरक्षित वीडियो पहचान लिए जाते हैं और डाउनलोड नहीं होते, और प्लेलिस्ट की सुविधा नहीं है: आप एक बार में एक वीडियो डाउनलोड करते हैं।</p></div>
+          </details>
+          <details>
+            <summary>मेरी फ़ाइलें कहाँ जाती हैं?</summary>
+            <div class="a"><p>आपके ब्राउज़र के डाउनलोड फ़ोल्डर में, वीडियो के नाम से; Safari में, आपके “डाउनलोड” फ़ोल्डर में। वर्शन 0.6.0 से आप नाम बदल सकते हैं और उसके अंदर कोई फ़ोल्डर चुन सकते हैं। अगर उस नाम की फ़ाइल पहले से हो, तो नई फ़ाइल के नाम में <code>(1)</code>, <code>(2)</code> वगैरह जुड़ जाता है, इसलिए कोई फ़ाइल मिटती नहीं।</p></div>
+          </details>
+          <details>
+            <summary>यह किन भाषाओं में है?</summary>
+            <div class="a"><p>वर्शन 0.8.0 से, एक्सटेंशन और यह वेबसाइट 28 भाषाओं में हैं। PartSave आपके ब्राउज़र की भाषा इस्तेमाल करता है; दूसरी भाषा चुनने के लिए <strong>सेटिंग</strong> खोलें, फिर <strong>भाषा</strong>। यह कभी नहीं देखता कि आप कहाँ हैं। उपयोग की शर्तें और निजता पेज अंग्रेज़ी में हैं।</p></div>
+          </details>
+          <details>
+            <summary>क्या एक्सटेंशन मेरा डेटा इकट्ठा करता है?</summary>
+            <div class="a"><p>सिर्फ़ तब, जब आप उसे शेयर करना चुनें। इस्तेमाल का डेटा और गड़बड़ी की रिपोर्ट तब तक बंद रहती हैं जब तक आप उन्हें चालू न करें (आपकी उम्र 18 साल या उससे ज़्यादा होनी चाहिए), और आप इसे पॉपअप की <strong>सेटिंग</strong> में कभी भी बदल सकते हैं। एक्सटेंशन आपके खोले हुए पेजों या वीडियो के पते, वीडियो के टाइटल, फ़ाइलों के नाम या आपका इतिहास कभी नहीं भेजता। ठीक-ठीक क्या भेजा जाता है, इसकी सूची <a href="/extension/privacy/">एक्सटेंशन के निजता पेज (अंग्रेज़ी में)</a> पर है।</p></div>
+          </details>
+          <details>
+            <summary>मेरे एक्सटेंशन का नाम Video Downloader है। क्या यह वही है?</summary>
+            <div class="a"><p>हाँ। वर्शन 0.5.0 से पहले इसका नाम Video Downloader था। उन वर्शन में “एक हिस्सा सेव करें” नहीं है, टूलबार के बटन पर मिले हुए वीडियो की संख्या दिखती है, और इंस्टॉल करने के बाद एक स्वागत पेज खुलता है। Edge और Firefox के लिए नया वर्शन आने पर वे एक्सटेंशन को अपने आप अपडेट कर देते हैं। ज़्यादा जानकारी <a href="/hi/extension/#older-versions">एक्सटेंशन के पेज</a> पर है।</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>डेस्कटॉप ऐप का क्या हुआ?</summary>
+            <div class="a"><p>macOS, Windows और Linux का Video Downloader डेस्कटॉप ऐप दिसंबर 2026 में बंद कर दिया गया: अब ब्राउज़र एक्सटेंशन सब कुछ खुद करता है। वर्शन 0.3.0 काम करता रहेगा, लेकिन उसे अब अपडेट नहीं मिलेंगे। उसके इंस्टॉलर <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub रिलीज़</a> पर, और उसकी <a href="/terms/">उपयोग की शर्तें (अंग्रेज़ी में)</a> और <a href="/privacy/">निजता नीति (अंग्रेज़ी में)</a> इस वेबसाइट पर बनी रहेंगी।</p></div>
+          </details>
+          <details>
+            <summary>क्या यह वेबसाइट मुझे ट्रैक करती है?</summary>
+            <div class="a"><p>सिर्फ़ विज़िट की गिनती होती है, बिना किसी पहचान के। वेबसाइट Cloudflare Web Analytics का इस्तेमाल करती है, जो न कुकी सेट करता है, न आपकी फ़िंगरप्रिंटिंग करता है और न कोई निजी डेटा इकट्ठा करता है। एक्सटेंशन सिर्फ़ आपकी मंज़ूरी से जो भेजता है, वह उसके <a href="/extension/privacy/">निजता पेज (अंग्रेज़ी में)</a> पर दिया गया है।</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>जब आप तैयार हों, <span class="grad">तब शुरू करें।</span></h2>
+          <p>वीडियो चलाएँ, साइज़ चुनें, और अपने काम में लग जाएँ।</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">एक्सटेंशन पाएँ</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">शर्तें पढ़ें (अंग्रेज़ी में)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/hi/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="फ़ुटर">
+        <a href="#download">एक्सटेंशन पाएँ</a> <a href="#faq">सवाल-जवाब</a> <a href="/extension/terms/">उपयोग की शर्तें (अंग्रेज़ी में)</a> <a href="/extension/privacy/">निजता (अंग्रेज़ी में)</a> <a href="#faq-desktop-app">डेस्कटॉप ऐप (बंद)</a> <a href="mailto:video.downloader@techutil.app">संपर्क करें</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil। PartSave को TechUtil ने बनाया है। इसका किसी वेबसाइट से कोई संबंध नहीं है। साइटों के नाम उनके मालिकों के ट्रेडमार्क हैं। यह वेबसाइट Cloudflare Web Analytics से विज़िट गिनती है, जो कुकी का इस्तेमाल नहीं करता और कोई निजी डेटा इकट्ठा नहीं करता। एक्सटेंशन इस्तेमाल का डेटा और गड़बड़ी की रिपोर्ट सिर्फ़ आपकी मंज़ूरी से भेजता है; देखें: इसका <a href="/extension/privacy/">निजता पेज (अंग्रेज़ी में)</a>।</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

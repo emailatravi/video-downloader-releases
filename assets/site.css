@@ -1335,3 +1335,8 @@ section.tight { padding-top: 40px; }
 [dir='rtl'] .btn svg {
   transform: scaleX(-1);
 }
+
+/* Scripts whose letters join, or carry marks above and below: tight headlines would press them together. */
+:is(h1, h2, h3):is(:lang(hi), :lang(ar), :lang(th)) {
+  letter-spacing: normal;
+}

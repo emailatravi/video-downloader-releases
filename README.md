@@ -22,7 +22,7 @@ repo: change them when the popup's design changes.
 
 ## Languages
 
-The home page, the extension's page, What's new and the page after removal are in 27 languages. The English pages are written by hand; the others
+The home page, the extension's page, What's new and the page after removal are in 28 languages. The English pages are written by hand; the others
 (`de/`, `ja/` …), the menu of languages, the `hreflang` links and `sitemap.xml` are written by `scripts/build-languages.mjs` from them and
 `languages/<path>.json`. Never edit a page under a language's folder.
 

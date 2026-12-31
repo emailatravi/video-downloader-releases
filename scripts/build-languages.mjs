@@ -24,12 +24,13 @@ export const LANGUAGES = [
   ['it', 'it', 'Italiano', 'it_IT'], ['ja', 'ja', '日本語', 'ja_JP'], ['ko', 'ko', '한국어', 'ko_KR'], ['id', 'id', 'Bahasa Indonesia', 'id_ID'],
   ['tr', 'tr', 'Türkçe', 'tr_TR'], ['vi', 'vi', 'Tiếng Việt', 'vi_VN'], ['th', 'th', 'ไทย', 'th_TH'], ['pl', 'pl', 'Polski', 'pl_PL'],
   ['nl', 'nl', 'Nederlands', 'nl_NL'], ['uk', 'uk', 'Українська', 'uk_UA'], ['ru', 'ru', 'Русский', 'ru_RU'], ['zh-hant', 'zh-Hant', '繁體中文', 'zh_TW'],
-  ['zh-hans', 'zh-Hans', '简体中文', 'zh_CN'], ['ar', 'ar', 'العربية', 'ar_AR'], ['sv', 'sv', 'Svenska', 'sv_SE'], ['da', 'da', 'Dansk', 'da_DK'],
+  ['zh-hans', 'zh-Hans', '简体中文', 'zh_CN'], ['hi', 'hi', 'हिन्दी', 'hi_IN'],
+  ['ar', 'ar', 'العربية', 'ar_AR'], ['sv', 'sv', 'Svenska', 'sv_SE'], ['da', 'da', 'Dansk', 'da_DK'],
   ['no', 'no', 'Norsk', 'nb_NO'], ['fi', 'fi', 'Suomi', 'fi_FI'], ['cs', 'cs', 'Čeština', 'cs_CZ'], ['ro', 'ro', 'Română', 'ro_RO'],
   ['el', 'el', 'Ελληνικά', 'el_GR'], ['hu', 'hu', 'Magyar', 'hu_HU']
 ].map(([path, code, name, og]) => ({ path, code, name, og }))
 /** Full stops that aren't a "."; Thai has none. */
-const STOPS = { ja: '。', 'zh-hans': '。', 'zh-hant': '。', th: ' ' }
+const STOPS = { ja: '。', 'zh-hans': '。', 'zh-hant': '。', th: ' ', hi: '।' }
 /** Texts of this script and not of a page. */
 const OWN = ['Language', 'This page is also in English.', 'Close']
 

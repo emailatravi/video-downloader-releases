@@ -53,7 +53,7 @@ Only what you have the right to. You alone are responsible for what you download
 To the browser's download folder, named after the video; in Safari, to the Downloads folder. From version 0.6.0 you can change the name and choose a folder inside it. If a file with that name exists, the new one gets (1), (2) and so on, so nothing is overwritten.
 
 ### Which languages does it speak?
-From version 0.8.0, the extension and this website are in 27 languages. PartSave uses your browser's language; another can be chosen in Settings, Language. The Terms of Use and the privacy page are in English.
+From version 0.8.0, the extension and this website are in 28 languages. PartSave uses your browser's language; another can be chosen in Settings, Language. The Terms of Use and the privacy page are in English.
 
 ### Does the extension collect my data?
 
