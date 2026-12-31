@@ -150,7 +150,15 @@
      "name": "What formats does it save?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The video as the site serves it, without converting it: usually MP4, sometimes WebM. Audio only is saved as M4A or WebM."
+      "text": "The video as the site serves it, without converting it: usually MP4, sometimes WebM. Audio only is saved as M4A or WebM, or, from version 0.8.0, as MP3 if you choose it: that sound is converted on your device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why won't a 4K video play in QuickTime?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "QuickTime can't play every kind of video. Many sites, YouTube among them, offer qualities above 1080p mostly in a kind called VP9, which QuickTime doesn't open; the file itself is fine and plays in VLC, for example. From version 0.8.0 PartSave takes a version your Mac's QuickTime plays whenever the site gives it one, and tells you under the menu when there is none. Up to 1080p most videos play in QuickTime."
      }
     },
     {
@@ -511,7 +519,11 @@
           </details>
           <details>
             <summary>What formats does it save?</summary>
-            <div class="a"><p>The video as the site serves it, without converting it: usually <code>MP4</code>, sometimes <code>WebM</code>. <strong>Audio only</strong> is saved as <code>M4A</code> or <code>WebM</code>.</p></div>
+            <div class="a"><p>The video as the site serves it, without converting it: usually <code>MP4</code>, sometimes <code>WebM</code>. <strong>Audio only</strong> is saved as <code>M4A</code> or <code>WebM</code>, or, from version 0.8.0, as <code>MP3</code> if you choose it: that sound is converted on your device.</p></div>
+          </details>
+          <details>
+            <summary>Why won't a 4K video play in QuickTime?</summary>
+            <div class="a"><p>QuickTime can't play every kind of video. Many sites, YouTube among them, offer qualities above 1080p mostly in a kind called VP9, which QuickTime doesn't open; the file itself is fine and plays in VLC, for example. From version 0.8.0 PartSave takes a version your Mac's QuickTime plays whenever the site gives it one, and tells you under the menu when there is none. Up to 1080p most videos play in QuickTime.</p></div>
           </details>
           <details>
             <summary>Does it download protected (DRM) videos or playlists?</summary>
