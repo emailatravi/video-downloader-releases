@@ -23,7 +23,7 @@
   }
   function play(on) {
     tour.classList.toggle('plays', on)
-    pause.textContent = on ? 'Pause' : 'Play'
+    pause.textContent = on ? pause.dataset.sayPause : pause.dataset.sayPlay
   }
 
   tabs.forEach((tab, i) => tab.addEventListener('click', () => (play(false), show(i))))

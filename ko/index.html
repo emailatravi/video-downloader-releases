@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/ko.json: change those. -->
+<html lang="ko" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: 전체 또는 일부 구간만 저장하는 동영상 다운로더</title>
+  <meta name="description" content="Chrome, Edge, Firefox, Safari용 무료 동영상 다운로더 확장 프로그램. 보고 있는 페이지의 동영상을 전체 또는 필요한 구간만 저장하세요. 계정이 필요 없고, 직접 동의하지 않는 한 사용자에 관한 정보는 공유되지 않습니다." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/ko/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/ko/" />
+  <meta property="og:title" content="PartSave – Video Downloader: 동영상 전체 또는 필요한 구간만 저장" />
+  <meta property="og:description" content="Chrome, Edge, Firefox, Safari용 무료 동영상 다운로더 확장 프로그램. 보고 있는 페이지의 동영상을 전체 또는 필요한 구간만 저장하세요. 계정이 필요 없고, 직접 동의하지 않는 한 사용자에 관한 정보는 공유되지 않습니다." />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PartSave 아이콘" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: 동영상 전체 또는 필요한 구간만 저장" />
+  <meta name="twitter:description" content="Chrome, Edge, Firefox, Safari용 무료 동영상 다운로더 확장 프로그램. 보고 있는 페이지의 동영상을 전체 또는 필요한 구간만 저장하세요. 계정이 필요 없고, 직접 동의하지 않는 한 사용자에 관한 정보는 공유되지 않습니다." />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="PartSave 아이콘" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="AI 어시스턴트용 요약(llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/ko/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="기본 메뉴">
+        <a class="wide-only" href="#features">기능</a> <a class="wide-only" href="#how">사용 방법</a> <a href="#faq">자주 묻는 질문</a> <a href="/extension/privacy/">개인정보</a> <a href="/extension/terms/">이용약관</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">확장 프로그램 받기</a>
+      <!-- languages --><details class="languages"><summary aria-label="언어"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="언어"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>동영상을 재생하세요.<br /><span class="grad">전체든 일부든 저장하세요.</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>확장 프로그램 받기</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · 무료" data-say-soon="{browser} 버전은 곧 출시됩니다." data-say-ready="지금 {browsers}에서 사용할 수 있습니다.">지금 Chrome, Edge, Firefox에서 사용할 수 있습니다. Safari 버전은 곧 출시됩니다.</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="PartSave로 할 수 있는 일">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>구간 저장</b><span>30초만 필요한가요? 시작과 끝을 정하면 그 구간만 저장됩니다.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>화질 선택</b><span>알기 쉬운 몇 가지 선택지를 크기와 함께 보여 줍니다. 사이트에 있으면 4K나 8K까지 고를 수 있습니다.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>크기 맞추기</b><span>이메일이나 채팅으로 보내시나요? 한도를 입력하면 PartSave가 그 안에 들어가는 최고 화질을 골라 줍니다.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>오디오를 MP3로 저장</b><span>소리만 저장하세요. 음악 플레이어에 표시될 제목, 아티스트, 이미지도 함께 담깁니다.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>여러 언어의 자막</b><span>원하는 언어를 모두 선택하세요. 언어마다 별도의 파일로 동영상 옆에 저장됩니다.</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="재생" data-say-pause="일시중지">일시중지</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="PartSave 창: 구간 저장"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">설정</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>호수 위의 일출</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p 최고 화질 · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">다운로드</span></div><div class="p-row"><span class="p-btn t-fold">구간 저장 ▴</span><span class="p-btn t-fold">이름 및 폴더 ▾</span></div><div class="p-field t-time t-hot"><span>시작</span><span class="p-input">0:42</span><span class="p-btn t-fold">현재 시간 사용</span></div><div class="p-field t-time t-hot"><span>끝</span><span class="p-input">1:15</span><span class="p-btn t-fold">현재 시간 사용</span></div><small class="t-note">길이: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>호수 위의 일출 (1080p, 0m42s-1m15s).mp4</b><small>84 MB 대신 3.6 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="PartSave 창: 화질 선택"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">설정</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>호수 위의 일출</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p 이 화면에 최적 · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">다운로드</span></div><div class="t-menu"><span class="on">1080p 이 화면에 최적 · ~84 MB</span><span>720p 더 작은 크기 · ~41 MB</span><span>480p 데이터 절약 · ~22 MB</span><span>오디오만 · ~12 MB</span><span>2160p · ~310 MB</span><span>크기 맞추기…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>호수 위의 일출 (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="PartSave 창: 크기 맞추기"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">설정</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>호수 위의 일출</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">크기 맞추기… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">다운로드</span></div><div class="p-field t-fit t-hot"><span>최대 크기(MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">구간 저장 ▾</span><span class="p-btn t-fold">이름 및 폴더 ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>호수 위의 일출 (480p).mp4</b><small>22 MB, 한도 25 MB 이내</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="PartSave 창: 오디오를 MP3로 저장"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">설정</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>호수 위의 일출</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">오디오만 · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">다운로드</span></div><div class="p-field p-lang t-hot"><span>오디오 형식</span><span class="p-select">MP3 · 192 kbps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">사용자의 컴퓨터에서 변환됩니다. 오래된 기기에서도 재생됩니다.</small><div class="p-row"><span class="p-btn t-fold">구간 저장 ▾</span><span class="p-btn t-fold">이름 및 폴더 ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>호수 위의 일출.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="PartSave 창: 여러 언어의 자막"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">설정</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>호수 위의 일출</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p 최고 화질 · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">다운로드</span></div><div class="p-field p-lang t-hot"><span>자막</span><span class="p-select">영어, 힌디어 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>영어</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>힌디어</span><span><i class="t-box"></i>스페인어</span><span><i class="t-box"></i>프랑스어</span></div><small class="t-note">동영상과 함께 파일 2개</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>호수 위의 일출 (1080p).mp4</b><small>및 .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">마흔 가지가 아닌, 꼭 필요한 몇 가지</span>
+          <h2>꼭 맞는 파일을, <span class="grad">복잡한 형식 고민 없이.</span></h2>
+          <p class="intro">사이트는 동영상마다 수많은 버전을 제공합니다. PartSave는 이를 모두 읽은 다음 <em>내</em> 화면에 맞는 것만 보여 줍니다.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>내 화면에 맞는 크기.</strong> 메뉴는 내 화면이 표시할 수 있는 최고 화질에서 시작합니다. 더 높은 화질은 원할 때 고를 수 있도록 따로 표시됩니다.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>어디서나 재생.</strong> 1080p까지는 모든 플레이어에서 재생되는 H.264 동영상을 우선합니다.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>미리 아는 크기.</strong> 계산할 수 있는 경우, 다운로드하기 전에 선택지마다 예상 크기를 보여 줍니다.</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>최고 화질</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>더 작은 크기</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>데이터 절약</i></div>
+            <div class="o"><b>오디오만</b><span>~12 MB</span><i>오디오</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">기능</span>
+          <h2>작은 확장 프로그램. <span class="grad">세심한 기능.</span></h2>
+          <p>동영상 저장을 쉽게 해 주는 나머지 기능입니다. <a href="/ko/extension/">기능별 사용 방법</a>.</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>페이지의 동영상 찾기</h3>
+            <p>동영상 파일, HLS 및 DASH 스트림, 프레임 안의 동영상, YouTube(Chrome Web Store 버전 제외), Facebook 및 Instagram 릴스, Kick 및 Twitch 라이브 방송을 찾습니다. 광고로 인식된 동영상과 몇 초짜리 클립은 표시하지 않습니다.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>이름 및 폴더</h3>
+            <p>파일 이름을 바꾸고 다운로드 폴더 안의 폴더를 선택하세요. 선택한 폴더는 다음 다운로드에도 사용됩니다.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>미리보기</h3>
+            <p>동영상마다 이미지와 2초짜리 클립을 보여 주므로 어떤 동영상을 저장하는지 알 수 있습니다.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>브라우저 안에서 다운로드</h3>
+            <p>확장 프로그램 안에서 스트림을 받아 합칩니다. 한 번에 두 개씩, 진행 상황도 표시됩니다. 팝업을 닫아도 계속됩니다.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>라이브 방송</h3>
+            <p>'다운로드'를 누른 순간부터 '중지'를 누를 때까지 라이브 방송을 녹화합니다.</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>사이트 변화에 대응</h3>
+            <p>사이트가 동영상을 제공하는 방식은 계속 바뀝니다. 확장 프로그램은 하루에 한 번 지원 사이트의 최신 설정을 받아 오며, 사용자에 관한 정보는 전혀 보내지 않습니다.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>기본부터 개인정보 보호</h3>
+            <p>계정이 필요 없습니다. 데이터 선택 항목을 모두 꺼도 모든 기능을 사용할 수 있습니다. 사용 데이터와 오류 보고서는 직접 켠 경우에만 전송되며, 페이지 주소, 제목, 파일 이름은 절대 포함되지 않습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">사용 방법</span>
+          <h2>단 세 단계. <span class="grad">약 10초.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>동영상 재생</h3><p>페이지를 열고 동영상을 재생하세요. 그런 다음 브라우저 도구 모음에서 PartSave 버튼을 클릭하세요.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>다운로드 선택</h3><p>동영상을 미리보기로 확인하고 '최고 화질', '더 작은 크기', '데이터 절약', '오디오만' 또는 맞출 크기를 선택하세요. 일부만 필요하면 '구간 저장'을 누르세요.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>호수 위의 일출</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p 최고 화질 · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">다운로드</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>어디서나 감상</h3><p>'다운로드'를 누르세요. 파일은 동영상 제목으로 브라우저의 다운로드 폴더나 그 안의 선택한 폴더에 저장됩니다.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>호수 위의 일출</b><small>완료 · 84.0 MB · 여행 폴더</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">받기</span>
+          <h2>브라우저에 PartSave 추가</h2>
+          <p>무료입니다. 사용하기 전에 <a href="/extension/terms/">이용약관(영어)</a>에 동의해야 합니다. 동의할 때 이미 열려 있던 페이지는 새로고침하세요. 자세한 내용: <a href="/ko/extension/">확장 프로그램 페이지</a>.</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Brave, Opera, Vivaldi도 지원</p></div><span class="here">사용 중인 브라우저</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Chrome에 추가</a><span class="soon">Chrome 버전은 YouTube에서 작동하지 않습니다.</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">사용 중인 브라우저</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Edge에 추가</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">데스크톱용 Firefox 128 이상</p></div><span class="here">사용 중인 브라우저</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">Firefox에 추가</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 이상</p></div><span class="here">사용 중인 브라우저</span></header>
+            <div class="btns"><span class="soon">작은 Mac 앱에 담겨 곧 출시됩니다.</span></div>
+          </article>
+        </div>
+
+        <p class="retired">확장 프로그램 이름이 Video Downloader이거나 <b>구간 저장</b>이 없나요? 0.5.0 이전 버전입니다. <a href="/ko/extension/#older-versions">달라진 점 보기</a>.</p>
+        <p class="retired" id="desktop-app">데스크톱 앱을 찾으시나요? 2026년 12월에 지원이 종료되었습니다. <a href="#faq-desktop-app">자세히 알아보기</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">자주 묻는 질문</span>
+          <h2>궁금한 점, <span class="grad">여기서 답해 드립니다.</span></h2>
+          <p>다른 질문이 있으면 <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a>으로 메일을 보내 주세요. 법적 세부 사항은 <a href="/extension/terms/">이용약관(영어)</a>을 참고하세요.</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>어떤 브라우저에서 사용할 수 있나요?</summary>
+            <div class="a"><p>Chrome 및 기타 Chromium 브라우저(Brave, Opera, Vivaldi), Microsoft Edge, 데스크톱용 Firefox 128 이상, macOS 12 이상의 Safari에서 사용할 수 있습니다. Safari 버전은 PartSave라는 작은 Mac 앱에 담겨 제공됩니다.</p></div>
+          </details>
+          <details>
+            <summary>어떤 웹사이트에서 사용할 수 있나요?</summary>
+            <div class="a"><p>동영상을 재생하는 대부분의 페이지에서 사용할 수 있습니다. 페이지가 불러오는 동영상 및 오디오 파일과 HLS 및 DASH 스트림을 프레임 안까지 찾습니다. YouTube(Chrome Web Store 버전 제외), Facebook 및 Instagram 릴스, Kick 및 Twitch 라이브 방송도 지원합니다. 사이트는 자주 바뀌므로 확장 프로그램은 하루에 한 번 지원 사이트의 최신 설정을 받습니다.</p></div>
+          </details>
+          <details>
+            <summary>동영상의 일부만 저장할 수 있나요?</summary>
+            <div class="a"><p>예, 버전 0.5.0부터 가능합니다. 동영상 아래의 <strong>구간 저장</strong>을 누르고 시작 시간과 끝 시간을 입력하거나 플레이어의 현재 위치에서 가져오세요. 재생은 선택한 시간에 시작하고 끝납니다. 변환하지 않으므로 화질은 그대로입니다. 파일에 시작 지점보다 조금 앞부분이 포함될 수 있지만 대부분의 플레이어는 이를 건너뜁니다. 라이브 방송이나 길이를 알 수 없는 동영상에는 사용할 수 없습니다.</p></div>
+          </details>
+          <details>
+            <summary>Chrome 버전은 왜 YouTube에서 작동하지 않나요?</summary>
+            <div class="a"><p>Chrome Web Store는 YouTube에서 다운로드하는 확장 프로그램을 허용하지 않습니다. Edge, Firefox, Safari 버전에서는 YouTube도 다른 사이트와 똑같이 사용할 수 있습니다.</p></div>
+          </details>
+          <details>
+            <summary>무엇이든 다운로드해도 되나요?</summary>
+            <div class="a"><p>다운로드할 권리가 있는 것만 가능합니다. 즉, 본인이 소유한 콘텐츠, 권리자가 다운로드를 허용한 콘텐츠, 법률상 저장이 허용되는 콘텐츠입니다. 무엇을 다운로드하는지에 대한 책임은 전적으로 본인에게 있습니다. 각 웹사이트의 약관을 지켜 주세요. 참고: <a href="/extension/terms/">이용약관(영어)</a>.</p></div>
+          </details>
+          <details>
+            <summary>어떤 화질을 선택할 수 있나요?</summary>
+            <div class="a"><p>대부분의 사람에게 필요한 것만 담은 짧은 목록입니다. <strong>최고 화질</strong>(화면이 표시할 수 있는 가장 높은 화질. Mac에서는 720p 이상 중 QuickTime으로 열 수 있는 것이 있으면 그 화질), <strong>더 작은 크기</strong>(한 단계 아래), <strong>데이터 절약</strong>(보통 480p), <strong>오디오만</strong>이 있습니다. 계산할 수 있는 경우, 다운로드하기 전에 각각의 예상 크기를 보여 줍니다. 화면보다 높은 화질은 따로 표시되며, <strong>크기 맞추기</strong>는 입력한 크기 안에 들어가는 최고 화질을 골라 줍니다.</p></div>
+          </details>
+          <details>
+            <summary>어떤 형식으로 저장되나요?</summary>
+            <div class="a"><p>동영상은 사이트가 제공하는 그대로 변환 없이 저장됩니다. 보통 <code>MP4</code>이고 가끔 <code>WebM</code>입니다. <strong>오디오만</strong>은 <code>M4A</code> 또는 <code>WebM</code>으로 저장되며, 버전 0.8.0부터는 <code>MP3</code>도 선택할 수 있습니다. 이 경우 소리는 사용자의 기기에서 변환됩니다.</p></div>
+          </details>
+          <details>
+            <summary>4K 동영상이 왜 QuickTime에서 재생되지 않나요?</summary>
+            <div class="a"><p>QuickTime이 모든 종류의 동영상을 재생할 수 있는 것은 아닙니다. YouTube를 비롯한 많은 사이트는 1080p보다 높은 화질을 주로 VP9라는 방식으로 제공하는데, QuickTime은 이를 열지 못합니다. 파일 자체에는 문제가 없으며 VLC 등에서 재생됩니다. 버전 0.8.0부터 PartSave는 사이트가 Mac의 QuickTime에서 재생되는 버전을 제공하면 항상 그것을 선택하고, 없으면 메뉴 아래에 알려 줍니다. 1080p까지는 대부분의 동영상이 QuickTime에서 재생됩니다.</p></div>
+          </details>
+          <details>
+            <summary>보호된(DRM) 동영상이나 재생목록도 다운로드하나요?</summary>
+            <div class="a"><p>아니요. 복사 방지된 동영상은 감지하여 다운로드하지 않으며, 재생목록은 지원하지 않습니다. 동영상은 한 번에 하나씩 다운로드합니다.</p></div>
+          </details>
+          <details>
+            <summary>파일은 어디에 저장되나요?</summary>
+            <div class="a"><p>브라우저의 다운로드 폴더에 동영상 제목으로 저장됩니다. Safari에서는 '다운로드' 폴더에 저장됩니다. 버전 0.6.0부터는 이름을 바꾸고 그 안의 폴더를 선택할 수 있습니다. 같은 이름의 파일이 있으면 새 파일에 <code>(1)</code>, <code>(2)</code> 등이 붙으므로 덮어쓰는 일은 없습니다.</p></div>
+          </details>
+          <details>
+            <summary>어떤 언어를 지원하나요?</summary>
+            <div class="a"><p>버전 0.8.0부터 확장 프로그램과 이 웹사이트는 27개 언어를 지원합니다. PartSave는 브라우저의 언어를 사용합니다. 다른 언어를 선택하려면 <strong>설정</strong>에서 <strong>언어</strong>를 여세요. 사용자의 위치는 절대 확인하지 않습니다. 이용약관과 개인정보 페이지는 영어로 되어 있습니다.</p></div>
+          </details>
+          <details>
+            <summary>확장 프로그램이 내 데이터를 수집하나요?</summary>
+            <div class="a"><p>공유하기로 선택한 경우에만 수집합니다. 사용 데이터와 오류 보고서는 직접 켜지 않는 한 꺼져 있으며(만 18세 이상이어야 합니다), 팝업의 <strong>설정</strong>에서 언제든지 바꿀 수 있습니다. 확장 프로그램은 사용자가 여는 페이지나 동영상의 주소, 동영상 제목, 파일 이름, 방문 기록을 절대 보내지 않습니다. 전송되는 정보는 <a href="/extension/privacy/">확장 프로그램의 개인정보 페이지(영어)</a>에 정확히 나와 있습니다.</p></div>
+          </details>
+          <details>
+            <summary>내 확장 프로그램 이름은 Video Downloader입니다. 같은 건가요?</summary>
+            <div class="a"><p>예. 버전 0.5.0 이전에는 이름이 Video Downloader였습니다. 이전 버전에는 '구간 저장'이 없고, 도구 모음 버튼에 찾은 동영상 수가 표시되며, 설치 후 환영 페이지가 열립니다. Edge와 Firefox는 새 버전이 나오면 확장 프로그램을 자동으로 업데이트합니다. 자세한 내용: <a href="/ko/extension/#older-versions">확장 프로그램 페이지</a>.</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>데스크톱 앱은 어떻게 되었나요?</summary>
+            <div class="a"><p>macOS, Windows, Linux용 Video Downloader 데스크톱 앱은 2026년 12월에 지원이 종료되었습니다. 이제 브라우저 확장 프로그램만으로 모든 것을 할 수 있습니다. 버전 0.3.0은 계속 작동하지만 더 이상 업데이트되지 않습니다. 설치 파일은 <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub 릴리스</a>에, <a href="/terms/">이용약관(영어)</a>과 <a href="/privacy/">개인정보 처리방침(영어)</a>은 이 웹사이트에 계속 남아 있습니다.</p></div>
+          </details>
+          <details>
+            <summary>이 웹사이트는 나를 추적하나요?</summary>
+            <div class="a"><p>익명의 방문 수만 집계합니다. 이 웹사이트는 Cloudflare Web Analytics를 사용하며, 이 서비스는 쿠키를 설정하지 않고, 사용자의 핑거프린트를 만들지 않으며, 개인정보를 수집하지 않습니다. 사용자가 동의한 경우에만 확장 프로그램이 보내는 정보는 여기에 나와 있습니다: <a href="/extension/privacy/">개인정보 페이지(영어)</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>준비되셨다면 <span class="grad">언제든 시작하세요.</span></h2>
+          <p>동영상을 재생하고, 크기를 고르고, 하던 일을 계속하세요.</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">확장 프로그램 받기</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">이용약관 읽기(영어)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/ko/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="바닥글">
+        <a href="#download">확장 프로그램 받기</a> <a href="#faq">자주 묻는 질문</a> <a href="/extension/terms/">이용약관(영어)</a> <a href="/extension/privacy/">개인정보(영어)</a> <a href="#faq-desktop-app">데스크톱 앱(지원 종료)</a> <a href="mailto:video.downloader@techutil.app">문의</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil. PartSave는 TechUtil이 만들었습니다. 어떤 웹사이트와도 제휴 관계가 없습니다. 사이트 이름은 각 소유자의 상표입니다. 이 웹사이트는 쿠키를 사용하지 않고 개인정보를 수집하지 않는 Cloudflare Web Analytics로 방문 수를 집계합니다. 확장 프로그램은 사용자가 동의한 경우에만 사용 데이터와 오류 보고서를 보냅니다. 참고: <a href="/extension/privacy/">개인정보 페이지(영어)</a>.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

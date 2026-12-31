@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/el.json: change those. -->
+<html lang="el" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: κατεβάστε ολόκληρο το βίντεο ή μόνο ένα τμήμα του</title>
+  <meta name="description" content="Δωρεάν επέκταση για λήψη βίντεο σε Chrome, Edge, Firefox και Safari, με σεβασμό στο απόρρητο. Αποθηκεύστε ένα βίντεο από τη σελίδα που βλέπετε: ολόκληρο ή μόνο το τμήμα που χρειάζεστε. Χωρίς λογαριασμό· τίποτα για εσάς δεν κοινοποιείται αν δεν το επιλέξετε." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/el/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="el_GR" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/el/" />
+  <meta property="og:title" content="PartSave – Video Downloader: ολόκληρο το βίντεο ή μόνο το τμήμα που χρειάζεστε" />
+  <meta property="og:description" content="Δωρεάν επέκταση για λήψη βίντεο σε Chrome, Edge, Firefox και Safari, με σεβασμό στο απόρρητο. Αποθηκεύστε ένα βίντεο από τη σελίδα που βλέπετε: ολόκληρο ή μόνο το τμήμα που χρειάζεστε. Χωρίς λογαριασμό· τίποτα για εσάς δεν κοινοποιείται αν δεν το επιλέξετε." />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Εικονίδιο του PartSave" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: ολόκληρο το βίντεο ή μόνο το τμήμα που χρειάζεστε" />
+  <meta name="twitter:description" content="Δωρεάν επέκταση για λήψη βίντεο σε Chrome, Edge, Firefox και Safari, με σεβασμό στο απόρρητο. Αποθηκεύστε ένα βίντεο από τη σελίδα που βλέπετε: ολόκληρο ή μόνο το τμήμα που χρειάζεστε. Χωρίς λογαριασμό· τίποτα για εσάς δεν κοινοποιείται αν δεν το επιλέξετε." />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="Εικονίδιο του PartSave" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="Σύνοψη για βοηθούς τεχνητής νοημοσύνης (llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/el/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="Κύριο μενού">
+        <a class="wide-only" href="#features">Λειτουργίες</a> <a class="wide-only" href="#how">Πώς λειτουργεί</a> <a href="#faq">Συχνές ερωτήσεις</a> <a href="/extension/privacy/">Απόρρητο</a> <a href="/extension/terms/">Όροι</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">Αποκτήστε την επέκταση</a>
+      <!-- languages --><details class="languages"><summary aria-label="Γλώσσα"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="Γλώσσα"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" aria-current="page">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>Ξεκινήστε ένα βίντεο.<br /><span class="grad">Αποθηκεύστε το ολόκληρο ή μόνο ένα τμήμα.</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>Αποκτήστε την επέκταση</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · Δωρεάν" data-say-soon="Έρχεται σύντομα για {browser}." data-say-ready="Διαθέσιμο τώρα για {browsers}.">Διαθέσιμο τώρα για Chrome, Edge και Firefox. Έρχεται σύντομα και για Safari.</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="Τι κάνει το PartSave">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>Αποθήκευση τμήματος</b><span>Χρειάζεστε μόνο μισό λεπτό; Ορίστε αρχή και τέλος, και θα αποθηκευτεί μόνο αυτό το κομμάτι.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>Επιλογή ποιότητας</b><span>Λίγες, ξεκάθαρες επιλογές με το μέγεθός τους, έως 4K ή 8K όταν τις διαθέτει ο ιστότοπος.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>Όριο μεγέθους</b><span>Θα το στείλετε με email ή σε συνομιλία; Γράψτε το όριο και το PartSave διαλέγει την καλύτερη ποιότητα που χωράει.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>Ήχος σε MP3</b><span>Κρατήστε μόνο τον ήχο, με τον τίτλο, τον καλλιτέχνη και την εικόνα για την εφαρμογή μουσικής σας.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>Υπότιτλοι σε πολλές γλώσσες</b><span>Επιλέξτε όσες γλώσσες θέλετε. Καθεμία αποθηκεύεται σε δικό της αρχείο δίπλα στο βίντεο.</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="Αναπαραγωγή" data-say-pause="Παύση">Παύση</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="Παράθυρο του PartSave: Αποθήκευση τμήματος"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ρυθμίσεις</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Ανατολή πάνω από τη λίμνη</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Καλύτερη · ~3,6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Λήψη</span></div><div class="p-row"><span class="p-btn t-fold">Αποθήκευση τμήματος ▴</span><span class="p-btn t-fold">Όνομα και φάκελος ▾</span></div><div class="p-field t-time t-hot"><span>Αρχή</span><span class="p-input">0:42</span><span class="p-btn t-fold">Χρήση τρέχοντος χρόνου</span></div><div class="p-field t-time t-hot"><span>Τέλος</span><span class="p-input">1:15</span><span class="p-btn t-fold">Χρήση τρέχοντος χρόνου</span></div><small class="t-note">Διάρκεια: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Ανατολή πάνω από τη λίμνη (1080p, 0m42s-1m15s).mp4</b><small>3,6 MB αντί για 84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="Παράθυρο του PartSave: Επιλογή ποιότητας"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ρυθμίσεις</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Ανατολή πάνω από τη λίμνη</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Καλύτερη για αυτήν την οθόνη · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Λήψη</span></div><div class="t-menu"><span class="on">1080p Καλύτερη για αυτήν την οθόνη · ~84 MB</span><span>720p Μικρότερο μέγεθος · ~41 MB</span><span>480p Εξοικονόμηση δεδομένων · ~22 MB</span><span>Μόνο ήχος · ~12 MB</span><span>2160p · ~310 MB</span><span>Όριο μεγέθους…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Ανατολή πάνω από τη λίμνη (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="Παράθυρο του PartSave: Όριο μεγέθους"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ρυθμίσεις</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Ανατολή πάνω από τη λίμνη</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Όριο μεγέθους… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Λήψη</span></div><div class="p-field t-fit t-hot"><span>Μέγιστο μέγεθος (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">Αποθήκευση τμήματος ▾</span><span class="p-btn t-fold">Όνομα και φάκελος ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Ανατολή πάνω από τη λίμνη (480p).mp4</b><small>22 MB, κάτω από τα 25 MB που ορίσατε</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="Παράθυρο του PartSave: Ήχος σε MP3"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ρυθμίσεις</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Ανατολή πάνω από τη λίμνη</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Μόνο ήχος · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Λήψη</span></div><div class="p-field p-lang t-hot"><span>Μορφή ήχου</span><span class="p-select">MP3 · 192 kb/s <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">Η μετατροπή γίνεται στον υπολογιστή σας. Παίζει και σε παλαιότερες συσκευές.</small><div class="p-row"><span class="p-btn t-fold">Αποθήκευση τμήματος ▾</span><span class="p-btn t-fold">Όνομα και φάκελος ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Ανατολή πάνω από τη λίμνη.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="Παράθυρο του PartSave: Υπότιτλοι σε πολλές γλώσσες"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ρυθμίσεις</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Ανατολή πάνω από τη λίμνη</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Καλύτερη · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Λήψη</span></div><div class="p-field p-lang t-hot"><span>Υπότιτλοι</span><span class="p-select">Αγγλικά, Χίντι <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Αγγλικά</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Χίντι</span><span><i class="t-box"></i>Ισπανικά</span><span><i class="t-box"></i>Γαλλικά</span></div><small class="t-note">2 αρχεία δίπλα στο βίντεο</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Ανατολή πάνω από τη λίμνη (1080p).mp4</b><small>και .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">Λίγες επιλογές, όχι σαράντα</span>
+          <h2>Το σωστό αρχείο, <span class="grad">χωρίς τον λαβύρινθο των μορφών.</span></h2>
+          <p class="intro">Οι ιστότοποι προσφέρουν ένα σωρό εκδοχές για κάθε βίντεο. Το PartSave τις διαβάζει όλες και δείχνει μόνο όσες έχουν νόημα στη <em>δική σας</em> οθόνη.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Στα μέτρα της οθόνης σας.</strong> Το μενού ξεκινά από την καλύτερη ποιότητα που μπορεί να δείξει η οθόνη σας. Οι υψηλότερες εμφανίζονται χωριστά, αν τις θέλετε.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Παίζει παντού.</strong> Προτιμά βίντεο H.264 έως 1080p, το είδος που παίζει σε κάθε πρόγραμμα αναπαραγωγής.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Ειλικρινή μεγέθη.</strong> Κάθε επιλογή δείχνει το εκτιμώμενο μέγεθός της πριν από τη λήψη, όταν μπορεί να υπολογιστεί.</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>Καλύτερη</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>Μικρότερο μέγεθος</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>Εξοικονόμηση δεδομένων</i></div>
+            <div class="o"><b>Μόνο ήχος</b><span>~12 MB</span><i>Ήχος</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Λειτουργίες</span>
+          <h2>Μικρή επέκταση. <span class="grad">Προσεγμένες λεπτομέρειες.</span></h2>
+          <p>Όλα τα υπόλοιπα που κάνουν εύκολη την αποθήκευση ενός βίντεο. <a href="/el/extension/">Πώς λειτουργεί το καθένα</a>.</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Βρίσκει τα βίντεο της σελίδας</h3>
+            <p>Αρχεία βίντεο, ροές HLS και DASH, βίντεο μέσα σε πλαίσια, YouTube (όχι στην έκδοση του Chrome Web Store), reels του Facebook και του Instagram και ζωντανές μεταδόσεις του Kick και του Twitch. Οι διαφημίσεις που αναγνωρίζει και τα κλιπ λίγων δευτερολέπτων παραλείπονται.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>Όνομα και φάκελος</h3>
+            <p>Αλλάξτε το όνομα του αρχείου και επιλέξτε έναν φάκελο μέσα στον φάκελο λήψεων. Ο φάκελος απομνημονεύεται για την επόμενη λήψη.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>Προεπισκοπήσεις</h3>
+            <p>Μια εικόνα και μετά ένα κλιπ δύο δευτερολέπτων από κάθε βίντεο, για να ξέρετε ποιο αποθηκεύετε.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>Λήψεις μέσα στο πρόγραμμα περιήγησης</h3>
+            <p>Οι ροές λαμβάνονται και ενώνονται μέσα στην επέκταση, δύο τη φορά, με ένδειξη προόδου. Συνεχίζουν και όταν κλείσετε το αναδυόμενο παράθυρο.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>Ζωντανές μεταδόσεις</h3>
+            <p>Εγγράψτε μια ζωντανή μετάδοση από τη στιγμή που πατάτε «Λήψη» μέχρι να πατήσετε «Διακοπή».</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>Ακολουθεί τις αλλαγές των ιστότοπων</h3>
+            <p>Οι ιστότοποι αλλάζουν τον τρόπο που παρέχουν τα βίντεο. Μία φορά την ημέρα η επέκταση παίρνει ενημερωμένες ρυθμίσεις για τους υποστηριζόμενους ιστότοπους, χωρίς να στέλνει τίποτα για εσάς.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Απόρρητο από την αρχή</h3>
+            <p>Χωρίς λογαριασμό. Λειτουργεί πλήρως με όλες τις επιλογές δεδομένων ανενεργές· δεδομένα χρήσης και αναφορές σφαλμάτων στέλνονται μόνο αν τα ενεργοποιήσετε, ποτέ διευθύνσεις σελίδων, τίτλοι ή ονόματα αρχείων.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Πώς λειτουργεί</span>
+          <h2>Τρία βήματα. <span class="grad">Περίπου δέκα δευτερόλεπτα.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Ξεκινήστε το βίντεο</h3><p>Ανοίξτε τη σελίδα και ξεκινήστε το βίντεο. Μετά κάντε κλικ στο κουμπί του PartSave στη γραμμή εργαλείων του προγράμματος περιήγησης.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Διαλέξτε τι θα κατεβάσετε</h3><p>Δείτε κάθε βίντεο με την προεπισκόπησή του και επιλέξτε «Καλύτερη», «Μικρότερο μέγεθος», «Εξοικονόμηση δεδομένων», «Μόνο ήχος» ή ένα όριο μεγέθους. Για ένα μόνο κομμάτι, πατήστε «Αποθήκευση τμήματος».</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Ανατολή πάνω από τη λίμνη</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p Καλύτερη · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Λήψη</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Δείτε το όπου θέλετε</h3><p>Πατήστε «Λήψη». Το αρχείο αποθηκεύεται στον φάκελο λήψεων του προγράμματος περιήγησης, ή στον φάκελο που επιλέξατε μέσα σε αυτόν, με το όνομα του βίντεο.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>Ανατολή πάνω από τη λίμνη</b><small>Ολοκληρώθηκε · 84,0 MB · στον φάκελο Ταξίδια</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Αποκτήστε το</span>
+          <h2>Προσθέστε το PartSave στο πρόγραμμα περιήγησής σας</h2>
+          <p>Δωρεάν. Πριν λειτουργήσει, σας ζητά να αποδεχτείτε τους <a href="/extension/terms/">Όρους Χρήσης</a> (στα αγγλικά)· αν μια σελίδα ήταν ήδη ανοιχτή όταν τους αποδεχτήκατε, φορτώστε την ξανά. Περισσότερα στη <a href="/el/extension/">σελίδα της επέκτασης</a>.</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Επίσης Brave, Opera, Vivaldi</p></div><span class="here">Το πρόγραμμα περιήγησής σας</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Προσθήκη στο Chrome</a><span class="soon">Η έκδοση για Chrome δεν λειτουργεί στο YouTube.</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">Το πρόγραμμα περιήγησής σας</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Προσθήκη στο Edge</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 ή νεότερο, για υπολογιστή</p></div><span class="here">Το πρόγραμμα περιήγησής σας</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">Προσθήκη στο Firefox</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 ή νεότερο</p></div><span class="here">Το πρόγραμμα περιήγησής σας</span></header>
+            <div class="btns"><span class="soon">Έρχεται σύντομα, μέσα σε μια μικρή εφαρμογή για Mac.</span></div>
+          </article>
+        </div>
+
+        <p class="retired">Η δική σας ονομάζεται Video Downloader ή δεν έχει <b>Αποθήκευση τμήματος</b>; Είναι έκδοση πριν από την 0.5.0: <a href="/el/extension/#older-versions">δείτε τι διαφέρει</a>.</p>
+        <p class="retired" id="desktop-app">Ψάχνετε την εφαρμογή για υπολογιστή; Αποσύρθηκε τον Δεκέμβριο του 2026: <a href="#faq-desktop-app">τι σημαίνει αυτό</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">Συχνές ερωτήσεις</span>
+          <h2>Ερωτήσεις <span class="grad">και απαντήσεις.</span></h2>
+          <p>Κάτι άλλο; Γράψτε στο <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a> ή δείτε τους <a href="/extension/terms/">Όρους Χρήσης</a> (στα αγγλικά) για τις νομικές λεπτομέρειες.</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>Σε ποια προγράμματα περιήγησης λειτουργεί;</summary>
+            <div class="a"><p>Στο Chrome και σε άλλα προγράμματα περιήγησης Chromium (Brave, Opera, Vivaldi), στο Microsoft Edge, στο Firefox 128 ή νεότερο σε υπολογιστή και στο Safari σε macOS 12 ή νεότερο, όπου έρχεται μέσα σε μια μικρή εφαρμογή για Mac με το όνομα PartSave.</p></div>
+          </details>
+          <details>
+            <summary>Με ποιους ιστότοπους λειτουργεί;</summary>
+            <div class="a"><p>Με τις περισσότερες σελίδες που παίζουν βίντεο: βρίσκει τα αρχεία βίντεο και ήχου και τις ροές HLS και DASH που φορτώνει η σελίδα, ακόμη και μέσα σε πλαίσια. Υποστηρίζει επίσης το YouTube (όχι στην έκδοση του Chrome Web Store), τα reels του Facebook και του Instagram και τις ζωντανές μεταδόσεις του Kick και του Twitch. Οι ιστότοποι αλλάζουν συχνά, γι’ αυτό η επέκταση παίρνει μία φορά την ημέρα ενημερωμένες ρυθμίσεις για τους υποστηριζόμενους ιστότοπους.</p></div>
+          </details>
+          <details>
+            <summary>Μπορώ να αποθηκεύσω μόνο ένα τμήμα του βίντεο;</summary>
+            <div class="a"><p>Ναι, από την έκδοση 0.5.0. Πατήστε <strong>Αποθήκευση τμήματος</strong> κάτω από το βίντεο και γράψτε χρόνο αρχής και τέλους ή πάρτε τους από το σημείο όπου βρίσκεται η αναπαραγωγή. Η αναπαραγωγή ξεκινά και τελειώνει στους χρόνους που επιλέγετε. Δεν γίνεται καμία μετατροπή, οπότε η ποιότητα μένει ίδια. Το αρχείο μπορεί να περιέχει λίγο ακόμη πριν από την αρχή, που τα περισσότερα προγράμματα αναπαραγωγής παραλείπουν. Δεν διατίθεται για ζωντανές μεταδόσεις ή για βίντεο με άγνωστη διάρκεια.</p></div>
+          </details>
+          <details>
+            <summary>Γιατί η έκδοση για Chrome δεν λειτουργεί στο YouTube;</summary>
+            <div class="a"><p>Το Chrome Web Store δεν επιτρέπει επεκτάσεις που κάνουν λήψη από το YouTube. Οι εκδόσεις για Edge, Firefox και Safari αντιμετωπίζουν το YouTube όπως κάθε άλλον ιστότοπο.</p></div>
+          </details>
+          <details>
+            <summary>Μπορώ να κατεβάσω ό,τι θέλω;</summary>
+            <div class="a"><p>Μόνο ό,τι έχετε δικαίωμα να κατεβάσετε. Εσείς αποκλειστικά ευθύνεστε για ό,τι κατεβάζετε: περιεχόμενο που σας ανήκει, περιεχόμενο που ο κάτοχος των δικαιωμάτων σάς επιτρέπει να κατεβάσετε ή περιεχόμενο που ο νόμος σάς επιτρέπει να αποθηκεύσετε. Σεβαστείτε τους όρους κάθε ιστότοπου. Δείτε τους <a href="/extension/terms/">Όρους Χρήσης (στα αγγλικά)</a>.</p></div>
+          </details>
+          <details>
+            <summary>Ποιες ποιότητες μπορώ να επιλέξω;</summary>
+            <div class="a"><p>Μια σύντομη λίστα, γιατί αυτό αρκεί στους περισσότερους: <strong>Καλύτερη</strong> (η υψηλότερη ποιότητα που μπορεί να δείξει η οθόνη σας· σε Mac, κάποια που ανοίγει το QuickTime όταν υπάρχει μία με 720p ή περισσότερο), <strong>Μικρότερο μέγεθος</strong> (ένα βήμα πιο κάτω), <strong>Εξοικονόμηση δεδομένων</strong> (συνήθως 480p) και <strong>Μόνο ήχος</strong>. Καθεμία δείχνει το εκτιμώμενο μέγεθός της πριν από τη λήψη, όταν μπορεί να υπολογιστεί. Οι ποιότητες πάνω από τις δυνατότητες της οθόνης σας εμφανίζονται χωριστά, και το <strong>Όριο μεγέθους</strong> διαλέγει την καλύτερη κάτω από το μέγεθος που γράφετε.</p></div>
+          </details>
+          <details>
+            <summary>Σε ποιες μορφές αποθηκεύει;</summary>
+            <div class="a"><p>Το βίντεο όπως το παρέχει ο ιστότοπος, χωρίς μετατροπή: συνήθως <code>MP4</code>, μερικές φορές <code>WebM</code>. Το <strong>Μόνο ήχος</strong> αποθηκεύεται ως <code>M4A</code> ή <code>WebM</code> ή, από την έκδοση 0.8.0, ως <code>MP3</code> αν το επιλέξετε: αυτός ο ήχος μετατρέπεται στη συσκευή σας.</p></div>
+          </details>
+          <details>
+            <summary>Γιατί ένα βίντεο 4K δεν παίζει στο QuickTime;</summary>
+            <div class="a"><p>Το QuickTime δεν μπορεί να παίξει κάθε είδος βίντεο. Πολλοί ιστότοποι, ανάμεσά τους και το YouTube, προσφέρουν τις ποιότητες πάνω από 1080p κυρίως σε ένα είδος που λέγεται VP9 και δεν το ανοίγει το QuickTime· το ίδιο το αρχείο είναι εντάξει και παίζει, για παράδειγμα, στο VLC. Από την έκδοση 0.8.0 το PartSave παίρνει μια εκδοχή που παίζει το QuickTime του Mac σας όποτε τη δίνει ο ιστότοπος, και σας ενημερώνει κάτω από το μενού όταν δεν υπάρχει. Έως 1080p τα περισσότερα βίντεο παίζουν στο QuickTime.</p></div>
+          </details>
+          <details>
+            <summary>Κατεβάζει προστατευμένα (DRM) βίντεο ή λίστες αναπαραγωγής;</summary>
+            <div class="a"><p>Όχι. Τα βίντεο με προστασία αντιγραφής εντοπίζονται και δεν κατεβαίνουν, και οι λίστες αναπαραγωγής δεν υποστηρίζονται: κατεβάζετε ένα βίντεο τη φορά.</p></div>
+          </details>
+          <details>
+            <summary>Πού πηγαίνουν τα αρχεία μου;</summary>
+            <div class="a"><p>Στον φάκελο λήψεων του προγράμματος περιήγησης, με το όνομα του βίντεο· στο Safari, στον φάκελο «Λήψεις». Από την έκδοση 0.6.0 μπορείτε να αλλάξετε το όνομα και να επιλέξετε έναν φάκελο μέσα σε αυτόν. Αν υπάρχει ήδη αρχείο με αυτό το όνομα, το νέο παίρνει <code>(1)</code>, <code>(2)</code> και ούτω καθεξής, ώστε να μην αντικαθίσταται τίποτα.</p></div>
+          </details>
+          <details>
+            <summary>Ποιες γλώσσες μιλά;</summary>
+            <div class="a"><p>Από την έκδοση 0.8.0, η επέκταση και αυτός ο ιστότοπος διατίθενται σε 27 γλώσσες. Το PartSave χρησιμοποιεί τη γλώσσα του προγράμματος περιήγησής σας· για να επιλέξετε άλλη, ανοίξτε <strong>Ρυθμίσεις</strong> και μετά <strong>Γλώσσα</strong>. Δεν κοιτάζει ποτέ πού βρίσκεστε. Οι Όροι Χρήσης και η σελίδα απορρήτου είναι στα αγγλικά.</p></div>
+          </details>
+          <details>
+            <summary>Συλλέγει η επέκταση τα δεδομένα μου;</summary>
+            <div class="a"><p>Μόνο αν επιλέξετε να τα κοινοποιήσετε. Τα δεδομένα χρήσης και οι αναφορές σφαλμάτων είναι ανενεργά αν δεν τα ενεργοποιήσετε (πρέπει να είστε 18 ετών και άνω), και μπορείτε να το αλλάξετε ανά πάσα στιγμή στις <strong>Ρυθμίσεις</strong> του αναδυόμενου παραθύρου. Η επέκταση δεν στέλνει ποτέ τις διευθύνσεις των σελίδων ή των βίντεο που ανοίγετε, τίτλους βίντεο, ονόματα αρχείων ή το ιστορικό σας. Η <a href="/extension/privacy/">σελίδα απορρήτου της επέκτασης</a> (στα αγγλικά) αναφέρει ακριβώς τι στέλνεται.</p></div>
+          </details>
+          <details>
+            <summary>Η επέκτασή μου ονομάζεται Video Downloader. Είναι η ίδια;</summary>
+            <div class="a"><p>Ναι. Ονομαζόταν Video Downloader πριν από την έκδοση 0.5.0. Εκείνες οι εκδόσεις δεν έχουν «Αποθήκευση τμήματος», δείχνουν το πλήθος των βίντεο που βρέθηκαν πάνω στο κουμπί της γραμμής εργαλείων και ανοίγουν μια σελίδα καλωσορίσματος μετά την εγκατάσταση. Το Edge και το Firefox ενημερώνουν μόνα τους την επέκταση όταν βγει νέα έκδοση για αυτά. Περισσότερα στη <a href="/el/extension/#older-versions">σελίδα της επέκτασης</a>.</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>Τι έγινε η εφαρμογή για υπολογιστή;</summary>
+            <div class="a"><p>Η εφαρμογή Video Downloader για macOS, Windows και Linux αποσύρθηκε τον Δεκέμβριο του 2026: η επέκταση κάνει πλέον τα πάντα μόνη της. Η έκδοση 0.3.0 συνεχίζει να λειτουργεί, αλλά δεν θα έχει άλλες ενημερώσεις. Τα αρχεία εγκατάστασής της παραμένουν στις <a href="https://github.com/emailatravi/video-downloader-releases/releases">εκδόσεις στο GitHub</a>, και οι <a href="/terms/">Όροι Χρήσης</a> και η <a href="/privacy/">Πολιτική Απορρήτου</a> της (στα αγγλικά) παραμένουν σε αυτόν τον ιστότοπο.</p></div>
+          </details>
+          <details>
+            <summary>Με παρακολουθεί αυτός ο ιστότοπος;</summary>
+            <div class="a"><p>Μόνο ανώνυμη καταμέτρηση επισκέψεων. Ο ιστότοπος χρησιμοποιεί το Cloudflare Web Analytics, που δεν τοποθετεί cookies, δεν δημιουργεί ψηφιακό αποτύπωμά σας και δεν συλλέγει προσωπικά δεδομένα. Τι στέλνει η επέκταση, μόνο αν το επιλέξετε, αναφέρεται στη <a href="/extension/privacy/">σελίδα απορρήτου της (στα αγγλικά)</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>Έτοιμο <span class="grad">όποτε θέλετε.</span></h2>
+          <p>Ξεκινήστε ένα βίντεο, διαλέξτε μέγεθος και συνεχίστε τη μέρα σας.</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">Αποκτήστε την επέκταση</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">Διαβάστε τους Όρους (στα αγγλικά)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/el/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="Υποσέλιδο">
+        <a href="#download">Αποκτήστε την επέκταση</a> <a href="#faq">Συχνές ερωτήσεις</a> <a href="/extension/terms/">Όροι Χρήσης (στα αγγλικά)</a> <a href="/extension/privacy/">Απόρρητο (στα αγγλικά)</a> <a href="#faq-desktop-app">Εφαρμογή για υπολογιστή (αποσύρθηκε)</a> <a href="mailto:video.downloader@techutil.app">Επικοινωνία</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil. Το PartSave δημιουργήθηκε από την TechUtil. Δεν συνδέεται με κανέναν ιστότοπο. Τα ονόματα ιστότοπων είναι εμπορικά σήματα των κατόχων τους. Αυτός ο ιστότοπος μετρά τις επισκέψεις με το Cloudflare Web Analytics, που δεν χρησιμοποιεί cookies και δεν συλλέγει προσωπικά δεδομένα. Η επέκταση στέλνει δεδομένα χρήσης και αναφορές σφαλμάτων μόνο αν το επιλέξετε· δείτε τη <a href="/extension/privacy/">σελίδα απορρήτου της (στα αγγλικά)</a>.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

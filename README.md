@@ -20,6 +20,21 @@ then points the main button there for that browser. Also update the note under t
 `llms.txt`. The first screen shows five features in turn (`assets/tour.css`, `assets/tour.js`): show only what the released version does. The pictures of the popup are HTML drawn after `extension/src/popup.css` in the source
 repo: change them when the popup's design changes.
 
+## Languages
+
+The home page, the extension's page, What's new and the page after removal are in 27 languages. The English pages are written by hand; the others
+(`de/`, `ja/` …), the menu of languages, the `hreflang` links and `sitemap.xml` are written by `scripts/build-languages.mjs` from them and
+`languages/<path>.json`. Never edit a page under a language's folder.
+
+After a change to an English page:
+
+1. `node scripts/build-languages.mjs --texts` writes the pages' texts to `languages/en.json`; the diff shows what is new.
+2. Put each new text's translation into every `languages/<path>.json`. Version numbers are `{1}`, so a release alone needs no translating.
+3. `node scripts/build-languages.mjs` writes the pages. It stops at a text without a translation. `--check` before a push says whether all are current.
+
+Nobody is redirected: a visitor whose browser prefers another language sees one line with a link. The Terms of Use and the Privacy Policy are in
+English only. No native speaker has checked the translations.
+
 ## Notices to desktop-app users
 
 The desktop app (v0.2.x, v0.3.0) reads `config.json` at launch and once a day:

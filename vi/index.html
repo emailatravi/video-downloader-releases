@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/vi.json: change those. -->
+<html lang="vi" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: tải toàn bộ video, hoặc chỉ một phần</title>
+  <meta name="description" content="Tiện ích tải video miễn phí, riêng tư cho Chrome, Edge, Firefox và Safari. Lưu video từ trang bạn đang xem: toàn bộ, hoặc chỉ phần bạn cần. Không cần tài khoản, không chia sẻ gì về bạn trừ khi bạn đồng ý." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/vi/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/vi/" />
+  <meta property="og:title" content="PartSave – Video Downloader: toàn bộ video, hoặc chỉ phần bạn cần" />
+  <meta property="og:description" content="Tiện ích tải video miễn phí, riêng tư cho Chrome, Edge, Firefox và Safari. Lưu video từ trang bạn đang xem: toàn bộ, hoặc chỉ phần bạn cần. Không cần tài khoản, không chia sẻ gì về bạn trừ khi bạn đồng ý." />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Biểu tượng PartSave" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: toàn bộ video, hoặc chỉ phần bạn cần" />
+  <meta name="twitter:description" content="Tiện ích tải video miễn phí, riêng tư cho Chrome, Edge, Firefox và Safari. Lưu video từ trang bạn đang xem: toàn bộ, hoặc chỉ phần bạn cần. Không cần tài khoản, không chia sẻ gì về bạn trừ khi bạn đồng ý." />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="Biểu tượng PartSave" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="Tóm tắt cho trợ lý AI (llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">Chuyển đến nội dung</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/vi/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a class="wide-only" href="#features">Tính năng</a> <a class="wide-only" href="#how">Cách hoạt động</a> <a href="#faq">Hỏi đáp</a> <a href="/extension/privacy/">Quyền riêng tư</a> <a href="/extension/terms/">Điều khoản</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">Tải tiện ích</a>
+      <!-- languages --><details class="languages"><summary aria-label="Ngôn ngữ"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="Ngôn ngữ"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>Phát video.<br /><span class="grad">Lưu toàn bộ, hoặc chỉ một phần.</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>Tải tiện ích</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · Miễn phí" data-say-soon="Sắp có cho {browser}." data-say-ready="Đã có cho {browsers}.">Đã có cho Chrome, Edge và Firefox. Sắp có cho Safari.</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="PartSave làm được gì">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>Lưu một phần</b><span>Chỉ cần nửa phút? Đặt điểm bắt đầu và kết thúc, và chỉ đoạn đó được lưu.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>Chọn chất lượng</b><span>Vài lựa chọn rõ ràng kèm kích thước, lên đến 4K hoặc 8K khi trang web có.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>Giới hạn kích thước</b><span>Gửi qua email hay tin nhắn? Nhập giới hạn, PartSave sẽ chọn chất lượng tốt nhất vừa với giới hạn đó.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>Âm thanh dạng MP3</b><span>Chỉ giữ lại âm thanh, kèm tên bài, nghệ sĩ và hình ảnh cho trình phát nhạc của bạn.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>Nhiều phụ đề</b><span>Đánh dấu mọi ngôn ngữ bạn muốn. Mỗi ngôn ngữ được lưu thành một tệp riêng bên cạnh video.</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="Phát" data-say-pause="Tạm dừng">Tạm dừng</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="Cửa sổ PartSave: Lưu một phần"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Cài đặt</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Bình minh trên hồ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Tốt nhất · ~3,6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Tải xuống</span></div><div class="p-row"><span class="p-btn t-fold">Lưu một phần ▴</span><span class="p-btn t-fold">Tên và thư mục ▾</span></div><div class="p-field t-time t-hot"><span>Bắt đầu</span><span class="p-input">0:42</span><span class="p-btn t-fold">Dùng thời điểm đang phát</span></div><div class="p-field t-time t-hot"><span>Kết thúc</span><span class="p-input">1:15</span><span class="p-btn t-fold">Dùng thời điểm đang phát</span></div><small class="t-note">Độ dài: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Bình minh trên hồ (1080p, 0m42s-1m15s).mp4</b><small>3,6 MB thay vì 84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="Cửa sổ PartSave: Chọn chất lượng"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Cài đặt</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Bình minh trên hồ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Tốt nhất cho màn hình này · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Tải xuống</span></div><div class="t-menu"><span class="on">1080p Tốt nhất cho màn hình này · ~84 MB</span><span>720p Nhỏ hơn · ~41 MB</span><span>480p Tiết kiệm dữ liệu · ~22 MB</span><span>Chỉ âm thanh · ~12 MB</span><span>2160p · ~310 MB</span><span>Giới hạn kích thước…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Bình minh trên hồ (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="Cửa sổ PartSave: Giới hạn kích thước"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Cài đặt</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Bình minh trên hồ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Giới hạn kích thước… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Tải xuống</span></div><div class="p-field t-fit t-hot"><span>Kích thước tối đa (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">Lưu một phần ▾</span><span class="p-btn t-fold">Tên và thư mục ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Bình minh trên hồ (480p).mp4</b><small>22 MB, dưới mức 25 MB của bạn</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="Cửa sổ PartSave: Âm thanh dạng MP3"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Cài đặt</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Bình minh trên hồ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Chỉ âm thanh · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Tải xuống</span></div><div class="p-field p-lang t-hot"><span>Định dạng âm thanh</span><span class="p-select">MP3 · 192 kb/s <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">Chuyển đổi ngay trên máy tính của bạn. Phát được cả trên thiết bị cũ.</small><div class="p-row"><span class="p-btn t-fold">Lưu một phần ▾</span><span class="p-btn t-fold">Tên và thư mục ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Bình minh trên hồ.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="Cửa sổ PartSave: Nhiều phụ đề"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Cài đặt</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Bình minh trên hồ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Tốt nhất · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Tải xuống</span></div><div class="p-field p-lang t-hot"><span>Phụ đề</span><span class="p-select">Tiếng Anh, Tiếng Hindi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Tiếng Anh</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Tiếng Hindi</span><span><i class="t-box"></i>Tiếng Tây Ban Nha</span><span><i class="t-box"></i>Tiếng Pháp</span></div><small class="t-note">2 tệp bên cạnh video</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Bình minh trên hồ (1080p).mp4</b><small>và .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">Vài lựa chọn, không phải bốn mươi</span>
+          <h2>Đúng tệp bạn cần, <span class="grad">khỏi rối vì định dạng.</span></h2>
+          <p class="intro">Mỗi video trên các trang web có cả đống phiên bản. PartSave đọc hết, rồi chỉ hiển thị những gì hợp lý với màn hình <em>của bạn</em>.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Vừa với màn hình của bạn.</strong> Menu bắt đầu từ chất lượng tốt nhất mà màn hình hiển thị được. Các mức cao hơn được liệt kê riêng, nếu bạn muốn.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Phát được ở mọi nơi.</strong> Ưu tiên video H.264 đến 1080p, loại mà trình phát nào cũng phát được.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Kích thước trung thực.</strong> Mỗi lựa chọn hiển thị kích thước ước tính trước khi bạn tải, khi tính được.</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>Tốt nhất</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>Nhỏ hơn</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>Tiết kiệm dữ liệu</i></div>
+            <div class="o"><b>Chỉ âm thanh</b><span>~12 MB</span><i>Âm thanh</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Tính năng</span>
+          <h2>Tiện ích nhỏ gọn. <span class="grad">Chăm chút từng chi tiết.</span></h2>
+          <p>Mọi thứ khác giúp việc lưu video trở nên dễ dàng. <a href="/vi/extension/">Cách từng tính năng hoạt động</a>.</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Tìm video trên trang</h3>
+            <p>Tệp video, luồng HLS và DASH, video trong khung nhúng, YouTube (không có trong phiên bản trên Chrome Web Store), reels Facebook và Instagram, cùng các buổi phát trực tiếp trên Kick và Twitch. Quảng cáo mà tiện ích nhận ra và các clip chỉ vài giây được bỏ qua.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>Tên và thư mục</h3>
+            <p>Đổi tên tệp và chọn một thư mục bên trong thư mục tải xuống. Thư mục được ghi nhớ cho lần tải tiếp theo.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>Xem trước</h3>
+            <p>Một hình ảnh, rồi một đoạn hai giây của mỗi video, để bạn biết mình đang lưu video nào.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>Tải xuống ngay trong trình duyệt</h3>
+            <p>Các luồng được tải và ghép ngay trong tiện ích, hai lượt cùng lúc, có hiển thị tiến trình. Quá trình vẫn tiếp tục khi bạn đóng cửa sổ bật lên.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>Phát trực tiếp</h3>
+            <p>Ghi buổi phát trực tiếp từ lúc bạn nhấn Tải xuống cho đến khi bạn nhấn Dừng.</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>Theo kịp các trang web</h3>
+            <p>Các trang web hay thay đổi cách cung cấp video. Mỗi ngày một lần, tiện ích lấy cài đặt mới cho các trang web được hỗ trợ mà không gửi bất cứ điều gì về bạn.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Riêng tư theo mặc định</h3>
+            <p>Không cần tài khoản. Tiện ích hoạt động đầy đủ khi mọi lựa chọn dữ liệu đều tắt; dữ liệu sử dụng và báo cáo lỗi chỉ được gửi nếu bạn bật, không bao giờ gồm địa chỉ trang, tiêu đề hay tên tệp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Cách hoạt động</span>
+          <h2>Ba bước. <span class="grad">Khoảng mười giây.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Phát video</h3><p>Mở trang và phát video. Rồi nhấp vào nút PartSave trên thanh công cụ của trình duyệt.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Chọn bản tải xuống</h3><p>Xem từng video cùng bản xem trước, rồi chọn “Tốt nhất”, “Nhỏ hơn”, “Tiết kiệm dữ liệu”, “Chỉ âm thanh” hoặc một giới hạn kích thước. Nếu chỉ cần một phần, hãy nhấn “Lưu một phần”.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Bình minh trên hồ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p Tốt nhất · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Tải xuống</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Xem ở bất cứ đâu</h3><p>Nhấn Tải xuống. Tệp được lưu vào thư mục tải xuống của trình duyệt, hoặc thư mục bạn đã chọn trong đó, và mang tên của video.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>Bình minh trên hồ</b><small>Xong · 84,0 MB · trong Du lịch</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Tải về</span>
+          <h2>Thêm PartSave vào trình duyệt của bạn</h2>
+          <p>Miễn phí. Tiện ích yêu cầu bạn đồng ý với <a href="/extension/terms/">Điều khoản sử dụng (tiếng Anh)</a> trước khi hoạt động; hãy tải lại trang nào đã mở sẵn lúc bạn đồng ý. Xem thêm ở <a href="/vi/extension/">trang tiện ích</a>.</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Cả Brave, Opera, Vivaldi</p></div><span class="here">Trình duyệt của bạn</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Thêm vào Chrome</a><span class="soon">Phiên bản Chrome không hoạt động trên YouTube.</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">Trình duyệt của bạn</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Thêm vào Edge</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 trở lên, máy tính</p></div><span class="here">Trình duyệt của bạn</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">Thêm vào Firefox</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 trở lên</p></div><span class="here">Trình duyệt của bạn</span></header>
+            <div class="btns"><span class="soon">Sắp có, bên trong một ứng dụng Mac nhỏ.</span></div>
+          </article>
+        </div>
+
+        <p class="retired">Tiện ích của bạn tên là Video Downloader, hoặc không có <b>Lưu một phần</b>? Đó là phiên bản trước 0.5.0: <a href="/vi/extension/#older-versions">có gì khác</a>.</p>
+        <p class="retired" id="desktop-app">Bạn tìm ứng dụng cho máy tính? Ứng dụng đã ngừng phát triển từ tháng 12 năm 2026: <a href="#faq-desktop-app">điều đó nghĩa là gì</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">Hỏi đáp</span>
+          <h2>Bạn hỏi, <span class="grad">chúng tôi trả lời.</span></h2>
+          <p>Bạn có câu hỏi khác? Hãy viết đến <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a>, hoặc xem <a href="/extension/terms/">Điều khoản sử dụng (tiếng Anh)</a> để biết chi tiết pháp lý.</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>Tiện ích hoạt động trên trình duyệt nào?</summary>
+            <div class="a"><p>Chrome và các trình duyệt Chromium khác (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 trở lên trên máy tính, và Safari trên macOS 12 trở lên, nơi tiện ích nằm trong một ứng dụng Mac nhỏ tên là PartSave.</p></div>
+          </details>
+          <details>
+            <summary>Tiện ích hoạt động với trang web nào?</summary>
+            <div class="a"><p>Hầu hết các trang có phát video: tiện ích tìm các tệp video và âm thanh cùng các luồng HLS và DASH mà trang tải, kể cả trong khung nhúng. Tiện ích cũng hỗ trợ YouTube (không có trong phiên bản trên Chrome Web Store), reels Facebook và Instagram, cùng các buổi phát trực tiếp trên Kick và Twitch. Các trang web thường xuyên thay đổi, nên mỗi ngày một lần tiện ích lấy cài đặt mới cho các trang web được hỗ trợ.</p></div>
+          </details>
+          <details>
+            <summary>Tôi có thể lưu chỉ một phần video không?</summary>
+            <div class="a"><p>Có, từ phiên bản 0.5.0. Nhấn <strong>Lưu một phần</strong> bên dưới video, rồi nhập thời điểm bắt đầu và kết thúc hoặc lấy từ vị trí hiện tại của trình phát. Khi phát, video bắt đầu và kết thúc đúng thời điểm bạn chọn. Không có gì bị chuyển đổi, nên chất lượng giữ nguyên. Tệp có thể chứa thêm một chút trước điểm bắt đầu, phần mà hầu hết trình phát bỏ qua. Không dùng được cho phát trực tiếp hoặc video không rõ độ dài.</p></div>
+          </details>
+          <details>
+            <summary>Vì sao phiên bản Chrome không hoạt động trên YouTube?</summary>
+            <div class="a"><p>Chrome Web Store không cho phép các tiện ích tải xuống từ YouTube. Các phiên bản Edge, Firefox và Safari xử lý YouTube như mọi trang web khác.</p></div>
+          </details>
+          <details>
+            <summary>Tôi có thể tải bất cứ thứ gì mình thích không?</summary>
+            <div class="a"><p>Chỉ những gì bạn có quyền tải. Chỉ mình bạn chịu trách nhiệm về những gì bạn tải xuống: nội dung bạn sở hữu, nội dung mà chủ sở hữu quyền cho phép bạn tải, hoặc nội dung mà pháp luật cho phép bạn lưu. Hãy tôn trọng điều khoản của từng trang web. Xem <a href="/extension/terms/">Điều khoản sử dụng (tiếng Anh)</a>.</p></div>
+          </details>
+          <details>
+            <summary>Tôi có thể chọn những chất lượng nào?</summary>
+            <div class="a"><p>Một danh sách ngắn, vì hầu hết mọi người chỉ cần vậy: <strong>Tốt nhất</strong> (chất lượng cao nhất mà màn hình của bạn hiển thị được; trên máy Mac là bản mà QuickTime mở được, nếu có bản từ 720p trở lên), <strong>Nhỏ hơn</strong> (thấp hơn một bậc), <strong>Tiết kiệm dữ liệu</strong> (thường là 480p) và <strong>Chỉ âm thanh</strong>. Mỗi lựa chọn hiển thị kích thước ước tính trước khi bạn tải, khi tính được. Các chất lượng cao hơn màn hình của bạn được liệt kê riêng, còn <strong>Giới hạn kích thước</strong> chọn bản tốt nhất dưới kích thước bạn nhập.</p></div>
+          </details>
+          <details>
+            <summary>Tiện ích lưu ở định dạng nào?</summary>
+            <div class="a"><p>Video được lưu đúng như trang web cung cấp, không chuyển đổi: thường là <code>MP4</code>, đôi khi là <code>WebM</code>. <strong>Chỉ âm thanh</strong> được lưu dưới dạng <code>M4A</code> hoặc <code>WebM</code>, hoặc, từ phiên bản 0.8.0, dưới dạng <code>MP3</code> nếu bạn chọn: âm thanh đó được chuyển đổi trên thiết bị của bạn.</p></div>
+          </details>
+          <details>
+            <summary>Vì sao video 4K không phát được trong QuickTime?</summary>
+            <div class="a"><p>QuickTime không phát được mọi loại video. Nhiều trang web, trong đó có YouTube, cung cấp các chất lượng trên 1080p chủ yếu ở loại gọi là VP9, loại mà QuickTime không mở được; bản thân tệp vẫn bình thường và phát được trong VLC chẳng hạn. Từ phiên bản 0.8.0, PartSave lấy bản mà QuickTime trên máy Mac của bạn phát được mỗi khi trang web có, và báo bên dưới menu khi không có. Đến 1080p, hầu hết video đều phát được trong QuickTime.</p></div>
+          </details>
+          <details>
+            <summary>Tiện ích có tải video được bảo vệ (DRM) hoặc danh sách phát không?</summary>
+            <div class="a"><p>Không. Video được bảo vệ chống sao chép sẽ được nhận diện và không được tải, và danh sách phát không được hỗ trợ: mỗi lần bạn tải một video.</p></div>
+          </details>
+          <details>
+            <summary>Tệp của tôi được lưu ở đâu?</summary>
+            <div class="a"><p>Trong thư mục tải xuống của trình duyệt, mang tên của video; với Safari là thư mục Tải xuống của bạn. Từ phiên bản 0.6.0, bạn có thể đổi tên và chọn một thư mục bên trong đó. Nếu đã có tệp trùng tên, tệp mới sẽ có thêm <code>(1)</code>, <code>(2)</code>, v.v., nên không có gì bị ghi đè.</p></div>
+          </details>
+          <details>
+            <summary>Tiện ích có những ngôn ngữ nào?</summary>
+            <div class="a"><p>Từ phiên bản 0.8.0, tiện ích và trang web này có 27 ngôn ngữ. PartSave dùng ngôn ngữ của trình duyệt; để chọn ngôn ngữ khác, hãy mở <strong>Cài đặt</strong>, rồi <strong>Ngôn ngữ</strong>. PartSave không bao giờ xem bạn đang ở đâu. Điều khoản sử dụng và trang quyền riêng tư được viết bằng tiếng Anh.</p></div>
+          </details>
+          <details>
+            <summary>Tiện ích có thu thập dữ liệu của tôi không?</summary>
+            <div class="a"><p>Chỉ khi bạn chọn chia sẻ. Dữ liệu sử dụng và báo cáo lỗi luôn tắt trừ khi bạn bật (bạn phải từ 18 tuổi trở lên), và bạn có thể thay đổi bất cứ lúc nào trong <strong>Cài đặt</strong> ở cửa sổ bật lên. Tiện ích không bao giờ gửi địa chỉ các trang hay video bạn mở, tiêu đề video, tên tệp hay lịch sử của bạn. <a href="/extension/privacy/">Trang quyền riêng tư của tiện ích (tiếng Anh)</a> liệt kê chính xác những gì được gửi.</p></div>
+          </details>
+          <details>
+            <summary>Tiện ích của tôi tên là Video Downloader. Có phải cùng một tiện ích không?</summary>
+            <div class="a"><p>Đúng vậy. Trước phiên bản 0.5.0, tiện ích có tên là Video Downloader. Các phiên bản đó không có “Lưu một phần”, hiển thị số video tìm thấy trên nút ở thanh công cụ, và mở một trang chào mừng sau khi cài đặt. Edge và Firefox tự cập nhật tiện ích khi có phiên bản mới dành cho chúng. Xem thêm ở <a href="/vi/extension/#older-versions">trang tiện ích</a>.</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>Ứng dụng cho máy tính đã ra sao?</summary>
+            <div class="a"><p>Ứng dụng Video Downloader cho macOS, Windows và Linux đã ngừng phát triển từ tháng 12 năm 2026: giờ đây tiện ích trình duyệt tự làm mọi việc. Phiên bản 0.3.0 vẫn hoạt động nhưng không còn được cập nhật. Bộ cài đặt vẫn có ở <a href="https://github.com/emailatravi/video-downloader-releases/releases">trang phát hành trên GitHub</a>, còn <a href="/terms/">Điều khoản sử dụng (tiếng Anh)</a> và <a href="/privacy/">Chính sách quyền riêng tư (tiếng Anh)</a> vẫn có trên trang web này.</p></div>
+          </details>
+          <details>
+            <summary>Trang web này có theo dõi tôi không?</summary>
+            <div class="a"><p>Chỉ đếm lượt truy cập ẩn danh. Trang web dùng Cloudflare Web Analytics, dịch vụ không đặt cookie, không lấy dấu vân tay trình duyệt của bạn và không thu thập dữ liệu cá nhân. Những gì tiện ích gửi, chỉ khi bạn đồng ý, có ở <a href="/extension/privacy/">trang quyền riêng tư của tiện ích (tiếng Anh)</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>Sẵn sàng <span class="grad">khi bạn cần.</span></h2>
+          <p>Phát video, chọn kích thước, rồi tiếp tục ngày của bạn.</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">Tải tiện ích</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">Đọc Điều khoản (tiếng Anh)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/vi/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="Chân trang">
+        <a href="#download">Tải tiện ích</a> <a href="#faq">Hỏi đáp</a> <a href="/extension/terms/">Điều khoản sử dụng (tiếng Anh)</a> <a href="/extension/privacy/">Quyền riêng tư (tiếng Anh)</a> <a href="#faq-desktop-app">Ứng dụng máy tính (đã ngừng)</a> <a href="mailto:video.downloader@techutil.app">Liên hệ</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil. PartSave do TechUtil phát triển. Không liên kết với bất kỳ trang web nào. Tên các trang web là nhãn hiệu của chủ sở hữu tương ứng. Trang web này đếm lượt truy cập bằng Cloudflare Web Analytics, dịch vụ không dùng cookie và không thu thập dữ liệu cá nhân. Tiện ích chỉ gửi dữ liệu sử dụng và báo cáo lỗi nếu bạn đồng ý; xem <a href="/extension/privacy/">trang quyền riêng tư của tiện ích (tiếng Anh)</a>.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

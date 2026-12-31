@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/tr.json: change those. -->
+<html lang="tr" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: videonun tamamını veya bir kısmını indirin</title>
+  <meta name="description" content="Chrome, Edge, Firefox ve Safari için ücretsiz, gizliliğe saygılı video indirme uzantısı. İzlediğiniz sayfadaki videonun tamamını veya yalnızca gereken kısmını kaydedin. Hesap gerekmez, siz izin vermedikçe hakkınızda hiçbir şey paylaşılmaz." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/tr/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/tr/" />
+  <meta property="og:title" content="PartSave – Video Downloader: videonun tamamı veya yalnızca size gereken kısmı" />
+  <meta property="og:description" content="Chrome, Edge, Firefox ve Safari için ücretsiz, gizliliğe saygılı video indirme uzantısı. İzlediğiniz sayfadaki videonun tamamını veya yalnızca gereken kısmını kaydedin. Hesap gerekmez, siz izin vermedikçe hakkınızda hiçbir şey paylaşılmaz." />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PartSave simgesi" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: videonun tamamı veya yalnızca size gereken kısmı" />
+  <meta name="twitter:description" content="Chrome, Edge, Firefox ve Safari için ücretsiz, gizliliğe saygılı video indirme uzantısı. İzlediğiniz sayfadaki videonun tamamını veya yalnızca gereken kısmını kaydedin. Hesap gerekmez, siz izin vermedikçe hakkınızda hiçbir şey paylaşılmaz." />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="PartSave simgesi" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="Yapay zekâ asistanları için özet (llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">İçeriğe geç</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/tr/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="Ana menü">
+        <a class="wide-only" href="#features">Özellikler</a> <a class="wide-only" href="#how">Nasıl çalışır?</a> <a href="#faq">SSS</a> <a href="/extension/privacy/">Gizlilik</a> <a href="/extension/terms/">Koşullar</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">Uzantıyı edinin</a>
+      <!-- languages --><details class="languages"><summary aria-label="Dil"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="Dil"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>Videoyu oynatın.<br /><span class="grad">Tamamını veya bir kısmını kaydedin.</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>Uzantıyı edinin</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · Ücretsiz" data-say-soon="{browser} için yakında." data-say-ready="{browsers} için şimdi hazır.">Chrome, Edge ve Firefox için şimdi hazır. Safari sürümü yakında geliyor.</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="PartSave neler yapar?">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>Bir kısmını kaydet</b><span>Yalnızca yarım dakikası mı lazım? Başlangıcı ve bitişi belirleyin, sadece o kısım kaydedilsin.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>Kaliteyi seçin</b><span>Boyutlarıyla birlikte birkaç net seçenek; sitede varsa 4K veya 8K’ya kadar.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>Boyuta sığdır</b><span>E-postayla mı, sohbetten mi göndereceksiniz? Sınırı yazın, PartSave sığan en iyi kaliteyi seçsin.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>MP3 olarak ses</b><span>Yalnızca sesi saklayın; müzik çalarınız için başlığı, sanatçısı ve kapak resmiyle birlikte.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>Birden fazla altyazı</b><span>İstediğiniz tüm dilleri işaretleyin. Her biri videonun yanına ayrı bir dosya olarak kaydedilir.</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="Oynat" data-say-pause="Duraklat">Duraklat</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="PartSave penceresi: Bir kısmını kaydet"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ayarlar</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Gölde gün doğumu</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p En iyi · ~3,6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">İndir</span></div><div class="p-row"><span class="p-btn t-fold">Bir kısmını kaydet ▴</span><span class="p-btn t-fold">Ad ve klasör ▾</span></div><div class="p-field t-time t-hot"><span>Başlangıç</span><span class="p-input">0:42</span><span class="p-btn t-fold">Şu anki süreyi kullan</span></div><div class="p-field t-time t-hot"><span>Bitiş</span><span class="p-input">1:15</span><span class="p-btn t-fold">Şu anki süreyi kullan</span></div><small class="t-note">Uzunluk: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Gölde gün doğumu (1080p, 0m42s-1m15s).mp4</b><small>84 MB yerine 3,6 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="PartSave penceresi: Kaliteyi seçin"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ayarlar</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Gölde gün doğumu</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Bu ekran için en iyi · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">İndir</span></div><div class="t-menu"><span class="on">1080p Bu ekran için en iyi · ~84 MB</span><span>720p Daha küçük · ~41 MB</span><span>480p Veri tasarrufu · ~22 MB</span><span>Yalnızca ses · ~12 MB</span><span>2160p · ~310 MB</span><span>Boyuta sığdır…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Gölde gün doğumu (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="PartSave penceresi: Boyuta sığdır"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ayarlar</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Gölde gün doğumu</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Boyuta sığdır… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">İndir</span></div><div class="p-field t-fit t-hot"><span>En büyük boyut (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">Bir kısmını kaydet ▾</span><span class="p-btn t-fold">Ad ve klasör ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Gölde gün doğumu (480p).mp4</b><small>22 MB, 25 MB sınırınızın altında</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="PartSave penceresi: MP3 olarak ses"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ayarlar</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Gölde gün doğumu</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Yalnızca ses · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">İndir</span></div><div class="p-field p-lang t-hot"><span>Ses biçimi</span><span class="p-select">MP3 · 192 kb/sn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">Bilgisayarınızda dönüştürülür. Eski cihazlarda da çalar.</small><div class="p-row"><span class="p-btn t-fold">Bir kısmını kaydet ▾</span><span class="p-btn t-fold">Ad ve klasör ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Gölde gün doğumu.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="PartSave penceresi: Birden fazla altyazı"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Ayarlar</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Gölde gün doğumu</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p En iyi · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">İndir</span></div><div class="p-field p-lang t-hot"><span>Altyazılar</span><span class="p-select">İngilizce, Hintçe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>İngilizce</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Hintçe</span><span><i class="t-box"></i>İspanyolca</span><span><i class="t-box"></i>Fransızca</span></div><small class="t-note">Videonun yanında 2 dosya</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Gölde gün doğumu (1080p).mp4</b><small>ve .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">Kırk değil, birkaç seçenek</span>
+          <h2>Doğru dosya, <span class="grad">biçim karmaşası olmadan.</span></h2>
+          <p class="intro">Siteler her videonun bir yığın sürümünü sunar. PartSave hepsini okur, ardından yalnızca <em>sizin</em> ekranınız için anlamlı olanları gösterir.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Ekranınıza göre.</strong> Menü, ekranınızın gösterebileceği en iyi kaliteyle açılır. Daha yüksek olanlar, isterseniz diye ayrıca listelenir.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Her yerde oynar.</strong> 1080p’ye kadar, her oynatıcının açabildiği H.264 videoyu tercih eder.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Dürüst boyutlar.</strong> Her seçenek, hesaplanabildiğinde tahmini boyutunu indirmeden önce gösterir.</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>En iyi</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>Daha küçük</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>Veri tasarrufu</i></div>
+            <div class="o"><b>Yalnızca ses</b><span>~12 MB</span><i>Ses</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Özellikler</span>
+          <h2>Küçük bir uzantı. <span class="grad">İnce düşünülmüş ayrıntılar.</span></h2>
+          <p>Video kaydetmeyi kolaylaştıran diğer her şey. <a href="/tr/extension/">Her özellik nasıl çalışır?</a>.</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Sayfadaki videoları bulur</h3>
+            <p>Video dosyaları, HLS ve DASH akışları, çerçeve içindeki videolar, YouTube (Chrome Web Store sürümünde yok), Facebook ve Instagram Reels videoları, Kick ve Twitch canlı yayınları. Tanıdığı reklamlar ve birkaç saniyelik klipler listeye alınmaz.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>Ad ve klasör</h3>
+            <p>Dosyanın adını değiştirin, indirme klasörünüzün içinde bir klasör seçin. Klasör sonraki indirme için hatırlanır.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>Önizlemeler</h3>
+            <p>Her videonun önce bir resmi, sonra iki saniyelik bir klibi; böylece hangisini kaydettiğinizi bilirsiniz.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>Tarayıcıda indirme</h3>
+            <p>Akışlar uzantının içinde, ikişer ikişer indirilip birleştirilir; ilerlemeyi görürsünüz. Açılır pencereyi kapatsanız da devam eder.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>Canlı yayınlar</h3>
+            <p>Canlı yayını, İndir’e bastığınız andan Durdur’a basana kadar kaydedin.</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>Sitelere ayak uydurur</h3>
+            <p>Siteler videoları sunma biçimini değiştirir. Uzantı günde bir kez, hakkınızda hiçbir şey göndermeden, desteklenen siteler için güncel ayarları alır.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Gizlilik varsayılandır</h3>
+            <p>Hesap yok. Tüm veri seçenekleri kapalıyken de eksiksiz çalışır; kullanım verileri ve hata raporları yalnızca siz açarsanız gönderilir, sayfa adresleri, başlıklar veya dosya adları ise asla.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nasıl çalışır?</span>
+          <h2>Üç adım. <span class="grad">Yaklaşık on saniye.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Videoyu oynatın</h3><p>Sayfayı açıp videoyu oynatın. Ardından tarayıcınızın araç çubuğundaki PartSave düğmesine tıklayın.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>İndirmenizi seçin</h3><p>Her videoyu önizlemesiyle görün; “En iyi”, “Daha küçük”, “Veri tasarrufu”, “Yalnızca ses” veya sığacak bir boyut seçin. Yalnızca bir kısmı için “Bir kısmını kaydet”e basın.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Gölde gün doğumu</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p En iyi · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">İndir</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>İstediğiniz yerde izleyin</h3><p>İndir’e basın. Dosya, videonun adıyla tarayıcınızın indirme klasörüne veya onun içinde seçtiğiniz klasöre kaydedilir.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>Gölde gün doğumu</b><small>Bitti · 84,0 MB · Seyahat klasöründe</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Edinin</span>
+          <h2>PartSave’i tarayıcınıza ekleyin</h2>
+          <p>Ücretsiz. Çalışmadan önce <a href="/extension/terms/">Kullanım Koşulları’nı (İngilizce)</a> kabul etmenizi ister; kabul ettiğinizde zaten açık olan sayfaları yenileyin. Daha fazlası <a href="/tr/extension/">uzantı sayfasında</a>.</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Brave, Opera ve Vivaldi’de de</p></div><span class="here">Tarayıcınız</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Chrome’a ekle</a><span class="soon">Chrome sürümü YouTube’da çalışmaz.</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">Tarayıcınız</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Edge’e ekle</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 veya üzeri, masaüstü</p></div><span class="here">Tarayıcınız</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">Firefox’a ekle</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 veya üzeri</p></div><span class="here">Tarayıcınız</span></header>
+            <div class="btns"><span class="soon">Yakında, küçük bir Mac uygulamasının içinde.</span></div>
+          </article>
+        </div>
+
+        <p class="retired">Sizdekinin adı Video Downloader mı, yoksa <b>Bir kısmını kaydet</b> seçeneği mi yok? Demek ki 0.5.0 öncesi bir sürüm: <a href="/tr/extension/#older-versions">farklar neler?</a>.</p>
+        <p class="retired" id="desktop-app">Masaüstü uygulamasını mı arıyorsunuz? Aralık 2026’da kullanımdan kaldırıldı: <a href="#faq-desktop-app">bu ne anlama geliyor?</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">SSS</span>
+          <h2>Sorular <span class="grad">ve yanıtları.</span></h2>
+          <p>Başka bir şey mi var? <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a> adresine yazın veya hukuki ayrıntılar için <a href="/extension/terms/">Kullanım Koşulları’na (İngilizce)</a> bakın.</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>Hangi tarayıcılarda çalışır?</summary>
+            <div class="a"><p>Chrome ve diğer Chromium tarayıcıları (Brave, Opera, Vivaldi), Microsoft Edge, masaüstünde Firefox 128 veya üzeri ve macOS 12 veya üzerinde Safari; Safari’de PartSave adlı küçük bir Mac uygulamasının içinde gelir.</p></div>
+          </details>
+          <details>
+            <summary>Hangi web sitelerinde çalışır?</summary>
+            <div class="a"><p>Video oynatan sayfaların çoğunda: sayfanın yüklediği video ve ses dosyalarını, HLS ve DASH akışlarını, çerçeve içindekiler dahil bulur. YouTube’u (Chrome Web Store sürümünde yok), Facebook ve Instagram Reels videolarını, Kick ve Twitch canlı yayınlarını da destekler. Siteler sık değiştiği için uzantı, desteklenen sitelerin güncel ayarlarını günde bir kez alır.</p></div>
+          </details>
+          <details>
+            <summary>Bir videonun yalnızca bir kısmını kaydedebilir miyim?</summary>
+            <div class="a"><p>Evet, 0.5.0 sürümünden itibaren. Videonun altındaki <strong>Bir kısmını kaydet</strong>’e basın; başlangıç ve bitiş sürelerini yazın veya oynatıcının bulunduğu noktadan alın. Oynatma, seçtiğiniz sürelerde başlar ve biter. Hiçbir şey dönüştürülmez, bu yüzden kalite aynı kalır. Dosyada başlangıçtan önce biraz fazlalık olabilir; çoğu oynatıcı bunu atlar. Canlı yayınlarda ve uzunluğu bilinmeyen videolarda kullanılamaz.</p></div>
+          </details>
+          <details>
+            <summary>Chrome sürümü neden YouTube’da çalışmıyor?</summary>
+            <div class="a"><p>Chrome Web Store, YouTube’dan indirme yapan uzantılara izin vermiyor. Edge, Firefox ve Safari sürümleri YouTube’u diğer sitelerle aynı görür.</p></div>
+          </details>
+          <details>
+            <summary>İstediğim her şeyi indirebilir miyim?</summary>
+            <div class="a"><p>Yalnızca indirme hakkınız olanları. İndirdiklerinizden yalnızca siz sorumlusunuz: size ait içerikler, hak sahibinin indirmenize izin verdiği içerikler veya yasanın kaydetmenize izin verdiği içerikler. Her web sitesinin koşullarına uyun. Bkz. <a href="/extension/terms/">Kullanım Koşulları (İngilizce)</a>.</p></div>
+          </details>
+          <details>
+            <summary>Hangi kaliteleri seçebilirim?</summary>
+            <div class="a"><p>Kısa bir liste, çünkü çoğu kişiye bu yeter: <strong>En iyi</strong> (ekranınızın gösterebileceği en yüksek kalite; Mac’te, 720p veya üzeri varsa QuickTime’ın açtığı bir tanesi), <strong>Daha küçük</strong> (bir kademe aşağısı), <strong>Veri tasarrufu</strong> (genellikle 480p) ve <strong>Yalnızca ses</strong>. Her biri, hesaplanabildiğinde tahmini boyutunu indirmeden önce gösterir. Ekranınızın gösterdiğinden yüksek kaliteler ayrıca listelenir; <strong>Boyuta sığdır</strong> ise yazdığınız boyutun altındaki en iyi kaliteyi seçer.</p></div>
+          </details>
+          <details>
+            <summary>Hangi biçimlerde kaydeder?</summary>
+            <div class="a"><p>Videoyu sitenin sunduğu hâliyle, dönüştürmeden kaydeder: genellikle <code>MP4</code>, bazen <code>WebM</code>. <strong>Yalnızca ses</strong>, <code>M4A</code> veya <code>WebM</code> olarak ya da 0.8.0 sürümünden itibaren, seçerseniz <code>MP3</code> olarak kaydedilir; bu ses cihazınızda dönüştürülür.</p></div>
+          </details>
+          <details>
+            <summary>4K video neden QuickTime’da oynamıyor?</summary>
+            <div class="a"><p>QuickTime her tür videoyu oynatamaz. YouTube dahil birçok site, 1080p üzerindeki kaliteleri çoğunlukla QuickTime’ın açmadığı VP9 türünde sunar; dosyanın kendisi sağlamdır ve örneğin VLC’de oynar. 0.8.0 sürümünden itibaren PartSave, site sunduğu sürece Mac’inizdeki QuickTime’ın oynattığı bir sürümü alır, yoksa bunu menünün altında söyler. 1080p’ye kadar çoğu video QuickTime’da oynar.</p></div>
+          </details>
+          <details>
+            <summary>Korumalı (DRM) videoları veya oynatma listelerini indirir mi?</summary>
+            <div class="a"><p>Hayır. Kopya korumalı videolar algılanır ve indirilmez; oynatma listeleri de desteklenmez, her seferinde tek bir video indirirsiniz.</p></div>
+          </details>
+          <details>
+            <summary>Dosyalarım nereye kaydediliyor?</summary>
+            <div class="a"><p>Videonun adıyla tarayıcınızın indirme klasörüne; Safari’de İndirilenler klasörünüze. 0.6.0 sürümünden itibaren adı değiştirebilir ve bunun içinde bir klasör seçebilirsiniz. Aynı adda bir dosya varsa yenisine <code>(1)</code>, <code>(2)</code> gibi bir numara eklenir; hiçbir şeyin üzerine yazılmaz.</p></div>
+          </details>
+          <details>
+            <summary>Hangi dilleri konuşuyor?</summary>
+            <div class="a"><p>0.8.0 sürümünden itibaren uzantı ve bu web sitesi 27 dilde. PartSave tarayıcınızın dilini kullanır; başka bir dil seçmek için önce <strong>Ayarlar</strong>’ı, sonra <strong>Dil</strong>’i açın. Nerede olduğunuza asla bakmaz. Kullanım Koşulları ve gizlilik sayfası İngilizcedir.</p></div>
+          </details>
+          <details>
+            <summary>Uzantı verilerimi topluyor mu?</summary>
+            <div class="a"><p>Yalnızca paylaşmayı seçerseniz. Kullanım verileri ve hata raporları siz açmadıkça kapalıdır (18 yaşında veya üzerinde olmalısınız) ve bunu istediğiniz zaman açılır penceredeki <strong>Ayarlar</strong>’dan değiştirebilirsiniz. Uzantı, açtığınız sayfaların veya videoların adreslerini, video başlıklarını, dosya adlarını veya geçmişinizi asla göndermez. Tam olarak nelerin gönderildiği <a href="/extension/privacy/">uzantının gizlilik sayfasında (İngilizce)</a> listelenir.</p></div>
+          </details>
+          <details>
+            <summary>Uzantımın adı Video Downloader. Aynı uzantı mı?</summary>
+            <div class="a"><p>Evet. 0.5.0 sürümünden önce adı Video Downloader’dı. O sürümlerde “Bir kısmını kaydet” yoktur, bulunan video sayısı araç çubuğu düğmesinde görünür ve kurulumdan sonra bir karşılama sayfası açılır. Edge ve Firefox, kendileri için yeni bir sürüm çıktığında uzantıyı kendiliğinden günceller. Daha fazlası <a href="/tr/extension/#older-versions">uzantı sayfasında</a>.</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>Masaüstü uygulamasına ne oldu?</summary>
+            <div class="a"><p>macOS, Windows ve Linux için Video Downloader masaüstü uygulaması Aralık 2026’da kullanımdan kaldırıldı: artık her şeyi tarayıcı uzantısı tek başına yapıyor. 0.3.0 sürümü çalışmaya devam eder ama güncelleme almaz. Yükleyicileri <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub sürümler sayfasında</a>, <a href="/terms/">Kullanım Koşulları (İngilizce)</a> ve <a href="/privacy/">Gizlilik Politikası (İngilizce)</a> bu web sitesinde kalır.</p></div>
+          </details>
+          <details>
+            <summary>Bu web sitesi beni izliyor mu?</summary>
+            <div class="a"><p>Yalnızca anonim ziyaret sayıları tutulur. Web sitesi Cloudflare Web Analytics kullanır; bu hizmet çerez yerleştirmez, parmak izinizi çıkarmaz ve kişisel veri toplamaz. Uzantının, yalnızca siz izin verirseniz, neler gönderdiği <a href="/extension/privacy/">gizlilik sayfasında (İngilizce)</a> yer alır.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>Siz hazırsanız <span class="grad">o da hazır.</span></h2>
+          <p>Videoyu oynatın, boyutu seçin, gününüze devam edin.</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">Uzantıyı edinin</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">Koşulları okuyun (İngilizce)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/tr/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="Alt bilgi">
+        <a href="#download">Uzantıyı edinin</a> <a href="#faq">SSS</a> <a href="/extension/terms/">Kullanım Koşulları (İngilizce)</a> <a href="/extension/privacy/">Gizlilik (İngilizce)</a> <a href="#faq-desktop-app">Masaüstü uygulaması (kullanımdan kaldırıldı)</a> <a href="mailto:video.downloader@techutil.app">İletişim</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil. PartSave, TechUtil tarafından geliştirilir. Hiçbir web sitesiyle bağlantılı değildir. Site adları sahiplerinin ticari markalarıdır. Bu web sitesi ziyaretleri, çerez kullanmayan ve kişisel veri toplamayan Cloudflare Web Analytics ile sayar. Uzantı, kullanım verilerini ve hata raporlarını yalnızca siz izin verirseniz gönderir; bkz. <a href="/extension/privacy/">gizlilik sayfası (İngilizce)</a>.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

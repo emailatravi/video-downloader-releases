@@ -21,10 +21,10 @@
     if (link) {
       get.href = link.href
       document.querySelector('[data-get-label]').textContent = link.textContent
-      note.textContent = `${card.querySelector('.req').textContent} · Free`
+      note.textContent = note.dataset.sayFree.replace('{needs}', card.querySelector('.req').textContent)
     } else {
       const ready = cards.filter((c) => c.querySelector('a.btn')).map(nameOf)
-      note.textContent = `Coming soon for ${nameOf(card)}.${ready.length ? ` Available now for ${new Intl.ListFormat('en').format(ready)}.` : ''}`
+      note.textContent = [note.dataset.saySoon.replace('{browser}', nameOf(card)), ready.length && note.dataset.sayReady.replace('{browsers}', new Intl.ListFormat(document.documentElement.lang).format(ready))].filter(Boolean).join(' ')
     }
   }
 

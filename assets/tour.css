@@ -38,7 +38,7 @@
   background: none;
   color: var(--muted);
   font: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
   overflow: hidden;
 }
@@ -321,4 +321,15 @@
   .view .p-row {
     gap: 8px;
   }
+}
+
+/* Another language's longer words: buttons that don't fit go below, as in the popup itself. */
+.pop .p-row:has(> .t-fold) {
+  flex-wrap: wrap;
+}
+.pop .t-time {
+  flex-wrap: wrap;
+}
+.pop .t-time .p-input {
+  min-width: 64px;
 }

@@ -25,6 +25,6 @@
     }).then((r) => r.ok, () => false)
     if (sent) form.querySelector('fieldset').hidden = send.hidden = true
     else send.disabled = false
-    status.textContent = sent ? 'Thank you. Your answer was sent.' : "Couldn't send it. Check your connection and try again."
+    status.textContent = sent ? status.dataset.saySent : status.dataset.sayFailed
   })
 })()

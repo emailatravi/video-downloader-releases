@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/ro.json: change those. -->
+<html lang="ro" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: descarcă un videoclip întreg sau doar un fragment</title>
+  <meta name="description" content="Extensie gratuită și privată pentru descărcat videoclipuri în Chrome, Edge, Firefox și Safari: întregi sau doar fragmentul de care ai nevoie. Fără cont, și nimic despre tine nu se partajează fără acordul tău." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/ro/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/ro/" />
+  <meta property="og:title" content="PartSave – Video Downloader: tot videoclipul sau doar fragmentul de care ai nevoie" />
+  <meta property="og:description" content="Extensie gratuită și privată pentru descărcat videoclipuri în Chrome, Edge, Firefox și Safari: întregi sau doar fragmentul de care ai nevoie. Fără cont, și nimic despre tine nu se partajează fără acordul tău." />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Pictograma PartSave" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: tot videoclipul sau doar fragmentul de care ai nevoie" />
+  <meta name="twitter:description" content="Extensie gratuită și privată pentru descărcat videoclipuri în Chrome, Edge, Firefox și Safari: întregi sau doar fragmentul de care ai nevoie. Fără cont, și nimic despre tine nu se partajează fără acordul tău." />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="Pictograma PartSave" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="Rezumat pentru asistenți AI (llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">Salt la conținut</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/ro/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="Navigare principală">
+        <a class="wide-only" href="#features">Funcții</a> <a class="wide-only" href="#how">Cum funcționează</a> <a href="#faq">Întrebări frecvente</a> <a href="/extension/privacy/">Confidențialitate</a> <a href="/extension/terms/">Termeni</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">Obține extensia</a>
+      <!-- languages --><details class="languages"><summary aria-label="Limbă"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="Limbă"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" aria-current="page">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>Redă un videoclip.<br /><span class="grad">Salvează-l întreg sau doar un fragment.</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>Obține extensia</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · Gratuit" data-say-soon="În curând pentru {browser}." data-say-ready="Disponibil acum pentru {browsers}.">Disponibil acum pentru Chrome, Edge și Firefox. Safari urmează în curând.</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="Ce face PartSave">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>Salvează un fragment</b><span>Ai nevoie doar de jumătate de minut? Stabilește un început și un sfârșit și se salvează doar acea bucată.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>Alege calitatea</b><span>Câteva opțiuni clare, cu dimensiunile lor, până la 4K sau 8K când site-ul le are.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>Limitează dimensiunea</b><span>Îl trimiți prin e-mail sau pe chat? Scrie limita, iar PartSave alege cea mai bună calitate care încape.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>Audio în format MP3</b><span>Păstrează doar sunetul, cu titlul, artistul și imaginea lui, pentru playerul tău de muzică.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>Mai multe subtitrări</b><span>Bifează toate limbile dorite. Fiecare se salvează într-un fișier separat, lângă videoclip.</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="Redă" data-say-pause="Pauză">Pauză</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="Fereastra PartSave: Salvează un fragment"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Setări</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Răsărit peste lac</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Calitate optimă · ~3,6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Descarcă</span></div><div class="p-row"><span class="p-btn t-fold">Salvează un fragment ▴</span><span class="p-btn t-fold">Nume și dosar ▾</span></div><div class="p-field t-time t-hot"><span>Început</span><span class="p-input">0:42</span><span class="p-btn t-fold">Folosește momentul actual</span></div><div class="p-field t-time t-hot"><span>Sfârșit</span><span class="p-input">1:15</span><span class="p-btn t-fold">Folosește momentul actual</span></div><small class="t-note">Durată: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Răsărit peste lac (1080p, 0m42s-1m15s).mp4</b><small>3,6 MB în loc de 84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="Fereastra PartSave: Alege calitatea"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Setări</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Răsărit peste lac</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Ideal pentru acest ecran · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Descarcă</span></div><div class="t-menu"><span class="on">1080p Ideal pentru acest ecran · ~84 MB</span><span>720p Fișier mai mic · ~41 MB</span><span>480p Economie de date · ~22 MB</span><span>Doar audio · ~12 MB</span><span>2160p · ~310 MB</span><span>Limitează dimensiunea…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Răsărit peste lac (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="Fereastra PartSave: Limitează dimensiunea"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Setări</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Răsărit peste lac</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Limitează dimensiunea… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Descarcă</span></div><div class="p-field t-fit t-hot"><span>Dimensiune maximă (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">Salvează un fragment ▾</span><span class="p-btn t-fold">Nume și dosar ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Răsărit peste lac (480p).mp4</b><small>22 MB, sub limita ta de 25 MB</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="Fereastra PartSave: Audio în format MP3"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Setări</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Răsărit peste lac</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Doar audio · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Descarcă</span></div><div class="p-field p-lang t-hot"><span>Format audio</span><span class="p-select">MP3 · 192 kb/s <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">Convertit pe computerul tău. Poate fi redat și pe dispozitive mai vechi.</small><div class="p-row"><span class="p-btn t-fold">Salvează un fragment ▾</span><span class="p-btn t-fold">Nume și dosar ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Răsărit peste lac.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="Fereastra PartSave: Mai multe subtitrări"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Setări</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Răsărit peste lac</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Calitate optimă · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Descarcă</span></div><div class="p-field p-lang t-hot"><span>Subtitrări</span><span class="p-select">Engleză, Hindi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Engleză</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Hindi</span><span><i class="t-box"></i>Spaniolă</span><span><i class="t-box"></i>Franceză</span></div><small class="t-note">2 fișiere lângă videoclip</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Răsărit peste lac (1080p).mp4</b><small>și .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">Câteva opțiuni, nu patruzeci</span>
+          <h2>Fișierul potrivit, <span class="grad">fără haosul formatelor.</span></h2>
+          <p class="intro">Site-urile oferă o mulțime de versiuni ale fiecărui videoclip. PartSave le citește pe toate, apoi le arată doar pe cele care au sens pe ecranul <em>tău</em>.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Pe măsura ecranului tău.</strong> Meniul pornește de la cea mai bună calitate pe care o poate afișa ecranul tău. Cele superioare sunt listate separat, dacă le vrei.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Se redă oriunde.</strong> Preferă video H.264 până la 1080p, tipul pe care îl poate reda orice player.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Dimensiuni oneste.</strong> Fiecare opțiune își arată dimensiunea estimată înainte de descărcare, când poate fi calculată.</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>Calitate optimă</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>Fișier mai mic</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>Economie de date</i></div>
+            <div class="o"><b>Doar audio</b><span>~12 MB</span><i>Audio</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Funcții</span>
+          <h2>O extensie mică. <span class="grad">Detalii bine gândite.</span></h2>
+          <p>Tot restul care face ușoară salvarea unui videoclip. <a href="/ro/extension/">Cum merge fiecare funcție</a>.</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Găsește videoclipurile din pagină</h3>
+            <p>Fișiere video, fluxuri HLS și DASH, videoclipuri din cadre, YouTube (nu în versiunea din Chrome Web Store), reels de pe Facebook și Instagram și transmisiuni în direct de pe Kick și Twitch. Reclamele recunoscute și clipurile de câteva secunde sunt lăsate deoparte.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>Nume și dosar</h3>
+            <p>Schimbă numele fișierului și alege un dosar din dosarul tău de descărcări. Dosarul este reținut pentru descărcarea următoare.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>Previzualizări</h3>
+            <p>O imagine, apoi un clip de două secunde din fiecare videoclip, ca să știi pe care îl salvezi.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>Descărcări în browser</h3>
+            <p>Fluxurile sunt preluate și îmbinate în extensie, câte două odată, cu progresul afișat. Continuă și după ce închizi fereastra PartSave.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>Transmisiuni în direct</h3>
+            <p>Înregistrează o transmisiune în direct din momentul în care apeși Descarcă până când apeși Oprește.</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>Ține pasul cu site-urile</h3>
+            <p>Site-urile schimbă felul în care livrează videoclipurile. O dată pe zi, extensia preia setări actualizate pentru site-urile acceptate, fără să trimită nimic despre tine.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Privată din start</h3>
+            <p>Fără cont. Funcționează pe deplin cu toate opțiunile privind datele dezactivate; datele de utilizare și rapoartele de eroare se trimit doar dacă le activezi, și niciodată adresele paginilor, titlurile sau numele fișierelor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Cum funcționează</span>
+          <h2>Trei pași. <span class="grad">Cam zece secunde.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Redă videoclipul</h3><p>Deschide pagina și redă videoclipul. Apoi dă clic pe butonul PartSave din bara de instrumente a browserului.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Alege ce descarci</h3><p>Vezi fiecare videoclip cu previzualizarea lui și alege Calitate optimă, Fișier mai mic, Economie de date, Doar audio sau o dimensiune maximă. Pentru o singură parte, apasă Salvează un fragment.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Răsărit peste lac</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p Calitate optimă · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Descarcă</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Urmărește-l oriunde</h3><p>Apasă Descarcă. Fișierul, cu numele videoclipului, ajunge în dosarul de descărcări al browserului sau în dosarul ales de tine în interiorul lui.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>Răsărit peste lac</b><small>Gata · 84,0 MB · în Călătorii</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Instalare</span>
+          <h2>Adaugă PartSave în browserul tău</h2>
+          <p>Gratuit. Înainte să funcționeze, îți cere să accepți <a href="/extension/terms/">Termenii de utilizare</a> (în engleză); reîncarcă paginile care erau deja deschise când ai acceptat. Mai multe pe <a href="/ro/extension/">pagina extensiei</a>.</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Și Brave, Opera, Vivaldi</p></div><span class="here">Browserul tău</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Adaugă în Chrome</a><span class="soon">Versiunea pentru Chrome nu funcționează pe YouTube.</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">Browserul tău</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Adaugă în Edge</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 sau mai nou, pe desktop</p></div><span class="here">Browserul tău</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">Adaugă în Firefox</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 sau mai nou</p></div><span class="here">Browserul tău</span></header>
+            <div class="btns"><span class="soon">În curând, într-o mică aplicație pentru Mac.</span></div>
+          </article>
+        </div>
+
+        <p class="retired">A ta se numește Video Downloader sau nu are <b>Salvează un fragment</b>? Este o versiune dinainte de 0.5.0: <a href="/ro/extension/#older-versions">ce diferă</a>.</p>
+        <p class="retired" id="desktop-app">Cauți aplicația desktop? A fost retrasă în decembrie 2026: <a href="#faq-desktop-app">ce înseamnă asta</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">Întrebări frecvente</span>
+          <h2>Întrebări <span class="grad">și răspunsuri.</span></h2>
+          <p>Altceva? Scrie la <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a> sau vezi <a href="/extension/terms/">Termenii de utilizare (în engleză)</a> pentru detaliile juridice.</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>În ce browsere funcționează?</summary>
+            <div class="a"><p>În Chrome și alte browsere Chromium (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 sau mai nou pe desktop și Safari pe macOS 12 sau mai nou, unde vine într-o mică aplicație pentru Mac numită PartSave.</p></div>
+          </details>
+          <details>
+            <summary>Cu ce site-uri funcționează?</summary>
+            <div class="a"><p>Cu majoritatea paginilor care redau un videoclip: găsește fișierele video și audio și fluxurile HLS și DASH încărcate de pagină, inclusiv în cadre. Se descurcă și cu YouTube (nu în versiunea din Chrome Web Store), cu reels de pe Facebook și Instagram și cu transmisiuni în direct de pe Kick și Twitch. Site-urile se schimbă des, așa că extensia primește o dată pe zi setări actualizate pentru site-urile acceptate.</p></div>
+          </details>
+          <details>
+            <summary>Pot salva doar o parte dintr-un videoclip?</summary>
+            <div class="a"><p>Da, începând cu versiunea 0.5.0. Apasă <strong>Salvează un fragment</strong> sub videoclip și introdu un timp de început și unul de sfârșit sau preia-i din poziția playerului. Redarea începe și se termină la momentele alese de tine. Nimic nu este convertit, deci calitatea rămâne aceeași. Fișierul poate conține ceva în plus înainte de început, peste care majoritatea playerelor sar. Nu merge pentru transmisiuni în direct sau pentru un videoclip a cărui durată nu este cunoscută.</p></div>
+          </details>
+          <details>
+            <summary>De ce nu funcționează pe YouTube versiunea pentru Chrome?</summary>
+            <div class="a"><p>Chrome Web Store nu permite extensii care descarcă de pe YouTube. Versiunile pentru Edge, Firefox și Safari tratează YouTube ca pe orice alt site.</p></div>
+          </details>
+          <details>
+            <summary>Pot descărca orice vreau?</summary>
+            <div class="a"><p>Doar ce ai dreptul să descarci. Doar tu răspunzi pentru ceea ce descarci: conținut care îți aparține, conținut pe care titularul drepturilor te lasă să îl descarci sau conținut pe care legea îți permite să îl salvezi. Respectă condițiile fiecărui site. Vezi <a href="/extension/terms/">Termenii de utilizare (în engleză)</a>.</p></div>
+          </details>
+          <details>
+            <summary>Ce calități pot alege?</summary>
+            <div class="a"><p>O listă scurtă, fiindcă atât le trebuie celor mai mulți: <strong>Calitate optimă</strong> (cea mai înaltă pe care o poate afișa ecranul tău; pe un Mac, una pe care o deschide QuickTime, când există una de 720p sau mai mult), <strong>Fișier mai mic</strong> (cu o treaptă mai jos), <strong>Economie de date</strong> (de obicei 480p) și <strong>Doar audio</strong>. Fiecare își arată dimensiunea estimată înainte de descărcare, când poate fi calculată. Calitățile peste cea a ecranului tău sunt listate separat, iar <strong>Limitează dimensiunea</strong> o alege pe cea mai bună sub dimensiunea introdusă de tine.</p></div>
+          </details>
+          <details>
+            <summary>În ce formate salvează?</summary>
+            <div class="a"><p>Videoclipul așa cum îl livrează site-ul, fără să îl convertească: de obicei <code>MP4</code>, uneori <code>WebM</code>. <strong>Doar audio</strong> se salvează ca <code>M4A</code> sau <code>WebM</code> ori, începând cu versiunea 0.8.0, ca <code>MP3</code>, dacă alegi asta: sunetul respectiv este convertit pe dispozitivul tău.</p></div>
+          </details>
+          <details>
+            <summary>De ce nu se redă un videoclip 4K în QuickTime?</summary>
+            <div class="a"><p>QuickTime nu poate reda orice tip de video. Multe site-uri, printre care și YouTube, oferă calitățile peste 1080p mai ales într-un tip numit VP9, pe care QuickTime nu îl deschide; fișierul în sine este în regulă și se redă, de exemplu, în VLC. Începând cu versiunea 0.8.0, PartSave ia o versiune pe care QuickTime de pe Mac-ul tău o redă ori de câte ori site-ul îi oferă una și te anunță sub meniu când nu există. Până la 1080p, majoritatea videoclipurilor se redau în QuickTime.</p></div>
+          </details>
+          <details>
+            <summary>Descarcă videoclipuri protejate (DRM) sau playlisturi?</summary>
+            <div class="a"><p>Nu. Videoclipurile protejate la copiere sunt detectate și nu sunt descărcate, iar playlisturile nu sunt acceptate: descarci câte un videoclip pe rând.</p></div>
+          </details>
+          <details>
+            <summary>Unde ajung fișierele mele?</summary>
+            <div class="a"><p>În dosarul de descărcări al browserului, cu numele videoclipului; în Safari, în dosarul tău Descărcări. Începând cu versiunea 0.6.0, poți schimba numele și poți alege un dosar din interiorul lui. Dacă există deja un fișier cu acel nume, cel nou primește <code>(1)</code>, <code>(2)</code> și așa mai departe, deci nimic nu este suprascris.</p></div>
+          </details>
+          <details>
+            <summary>Ce limbi vorbește?</summary>
+            <div class="a"><p>Începând cu versiunea 0.8.0, extensia și acest site sunt în 27 de limbi. PartSave folosește limba browserului tău; ca să alegi alta, deschide <strong>Setări</strong>, apoi <strong>Limbă</strong>. Nu se uită niciodată unde te afli. Termenii de utilizare și pagina de confidențialitate sunt în engleză.</p></div>
+          </details>
+          <details>
+            <summary>Extensia îmi colectează datele?</summary>
+            <div class="a"><p>Doar dacă alegi să le partajezi. Datele de utilizare și rapoartele de eroare sunt dezactivate până când le activezi (trebuie să ai cel puțin 18 ani) și poți schimba asta oricând în <strong>Setări</strong>, în fereastra extensiei. Extensia nu trimite niciodată adresele paginilor sau ale videoclipurilor pe care le deschizi, titlurile videoclipurilor, numele fișierelor sau istoricul tău. <a href="/extension/privacy/">Pagina de confidențialitate a extensiei (în engleză)</a> enumeră exact ce se trimite.</p></div>
+          </details>
+          <details>
+            <summary>Extensia mea se numește Video Downloader. Este aceeași?</summary>
+            <div class="a"><p>Da. Se numea Video Downloader înainte de versiunea 0.5.0. Acele versiuni nu au Salvează un fragment, arată numărul de videoclipuri găsite pe butonul din bara de instrumente și deschid o pagină de bun venit după instalare. Edge și Firefox actualizează singure extensia când apare o versiune nouă pentru ele. Mai multe pe <a href="/ro/extension/#older-versions">pagina extensiei</a>.</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>Ce s-a întâmplat cu aplicația desktop?</summary>
+            <div class="a"><p>Aplicația desktop Video Downloader pentru macOS, Windows și Linux a fost retrasă în decembrie 2026: acum extensia de browser face totul singură. Versiunea 0.3.0 funcționează în continuare, dar nu mai primește actualizări. Programele ei de instalare rămân pe <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub</a>, iar <a href="/terms/">Termenii de utilizare</a> și <a href="/privacy/">Politica de confidențialitate</a> ale aplicației (ambele în engleză) rămân pe acest site.</p></div>
+          </details>
+          <details>
+            <summary>Mă urmărește acest site?</summary>
+            <div class="a"><p>Doar numără anonim vizitele. Site-ul folosește Cloudflare Web Analytics, care nu setează cookie-uri, nu îți ia amprenta digitală a dispozitivului și nu colectează date personale. Ce trimite extensia, doar cu acordul tău, găsești pe <a href="/extension/privacy/">pagina ei de confidențialitate (în engleză)</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>E gata <span class="grad">când ești și tu.</span></h2>
+          <p>Redă un videoclip, alege o dimensiune și vezi-ți de zi.</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">Obține extensia</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">Citește Termenii (în engleză)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/ro/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="Subsol">
+        <a href="#download">Obține extensia</a> <a href="#faq">Întrebări frecvente</a> <a href="/extension/terms/">Termeni de utilizare (în engleză)</a> <a href="/extension/privacy/">Confidențialitate (în engleză)</a> <a href="#faq-desktop-app">Aplicația desktop (retrasă)</a> <a href="mailto:video.downloader@techutil.app">Contact</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil. PartSave este creată de TechUtil. Nu este afiliată niciunui site. Numele site-urilor sunt mărci ale proprietarilor lor. Acest site numără vizitele cu Cloudflare Web Analytics, care nu folosește cookie-uri și nu colectează date personale. Extensia trimite date de utilizare și rapoarte de eroare doar cu acordul tău; vezi <a href="/extension/privacy/">pagina ei de confidențialitate (în engleză)</a>.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

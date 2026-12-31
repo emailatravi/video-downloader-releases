@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/zh-hant.json: change those. -->
+<html lang="zh-Hant" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader：可儲存整部影片或其中片段的影片下載器</title>
+  <meta name="description" content="免費、重視隱私的影片下載擴充功能，支援 Chrome、Edge、Firefox 和 Safari。儲存您正在觀看的網頁影片：可以是整部影片，也可以只是需要的片段。不需要帳號，除非您選擇同意，否則不會分享任何與您有關的資訊。" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/zh-hant/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/zh-hant/" />
+  <meta property="og:title" content="PartSave – Video Downloader：儲存整部影片，或只儲存您需要的片段" />
+  <meta property="og:description" content="免費、重視隱私的影片下載擴充功能，支援 Chrome、Edge、Firefox 和 Safari。儲存您正在觀看的網頁影片：可以是整部影片，也可以只是需要的片段。不需要帳號，除非您選擇同意，否則不會分享任何與您有關的資訊。" />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PartSave 圖示" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader：儲存整部影片，或只儲存您需要的片段" />
+  <meta name="twitter:description" content="免費、重視隱私的影片下載擴充功能，支援 Chrome、Edge、Firefox 和 Safari。儲存您正在觀看的網頁影片：可以是整部影片，也可以只是需要的片段。不需要帳號，除非您選擇同意，否則不會分享任何與您有關的資訊。" />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="PartSave 圖示" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="供 AI 助理閱讀的摘要（llms.txt）" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/zh-hant/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="主導覽">
+        <a class="wide-only" href="#features">功能</a> <a class="wide-only" href="#how">使用方式</a> <a href="#faq">常見問題</a> <a href="/extension/privacy/">隱私權</a> <a href="/extension/terms/">條款</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">取得擴充功能</a>
+      <!-- languages --><details class="languages"><summary aria-label="語言"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="語言"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>播放影片。<br /><span class="grad">儲存整部影片，或只存片段。</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>取得擴充功能</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · 免費" data-say-soon="{browser} 版即將推出。" data-say-ready="現已支援 {browsers}。">現已支援 Chrome、Edge 和 Firefox。Safari 版即將推出。</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="PartSave 能做什麼">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>儲存片段</b><span>只需要半分鐘？設定開始和結束，就只儲存那一段。</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>選擇畫質</b><span>幾個清楚的選項，並標示大小；網站有提供時，最高可選 4K 或 8K。</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>限制大小</b><span>要用電子郵件或聊天軟體傳送？輸入大小上限，PartSave 會選出符合上限的最佳畫質。</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>將音訊存成 MP3</b><span>只保留聲音，並附上標題、演出者和封面，方便在音樂播放器中收聽。</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>多種字幕</b><span>勾選您需要的每種語言。每種字幕各存成一個檔案，放在影片旁邊。</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="播放" data-say-pause="暫停">暫停</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="PartSave 視窗：儲存片段"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">設定</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>湖上日出</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p 最佳畫質 · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">下載</span></div><div class="p-row"><span class="p-btn t-fold">儲存片段 ▴</span><span class="p-btn t-fold">名稱與資料夾 ▾</span></div><div class="p-field t-time t-hot"><span>開始</span><span class="p-input">0:42</span><span class="p-btn t-fold">使用目前時間</span></div><div class="p-field t-time t-hot"><span>結束</span><span class="p-input">1:15</span><span class="p-btn t-fold">使用目前時間</span></div><small class="t-note">長度：0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>湖上日出 (1080p, 0m42s-1m15s).mp4</b><small>只要 3.6 MB，而不是 84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="PartSave 視窗：選擇畫質"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">設定</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>湖上日出</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p 最適合此螢幕 · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">下載</span></div><div class="t-menu"><span class="on">1080p 最適合此螢幕 · ~84 MB</span><span>720p 較小 · ~41 MB</span><span>480p 節省數據 · ~22 MB</span><span>僅音訊 · ~12 MB</span><span>2160p · ~310 MB</span><span>限制大小…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>湖上日出 (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="PartSave 視窗：限制大小"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">設定</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>湖上日出</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">限制大小… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">下載</span></div><div class="p-field t-fit t-hot"><span>大小上限（MB）</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">儲存片段 ▾</span><span class="p-btn t-fold">名稱與資料夾 ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>湖上日出 (480p).mp4</b><small>22 MB，低於您設定的 25 MB</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="PartSave 視窗：將音訊存成 MP3"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">設定</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>湖上日出</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">僅音訊 · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">下載</span></div><div class="p-field p-lang t-hot"><span>音訊格式</span><span class="p-select">MP3 · 192 kbps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">在您的電腦上轉換，舊裝置也能播放。</small><div class="p-row"><span class="p-btn t-fold">儲存片段 ▾</span><span class="p-btn t-fold">名稱與資料夾 ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>湖上日出.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="PartSave 視窗：多種字幕"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">設定</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>湖上日出</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p 最佳畫質 · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">下載</span></div><div class="p-field p-lang t-hot"><span>字幕</span><span class="p-select">英文、印地文 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>英文</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>印地文</span><span><i class="t-box"></i>西班牙文</span><span><i class="t-box"></i>法文</span></div><small class="t-note">影片旁另存 2 個檔案</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>湖上日出 (1080p).mp4</b><small>以及 .en.srt、.hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">幾個選項就夠，不必四十個</span>
+          <h2>選對檔案， <span class="grad">不必在格式裡挑花眼。</span></h2>
+          <p class="intro">每部影片，網站都會提供一大堆版本。PartSave 會全部讀取，然後只顯示適合<em>您的</em>螢幕的選項。</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>適合您的螢幕。</strong>選單預設選取您的螢幕所能顯示的最佳畫質。更高的畫質會另外列出，供您需要時選擇。</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>到處都能播放。</strong>1080p（含）以下優先選擇 H.264 影片，所有播放器都能播放。</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>大小心裡有數。</strong>只要能夠估算，下載前就會顯示每個選項的預估大小。</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>最佳畫質</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>較小</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>節省數據</i></div>
+            <div class="o"><b>僅音訊</b><span>~12 MB</span><i>音訊</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">功能</span>
+          <h2>小小擴充功能， <span class="grad">處處用心。</span></h2>
+          <p>還有這些功能，讓儲存影片更輕鬆。<a href="/zh-hant/extension/">各項功能的用法</a>。</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>找出頁面上的影片</h3>
+            <p>影片檔案、HLS 和 DASH 串流、頁框內的影片、YouTube（Chrome Web Store 版除外）、Facebook 和 Instagram 的 Reels，以及 Kick 和 Twitch 直播。辨識出的廣告和只有幾秒的短片不會列出。</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>名稱與資料夾</h3>
+            <p>可以變更檔案名稱，並在下載資料夾中選擇一個資料夾。下次下載時會記住該資料夾。</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>預覽</h3>
+            <p>先顯示一張圖片，再播放兩秒片段，讓您清楚要儲存的是哪部影片。</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>在瀏覽器中下載</h3>
+            <p>串流的擷取和合併都在擴充功能內完成，同時處理兩個，並顯示進度。關閉彈出式視窗後仍會繼續。</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>直播</h3>
+            <p>從您按下「下載」的那一刻開始錄製直播，直到您按下「停止」。</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>跟上網站的變化</h3>
+            <p>網站提供影片的方式時常改變。擴充功能每天會取得一次所支援網站的最新設定，不會傳送任何與您有關的資訊。</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>預設保護隱私</h3>
+            <p>不需要帳號。所有資料選項都關閉時，功能依然完整；只有在您開啟後，才會傳送使用狀況資料和錯誤報告，且絕不包含網頁網址、標題或檔案名稱。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">使用方式</span>
+          <h2>只要三步驟， <span class="grad">大約十秒。</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>播放影片</h3><p>開啟網頁並播放影片，然後按一下瀏覽器工具列中的 PartSave 按鈕。</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>選擇下載內容</h3><p>查看每部影片的預覽，然後選擇「最佳畫質」、「較小」、「節省數據」、「僅音訊」，或設定大小上限。只要其中一段？請按「儲存片段」。</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>湖上日出</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p 最佳畫質 · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">下載</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>隨處觀看</h3><p>按「下載」。檔案會以影片標題命名，儲存到瀏覽器的下載資料夾，或您在其中選擇的資料夾。</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>湖上日出</b><small>已完成 · 84.0 MB · 位於 旅行</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">取得</span>
+          <h2>將 PartSave 加到瀏覽器</h2>
+          <p>免費。開始使用前，需要您同意<a href="/extension/terms/">使用條款（英文）</a>；如果同意時頁面已經開啟，請重新載入該頁面。更多資訊請見<a href="/zh-hant/extension/">擴充功能頁面</a>。</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">也支援 Brave、Opera、Vivaldi</p></div><span class="here">您的瀏覽器</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">加到 Chrome</a><span class="soon">Chrome 版不支援 YouTube。</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">您的瀏覽器</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">加到 Edge</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">桌面版 Firefox 128 或以上版本</p></div><span class="here">您的瀏覽器</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">加到 Firefox</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 或以上版本</p></div><span class="here">您的瀏覽器</span></header>
+            <div class="btns"><span class="soon">即將推出，內建於一款小巧的 Mac App 中。</span></div>
+          </article>
+        </div>
+
+        <p class="retired">您的擴充功能名為 Video Downloader，或沒有<b>儲存片段</b>？那是 0.5.0 之前的版本：<a href="/zh-hant/extension/#older-versions">查看有何不同</a>。</p>
+        <p class="retired" id="desktop-app">在找桌面應用程式嗎？它已於 2026 年 12 月停止維護：<a href="#faq-desktop-app">瞭解這代表什麼</a>。</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">常見問題</span>
+          <h2>您的疑問， <span class="grad">這裡解答。</span></h2>
+          <p>還有其他問題？請寫信至 <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a>，法律方面的詳細資訊請參閱<a href="/extension/terms/">使用條款（英文）</a>。</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>支援哪些瀏覽器？</summary>
+            <div class="a"><p>Chrome 和其他 Chromium 瀏覽器（Brave、Opera、Vivaldi）、Microsoft Edge、桌面版 Firefox 128 或以上版本，以及 macOS 12 或以上版本的 Safari。Safari 版內建於一款名為 PartSave 的小巧 Mac App 中。</p></div>
+          </details>
+          <details>
+            <summary>支援哪些網站？</summary>
+            <div class="a"><p>大多數播放影片的網頁都支援：它會找出網頁載入的影片和音訊檔案，以及 HLS 和 DASH 串流，包括頁框內的內容。它也支援 YouTube（Chrome Web Store 版除外）、Facebook 和 Instagram 的 Reels，以及 Kick 和 Twitch 直播。網站經常變動，因此擴充功能每天會取得一次所支援網站的最新設定。</p></div>
+          </details>
+          <details>
+            <summary>可以只儲存影片的一部分嗎？</summary>
+            <div class="a"><p>可以，從版本 0.5.0 開始支援。按影片下方的<strong>儲存片段</strong>，輸入開始和結束時間，或直接採用播放器目前所在的位置。播放會在您選擇的時間開始和結束。不做任何轉換，因此畫質維持不變。檔案在開始時間之前可能會多出一小段，大多數播放器會略過它。不適用於直播，也不適用於長度不明的影片。</p></div>
+          </details>
+          <details>
+            <summary>為什麼 Chrome 版不支援 YouTube？</summary>
+            <div class="a"><p>Chrome Web Store 不允許擴充功能從 YouTube 下載。Edge、Firefox 和 Safari 版對待 YouTube 就和其他網站一樣。</p></div>
+          </details>
+          <details>
+            <summary>我想下載什麼都可以嗎？</summary>
+            <div class="a"><p>只能下載您有權下載的內容：您擁有的內容、權利人允許您下載的內容，或法律允許您儲存的內容。您須對自己下載的內容負全部責任。請遵守各網站的條款。詳情請參閱<a href="/extension/terms/">使用條款（英文）</a>。</p></div>
+          </details>
+          <details>
+            <summary>可以選擇哪些畫質？</summary>
+            <div class="a"><p>清單很短，因為大多數人只需要這些：<strong>最佳畫質</strong>（您的螢幕所能顯示的最高畫質；在 Mac 上，如果有 720p（含）以上且 QuickTime 能開啟的畫質，則選用該畫質）、<strong>較小</strong>（低一級）、<strong>節省數據</strong>（通常為 480p）和<strong>僅音訊</strong>。只要能夠估算，下載前就會顯示各選項的預估大小。高於螢幕顯示能力的畫質會另外列出，<strong>限制大小</strong>則會選出不超過您所輸入大小的最佳畫質。</p></div>
+          </details>
+          <details>
+            <summary>儲存成什麼格式？</summary>
+            <div class="a"><p>影片依網站提供的原樣儲存，不做轉換：通常是 <code>MP4</code>，有時是 <code>WebM</code>。<strong>僅音訊</strong>會存成 <code>M4A</code> 或 <code>WebM</code>；從版本 0.8.0 開始，也可以選擇 <code>MP3</code>，此時聲音會在您的裝置上轉換。</p></div>
+          </details>
+          <details>
+            <summary>為什麼 4K 影片無法在 QuickTime 中播放？</summary>
+            <div class="a"><p>QuickTime 並不能播放所有類型的影片。包括 YouTube 在內的許多網站，高於 1080p 的畫質大多採用一種名為 VP9 的類型，QuickTime 無法開啟；檔案本身沒有問題，可以用 VLC 等播放器播放。從版本 0.8.0 開始，只要網站提供 Mac 上 QuickTime 能播放的版本，PartSave 就會選用它；如果沒有，會在選單下方告訴您。1080p（含）以下的影片大多可以在 QuickTime 中播放。</p></div>
+          </details>
+          <details>
+            <summary>能下載受保護（DRM）的影片或播放清單嗎？</summary>
+            <div class="a"><p>不能。受防拷保護的影片會被辨識出來，不會下載；也不支援播放清單，每次只能下載一部影片。</p></div>
+          </details>
+          <details>
+            <summary>檔案儲存在哪裡？</summary>
+            <div class="a"><p>儲存在瀏覽器的下載資料夾中，以影片標題命名；在 Safari 中，則儲存在「下載項目」資料夾中。從版本 0.6.0 開始，您可以變更名稱，並選擇其中的資料夾。如果已有同名檔案，新檔案會加上 <code>(1)</code>、<code>(2)</code> 等編號，因此不會覆寫任何檔案。</p></div>
+          </details>
+          <details>
+            <summary>支援哪些語言？</summary>
+            <div class="a"><p>從版本 0.8.0 開始，擴充功能和本網站支援 27 種語言。PartSave 使用瀏覽器的語言；如要選擇其他語言，請開啟<strong>設定</strong>，然後選擇<strong>語言</strong>。它絕不會查看您所在的位置。使用條款和隱私權頁面為英文。</p></div>
+          </details>
+          <details>
+            <summary>擴充功能會收集我的資料嗎？</summary>
+            <div class="a"><p>只有在您選擇分享時才會。使用狀況資料和錯誤報告預設為關閉，除非您將其開啟（您必須年滿 18 歲），而且您可以隨時在彈出式視窗的<strong>設定</strong>中變更。擴充功能絕不會傳送您開啟的網頁或影片的網址、影片標題、檔案名稱或您的歷史記錄。<a href="/extension/privacy/">擴充功能的隱私權頁面（英文）</a>列出了傳送的確切內容。</p></div>
+          </details>
+          <details>
+            <summary>我的擴充功能名為 Video Downloader，是同一個嗎？</summary>
+            <div class="a"><p>是的。在版本 0.5.0 之前，它的名稱是 Video Downloader。那些版本沒有「儲存片段」，會在工具列按鈕上顯示找到的影片數量，並在安裝後開啟歡迎頁面。Edge 和 Firefox 會在新版本推出後自動更新擴充功能。更多資訊請見<a href="/zh-hant/extension/#older-versions">擴充功能頁面</a>。</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>桌面應用程式怎麼了？</summary>
+            <div class="a"><p>適用於 macOS、Windows 和 Linux 的 Video Downloader 桌面應用程式已於 2026 年 12 月停止維護：現在，瀏覽器擴充功能可以獨力完成所有工作。版本 0.3.0 仍可使用，但不再更新。其安裝程式保留在 <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub 發行頁面</a>，其<a href="/terms/">使用條款（英文）</a>和<a href="/privacy/">隱私權政策（英文）</a>保留在本網站。</p></div>
+          </details>
+          <details>
+            <summary>本網站會追蹤我嗎？</summary>
+            <div class="a"><p>只統計匿名造訪次數。本網站使用 Cloudflare Web Analytics，它不設定 Cookie，不擷取您的裝置指紋，也不收集個人資料。擴充功能只有在您選擇同意後才會傳送資料，具體內容請見其<a href="/extension/privacy/">隱私權頁面（英文）</a>。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>準備好了？ <span class="grad">隨時開始。</span></h2>
+          <p>播放影片，選好大小，然後繼續忙您的事。</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">取得擴充功能</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">閱讀條款（英文）</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/zh-hant/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="頁尾">
+        <a href="#download">取得擴充功能</a> <a href="#faq">常見問題</a> <a href="/extension/terms/">使用條款（英文）</a> <a href="/extension/privacy/">隱私權（英文）</a> <a href="#faq-desktop-app">桌面應用程式（已停止維護）</a> <a href="mailto:video.downloader@techutil.app">聯絡我們</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil。PartSave 由 TechUtil 製作，與任何網站均無關聯。網站名稱是其各自擁有者的商標。本網站使用 Cloudflare Web Analytics 統計造訪次數，它不使用 Cookie，也不收集個人資料。擴充功能只有在您選擇同意後才會傳送使用狀況資料和錯誤報告；詳情請見其<a href="/extension/privacy/">隱私權頁面（英文）</a>。</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

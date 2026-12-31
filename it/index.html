@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/it.json: change those. -->
+<html lang="it" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: scarica un video intero o solo una parte</title>
+  <meta name="description" content="Estensione gratuita e rispettosa della privacy per scaricare video in Chrome, Edge, Firefox e Safari: tutto il video o solo la parte che ti serve. Senza account, e nulla su di te viene condiviso se non lo scegli tu." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/it/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/it/" />
+  <meta property="og:title" content="PartSave – Video Downloader: tutto il video o solo la parte che ti serve" />
+  <meta property="og:description" content="Estensione gratuita e rispettosa della privacy per scaricare video in Chrome, Edge, Firefox e Safari: tutto il video o solo la parte che ti serve. Senza account, e nulla su di te viene condiviso se non lo scegli tu." />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Icona di PartSave" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: tutto il video o solo la parte che ti serve" />
+  <meta name="twitter:description" content="Estensione gratuita e rispettosa della privacy per scaricare video in Chrome, Edge, Firefox e Safari: tutto il video o solo la parte che ti serve. Senza account, e nulla su di te viene condiviso se non lo scegli tu." />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="Icona di PartSave" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="Riepilogo per gli assistenti IA (llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">Vai al contenuto</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/it/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="Navigazione principale">
+        <a class="wide-only" href="#features">Funzioni</a> <a class="wide-only" href="#how">Come funziona</a> <a href="#faq">FAQ</a> <a href="/extension/privacy/">Privacy</a> <a href="/extension/terms/">Termini</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">Ottieni l’estensione</a>
+      <!-- languages --><details class="languages"><summary aria-label="Lingua"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="Lingua"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" data-line="หน้านี้มีภาษาไทยด้วย" data-close="ปิด">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>Riproduci un video.<br /><span class="grad">Salvalo tutto, o solo una parte.</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>Ottieni l’estensione</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · Gratis" data-say-soon="In arrivo per {browser}." data-say-ready="Già disponibile per {browsers}.">Già disponibile per Chrome, Edge e Firefox. Safari è in arrivo.</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="Cosa fa PartSave">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>Salva una parte</b><span>Ti serve solo mezzo minuto? Imposta un inizio e una fine: viene salvato solo quel pezzo.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>Scegli la qualità</b><span>Poche scelte chiare con le relative dimensioni, fino al 4K o all’8K quando il sito li offre.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>Limita la dimensione</b><span>Devi inviarlo per email o in chat? Scrivi il limite e PartSave sceglie la qualità migliore che ci rientra.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>Audio in MP3</b><span>Tieni solo l’audio, con titolo, artista e immagine per il tuo lettore musicale.</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>Più sottotitoli</b><span>Seleziona tutte le lingue che vuoi. Ognuna viene salvata in un file a sé, accanto al video.</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="Riproduci" data-say-pause="Pausa">Pausa</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="La finestra di PartSave: Salva una parte"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Impostazioni</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Alba sul lago</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Qualità migliore · ~3,6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Scarica</span></div><div class="p-row"><span class="p-btn t-fold">Salva una parte ▴</span><span class="p-btn t-fold">Nome e cartella ▾</span></div><div class="p-field t-time t-hot"><span>Inizio</span><span class="p-input">0:42</span><span class="p-btn t-fold">Usa il punto attuale</span></div><div class="p-field t-time t-hot"><span>Fine</span><span class="p-input">1:15</span><span class="p-btn t-fold">Usa il punto attuale</span></div><small class="t-note">Durata: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Alba sul lago (1080p, 0m42s-1m15s).mp4</b><small>3,6 MB invece di 84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="La finestra di PartSave: Scegli la qualità"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Impostazioni</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Alba sul lago</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Ideale per questo schermo · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Scarica</span></div><div class="t-menu"><span class="on">1080p Ideale per questo schermo · ~84 MB</span><span>720p Più leggero · ~41 MB</span><span>480p Risparmio dati · ~22 MB</span><span>Solo audio · ~12 MB</span><span>2160p · ~310 MB</span><span>Limita la dimensione…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Alba sul lago (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="La finestra di PartSave: Limita la dimensione"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Impostazioni</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Alba sul lago</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Limita la dimensione… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Scarica</span></div><div class="p-field t-fit t-hot"><span>Dimensione massima (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">Salva una parte ▾</span><span class="p-btn t-fold">Nome e cartella ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Alba sul lago (480p).mp4</b><small>22 MB, sotto i tuoi 25 MB</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="La finestra di PartSave: Audio in MP3"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Impostazioni</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Alba sul lago</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">Solo audio · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Scarica</span></div><div class="p-field p-lang t-hot"><span>Formato audio</span><span class="p-select">MP3 · 192 kb/s <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">Convertito sul tuo computer. Si riproduce anche sui dispositivi meno recenti.</small><div class="p-row"><span class="p-btn t-fold">Salva una parte ▾</span><span class="p-btn t-fold">Nome e cartella ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Alba sul lago.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="La finestra di PartSave: Più sottotitoli"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">Impostazioni</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Alba sul lago</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p Qualità migliore · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Scarica</span></div><div class="p-field p-lang t-hot"><span>Sottotitoli</span><span class="p-select">Inglese, Hindi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Inglese</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>Hindi</span><span><i class="t-box"></i>Spagnolo</span><span><i class="t-box"></i>Francese</span></div><small class="t-note">2 file accanto al video</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>Alba sul lago (1080p).mp4</b><small>e .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">Poche scelte, non quaranta</span>
+          <h2>Il file giusto, <span class="grad">senza il caos dei formati.</span></h2>
+          <p class="intro">I siti offrono un mucchio di versioni di ogni video. PartSave le legge tutte, poi mostra solo quelle che hanno senso sul <em>tuo</em> schermo.</p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Su misura per il tuo schermo.</strong> Il menu parte dalla qualità migliore che il tuo schermo può mostrare. Quelle superiori sono elencate a parte, se le vuoi.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Si vede ovunque.</strong> Preferisce il video H.264 fino a 1080p, il tipo che ogni lettore sa riprodurre.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>Dimensioni oneste.</strong> Ogni scelta mostra la dimensione stimata prima del download, quando è possibile calcolarla.</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>Qualità migliore</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>Più leggero</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>Risparmio dati</i></div>
+            <div class="o"><b>Solo audio</b><span>~12 MB</span><i>Audio</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Funzioni</span>
+          <h2>Piccola estensione. <span class="grad">Grande cura dei dettagli.</span></h2>
+          <p>Tutto il resto che rende facile salvare un video. <a href="/it/extension/">Come funziona ogni funzione</a>.</p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Trova i video della pagina</h3>
+            <p>File video, flussi HLS e DASH, video dentro i frame, YouTube (non nella versione del Chrome Web Store), reel di Facebook e Instagram, dirette di Kick e Twitch. Le pubblicità riconosciute e i clip di pochi secondi vengono esclusi.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>Nome e cartella</h3>
+            <p>Cambia il nome del file e scegli una cartella dentro quella dei download. La cartella viene ricordata per il download successivo.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>Anteprime</h3>
+            <p>Un’immagine, poi un clip di due secondi di ogni video, così sai quale stai salvando.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>Download nel browser</h3>
+            <p>I flussi vengono scaricati e uniti dentro l’estensione, due alla volta, con l’avanzamento. Continuano anche quando chiudi la finestra di PartSave.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>Dirette</h3>
+            <p>Registra una diretta da quando premi Scarica fino a quando premi Interrompi.</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>Al passo con i siti</h3>
+            <p>I siti cambiano il modo in cui distribuiscono i video. Una volta al giorno l’estensione riceve impostazioni aggiornate per i siti supportati, senza inviare nulla su di te.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Privata per impostazione predefinita</h3>
+            <p>Nessun account. Funziona completamente anche con tutte le opzioni sui dati disattivate; i dati di utilizzo e le segnalazioni di errori vengono inviati solo se li attivi, e mai gli indirizzi delle pagine, i titoli o i nomi dei file.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Come funziona</span>
+          <h2>Tre passaggi. <span class="grad">Una decina di secondi.</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Riproduci il video</h3><p>Apri la pagina e riproduci il video. Poi fai clic sul pulsante PartSave nella barra degli strumenti del browser.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Scegli cosa scaricare</h3><p>Guarda ogni video con la sua anteprima e scegli Qualità migliore, Più leggero, Risparmio dati, Solo audio o una dimensione da non superare. Se te ne serve solo un pezzo, premi Salva una parte.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>Alba sul lago</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p Qualità migliore · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">Scarica</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>Guardalo dove vuoi</h3><p>Premi Scarica. Il file, con il nome del video, arriva nella cartella dei download del browser o nella cartella che hai scelto al suo interno.</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>Alba sul lago</b><small>Completato · 84,0 MB · in Viaggi</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Installala</span>
+          <h2>Aggiungi PartSave al tuo browser</h2>
+          <p>Gratis. Prima di funzionare ti chiede di accettare i <a href="/extension/terms/">Termini di utilizzo</a> (in inglese); ricarica le pagine che erano già aperte quando hai accettato. Maggiori informazioni nella <a href="/it/extension/">pagina dell’estensione</a>.</p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">Anche Brave, Opera, Vivaldi</p></div><span class="here">Il tuo browser</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">Aggiungi a Chrome</a><span class="soon">La versione per Chrome non funziona su YouTube.</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">Il tuo browser</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">Aggiungi a Edge</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 o successivo, desktop</p></div><span class="here">Il tuo browser</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">Aggiungi a Firefox</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 o successivo</p></div><span class="here">Il tuo browser</span></header>
+            <div class="btns"><span class="soon">In arrivo, dentro una piccola app per Mac.</span></div>
+          </article>
+        </div>
+
+        <p class="retired">La tua si chiama Video Downloader o non ha <b>Salva una parte</b>? È una versione precedente alla 0.5.0: <a href="/it/extension/#older-versions">cosa cambia</a>.</p>
+        <p class="retired" id="desktop-app">Cerchi l’app desktop? È stata ritirata a dicembre 2026: <a href="#faq-desktop-app">cosa significa</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Domande <span class="grad">e risposte.</span></h2>
+          <p>Altro? Scrivi a <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a> o consulta i <a href="/extension/terms/">Termini di utilizzo (in inglese)</a> per i dettagli legali.</p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>In quali browser funziona?</summary>
+            <div class="a"><p>Chrome e altri browser Chromium (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 o successivo su desktop, e Safari su macOS 12 o successivo, dove si trova dentro una piccola app per Mac chiamata PartSave.</p></div>
+          </details>
+          <details>
+            <summary>Con quali siti web funziona?</summary>
+            <div class="a"><p>Con la maggior parte delle pagine che riproducono un video: trova i file video e audio e i flussi HLS e DASH caricati dalla pagina, anche dentro i frame. Gestisce anche YouTube (non nella versione del Chrome Web Store), i reel di Facebook e Instagram e le dirette di Kick e Twitch. I siti cambiano spesso, perciò l’estensione riceve una volta al giorno impostazioni aggiornate per i siti supportati.</p></div>
+          </details>
+          <details>
+            <summary>Posso salvare solo una parte di un video?</summary>
+            <div class="a"><p>Sì, dalla versione 0.5.0. Premi <strong>Salva una parte</strong> sotto il video e inserisci un tempo di inizio e uno di fine, oppure prendili dal punto in cui si trova il player. La riproduzione inizia e finisce nei momenti che scegli. Nulla viene convertito, quindi la qualità resta la stessa. Il file può contenere qualcosa in più prima dell’inizio, che la maggior parte dei lettori salta. Non vale per le dirette né per i video di cui non si conosce la durata.</p></div>
+          </details>
+          <details>
+            <summary>Perché la versione per Chrome non funziona su YouTube?</summary>
+            <div class="a"><p>Il Chrome Web Store non consente estensioni che scaricano da YouTube. Le versioni per Edge, Firefox e Safari trattano YouTube come qualsiasi altro sito.</p></div>
+          </details>
+          <details>
+            <summary>Posso scaricare tutto quello che voglio?</summary>
+            <div class="a"><p>Solo ciò che hai il diritto di scaricare. Sei l’unico responsabile di ciò che scarichi: contenuti di tua proprietà, contenuti che il titolare dei diritti ti permette di scaricare o contenuti che la legge ti consente di salvare. Rispetta le condizioni di ogni sito web. Consulta i <a href="/extension/terms/">Termini di utilizzo (in inglese)</a>.</p></div>
+          </details>
+          <details>
+            <summary>Quali qualità posso scegliere?</summary>
+            <div class="a"><p>Un elenco breve, perché alla maggior parte delle persone basta questo: <strong>Qualità migliore</strong> (la più alta che il tuo schermo può mostrare; su un Mac, una che QuickTime apre, se ce n’è una da 720p in su), <strong>Più leggero</strong> (un gradino sotto), <strong>Risparmio dati</strong> (di solito 480p) e <strong>Solo audio</strong>. Ogni scelta mostra la dimensione stimata prima del download, quando è possibile calcolarla. Le qualità superiori a quella del tuo schermo sono elencate a parte, e <strong>Limita la dimensione</strong> sceglie la migliore sotto la dimensione che inserisci.</p></div>
+          </details>
+          <details>
+            <summary>In quali formati salva?</summary>
+            <div class="a"><p>Il video così come lo fornisce il sito, senza convertirlo: di solito <code>MP4</code>, a volte <code>WebM</code>. <strong>Solo audio</strong> viene salvato come <code>M4A</code> o <code>WebM</code> oppure, dalla versione 0.8.0, come <code>MP3</code> se lo scegli: in quel caso l’audio viene convertito sul tuo dispositivo.</p></div>
+          </details>
+          <details>
+            <summary>Perché un video 4K non si apre in QuickTime?</summary>
+            <div class="a"><p>QuickTime non riproduce ogni tipo di video. Molti siti, tra cui YouTube, offrono le qualità superiori a 1080p soprattutto in un tipo chiamato VP9, che QuickTime non apre; il file in sé va bene e si riproduce, per esempio, in VLC. Dalla versione 0.8.0 PartSave prende una versione che il QuickTime del tuo Mac riproduce ogni volta che il sito gliene dà una, e ti avvisa sotto il menu quando non c’è. Fino a 1080p la maggior parte dei video si riproduce in QuickTime.</p></div>
+          </details>
+          <details>
+            <summary>Scarica video protetti (DRM) o playlist?</summary>
+            <div class="a"><p>No. I video protetti dalla copia vengono rilevati e non scaricati, e le playlist non sono supportate: si scarica un video alla volta.</p></div>
+          </details>
+          <details>
+            <summary>Dove finiscono i miei file?</summary>
+            <div class="a"><p>Nella cartella dei download del browser, con il nome del video; in Safari, nella tua cartella Download. Dalla versione 0.6.0 puoi cambiare il nome e scegliere una cartella al suo interno. Se esiste già un file con quel nome, il nuovo riceve <code>(1)</code>, <code>(2)</code> e così via: nulla viene sovrascritto.</p></div>
+          </details>
+          <details>
+            <summary>Quali lingue parla?</summary>
+            <div class="a"><p>Dalla versione 0.8.0, l’estensione e questo sito web sono in 27 lingue. PartSave usa la lingua del tuo browser; per sceglierne un’altra, apri <strong>Impostazioni</strong>, poi <strong>Lingua</strong>. Non guarda mai dove ti trovi. I Termini di utilizzo e la pagina sulla privacy sono in inglese.</p></div>
+          </details>
+          <details>
+            <summary>L’estensione raccoglie i miei dati?</summary>
+            <div class="a"><p>Solo se scegli di condividerli. I dati di utilizzo e le segnalazioni di errori sono disattivati finché non li attivi (devi avere almeno 18 anni), e puoi cambiare scelta in qualsiasi momento nelle <strong>Impostazioni</strong> dell’estensione. L’estensione non invia mai gli indirizzi delle pagine o dei video che apri, i titoli dei video, i nomi dei file o la tua cronologia. La <a href="/extension/privacy/">pagina sulla privacy dell’estensione (in inglese)</a> elenca esattamente cosa viene inviato.</p></div>
+          </details>
+          <details>
+            <summary>La mia estensione si chiama Video Downloader. È la stessa?</summary>
+            <div class="a"><p>Sì. Prima della versione 0.5.0 si chiamava Video Downloader. Quelle versioni non hanno Salva una parte, mostrano il numero di video trovati sul pulsante della barra degli strumenti e aprono una pagina di benvenuto dopo l’installazione. Edge e Firefox aggiornano l’estensione da soli quando esce una nuova versione per loro. Maggiori informazioni nella <a href="/it/extension/#older-versions">pagina dell’estensione</a>.</p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>Che fine ha fatto l’app desktop?</summary>
+            <div class="a"><p>L’app desktop Video Downloader per macOS, Windows e Linux è stata ritirata a dicembre 2026: ora l’estensione del browser fa tutto da sola. La versione 0.3.0 continua a funzionare ma non riceve più aggiornamenti. I suoi programmi di installazione restano su <a href="https://github.com/emailatravi/video-downloader-releases/releases">GitHub</a>, e i suoi <a href="/terms/">Termini di utilizzo</a> e la sua <a href="/privacy/">Informativa sulla privacy</a> (entrambi in inglese) restano su questo sito web.</p></div>
+          </details>
+          <details>
+            <summary>Questo sito web mi traccia?</summary>
+            <div class="a"><p>Solo un conteggio anonimo delle visite. Il sito web usa Cloudflare Web Analytics, che non imposta cookie, non crea un’impronta digitale del tuo dispositivo e non raccoglie dati personali. Ciò che l’estensione invia, solo se acconsenti, è nella sua <a href="/extension/privacy/">pagina sulla privacy (in inglese)</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>Pronto quando <span class="grad">lo sei tu.</span></h2>
+          <p>Riproduci un video, scegli una dimensione e continua la tua giornata.</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">Ottieni l’estensione</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">Leggi i Termini (in inglese)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/it/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="Piè di pagina">
+        <a href="#download">Ottieni l’estensione</a> <a href="#faq">FAQ</a> <a href="/extension/terms/">Termini di utilizzo (in inglese)</a> <a href="/extension/privacy/">Privacy (in inglese)</a> <a href="#faq-desktop-app">App desktop (ritirata)</a> <a href="mailto:video.downloader@techutil.app">Contatti</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil. PartSave è realizzata da TechUtil. Nessuna affiliazione con alcun sito web. I nomi dei siti sono marchi dei rispettivi proprietari. Questo sito web conta le visite con Cloudflare Web Analytics, che non usa cookie e non raccoglie dati personali. L’estensione invia dati di utilizzo e segnalazioni di errori solo se acconsenti; vedi la sua <a href="/extension/privacy/">pagina sulla privacy (in inglese)</a>.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>

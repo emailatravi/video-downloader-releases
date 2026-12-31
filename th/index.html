@@ -1,0 +1,393 @@
+<!doctype html>
+<!-- Written by scripts/build-languages.mjs from index.html and languages/th.json: change those. -->
+<html lang="th" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PartSave – Video Downloader: ดาวน์โหลดวิดีโอทั้งหมด หรือแค่บางช่วง</title>
+  <meta name="description" content="ส่วนขยายดาวน์โหลดวิดีโอฟรีและเป็นส่วนตัวสำหรับ Chrome, Edge, Firefox และ Safari บันทึกวิดีโอจากหน้าที่คุณดูอยู่ ทั้งหมดหรือเฉพาะช่วงที่ต้องการ ไม่ต้องมีบัญชี ไม่แชร์ข้อมูลใดๆ เกี่ยวกับคุณเว้นแต่คุณจะยินยอม" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="TechUtil" />
+  <meta name="application-name" content="PartSave" />
+  <meta name="apple-mobile-web-app-title" content="PartSave" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#07080b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+  <link rel="canonical" href="https://video-downloader.techutil.app/th/" />
+
+  <!-- Social previews: Open Graph (Facebook, Instagram, LinkedIn, WhatsApp, Slack, Discord, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PartSave by TechUtil" />
+  <meta property="og:locale" content="th_TH" />
+  <meta property="og:url" content="https://video-downloader.techutil.app/th/" />
+  <meta property="og:title" content="PartSave – Video Downloader: วิดีโอทั้งหมด หรือเฉพาะช่วงที่ต้องการ" />
+  <meta property="og:description" content="ส่วนขยายดาวน์โหลดวิดีโอฟรีและเป็นส่วนตัวสำหรับ Chrome, Edge, Firefox และ Safari บันทึกวิดีโอจากหน้าที่คุณดูอยู่ ทั้งหมดหรือเฉพาะช่วงที่ต้องการ ไม่ต้องมีบัญชี ไม่แชร์ข้อมูลใดๆ เกี่ยวกับคุณเว้นแต่คุณจะยินยอม" />
+  <meta property="og:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:secure_url" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ไอคอน PartSave" />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PartSave – Video Downloader: วิดีโอทั้งหมด หรือเฉพาะช่วงที่ต้องการ" />
+  <meta name="twitter:description" content="ส่วนขยายดาวน์โหลดวิดีโอฟรีและเป็นส่วนตัวสำหรับ Chrome, Edge, Firefox และ Safari บันทึกวิดีโอจากหน้าที่คุณดูอยู่ ทั้งหมดหรือเฉพาะช่วงที่ต้องการ ไม่ต้องมีบัญชี ไม่แชร์ข้อมูลใดๆ เกี่ยวกับคุณเว้นแต่คุณจะยินยอม" />
+  <meta name="twitter:image" content="https://video-downloader.techutil.app/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="ไอคอน PartSave" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/plain" title="สรุปสำหรับผู้ช่วย AI (llms.txt)" href="/llms.txt" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/tour.css" />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <!-- languages -->
+  <link rel="alternate" hreflang="x-default" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="en" href="https://video-downloader.techutil.app/" />
+  <link rel="alternate" hreflang="de" href="https://video-downloader.techutil.app/de/" />
+  <link rel="alternate" hreflang="fr" href="https://video-downloader.techutil.app/fr/" />
+  <link rel="alternate" hreflang="es" href="https://video-downloader.techutil.app/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://video-downloader.techutil.app/pt-br/" />
+  <link rel="alternate" hreflang="it" href="https://video-downloader.techutil.app/it/" />
+  <link rel="alternate" hreflang="ja" href="https://video-downloader.techutil.app/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://video-downloader.techutil.app/ko/" />
+  <link rel="alternate" hreflang="id" href="https://video-downloader.techutil.app/id/" />
+  <link rel="alternate" hreflang="tr" href="https://video-downloader.techutil.app/tr/" />
+  <link rel="alternate" hreflang="vi" href="https://video-downloader.techutil.app/vi/" />
+  <link rel="alternate" hreflang="th" href="https://video-downloader.techutil.app/th/" />
+  <link rel="alternate" hreflang="pl" href="https://video-downloader.techutil.app/pl/" />
+  <link rel="alternate" hreflang="nl" href="https://video-downloader.techutil.app/nl/" />
+  <link rel="alternate" hreflang="uk" href="https://video-downloader.techutil.app/uk/" />
+  <link rel="alternate" hreflang="ru" href="https://video-downloader.techutil.app/ru/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://video-downloader.techutil.app/zh-hant/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://video-downloader.techutil.app/zh-hans/" />
+  <link rel="alternate" hreflang="ar" href="https://video-downloader.techutil.app/ar/" />
+  <link rel="alternate" hreflang="sv" href="https://video-downloader.techutil.app/sv/" />
+  <link rel="alternate" hreflang="da" href="https://video-downloader.techutil.app/da/" />
+  <link rel="alternate" hreflang="no" href="https://video-downloader.techutil.app/no/" />
+  <link rel="alternate" hreflang="fi" href="https://video-downloader.techutil.app/fi/" />
+  <link rel="alternate" hreflang="cs" href="https://video-downloader.techutil.app/cs/" />
+  <link rel="alternate" hreflang="ro" href="https://video-downloader.techutil.app/ro/" />
+  <link rel="alternate" hreflang="el" href="https://video-downloader.techutil.app/el/" />
+  <link rel="alternate" hreflang="hu" href="https://video-downloader.techutil.app/hu/" />
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+  <header class="nav" id="top">
+    <div class="wrap">
+      <a class="brand" href="/th/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav class="nav-links" aria-label="การนำทางหลัก">
+        <a class="wide-only" href="#features">ฟีเจอร์</a> <a class="wide-only" href="#how">วิธีใช้งาน</a> <a href="#faq">คำถามที่พบบ่อย</a> <a href="/extension/privacy/">ความเป็นส่วนตัว</a> <a href="/extension/terms/">ข้อกำหนด</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">ติดตั้งส่วนขยาย</a>
+      <!-- languages --><details class="languages"><summary aria-label="ภาษา"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg></summary><nav aria-label="ภาษา"><a href="/" hreflang="en" lang="en" data-line="This page is also in English." data-close="Close">English</a><a href="/de/" hreflang="de" lang="de" data-line="Diese Seite gibt es auch auf Deutsch." data-close="Schließen">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-line="Cette page existe aussi en français." data-close="Fermer">Français</a><a href="/es/" hreflang="es" lang="es" data-line="Esta página también está en español." data-close="Cerrar">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-line="Esta página também está em português." data-close="Fechar">Português (Brasil)</a><a href="/it/" hreflang="it" lang="it" data-line="Questa pagina è disponibile anche in italiano." data-close="Chiudi">Italiano</a><a href="/ja/" hreflang="ja" lang="ja" data-line="このページは日本語でもご覧いただけます。" data-close="閉じる">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-line="이 페이지는 한국어로도 볼 수 있습니다." data-close="닫기">한국어</a><a href="/id/" hreflang="id" lang="id" data-line="Halaman ini juga tersedia dalam bahasa Indonesia." data-close="Tutup">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr" data-line="Bu sayfanın Türkçesi de var." data-close="Kapat">Türkçe</a><a href="/vi/" hreflang="vi" lang="vi" data-line="Trang này cũng có bằng tiếng Việt." data-close="Đóng">Tiếng Việt</a><a href="/th/" hreflang="th" lang="th" aria-current="page">ไทย</a><a href="/pl/" hreflang="pl" lang="pl" data-line="Ta strona jest też dostępna po polsku." data-close="Zamknij">Polski</a><a href="/nl/" hreflang="nl" lang="nl" data-line="Deze pagina is er ook in het Nederlands." data-close="Sluiten">Nederlands</a><a href="/uk/" hreflang="uk" lang="uk" data-line="Ця сторінка є також українською." data-close="Закрити">Українська</a><a href="/ru/" hreflang="ru" lang="ru" data-line="Эта страница есть и на русском." data-close="Закрыть">Русский</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-line="此頁面也有繁體中文版。" data-close="關閉">繁體中文</a><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-line="此页面也有简体中文版。" data-close="关闭">简体中文</a><a href="/ar/" hreflang="ar" lang="ar" data-line="هذه الصفحة متوفرة بالعربية أيضًا." data-close="إغلاق">العربية</a><a href="/sv/" hreflang="sv" lang="sv" data-line="Den här sidan finns även på svenska." data-close="Stäng">Svenska</a><a href="/da/" hreflang="da" lang="da" data-line="Denne side findes også på dansk." data-close="Luk">Dansk</a><a href="/no/" hreflang="no" lang="no" data-line="Denne siden finnes også på norsk." data-close="Lukk">Norsk</a><a href="/fi/" hreflang="fi" lang="fi" data-line="Tämä sivu on myös suomeksi." data-close="Sulje">Suomi</a><a href="/cs/" hreflang="cs" lang="cs" data-line="Tato stránka je i v češtině." data-close="Zavřít">Čeština</a><a href="/ro/" hreflang="ro" lang="ro" data-line="Această pagină este disponibilă și în română." data-close="Închide">Română</a><a href="/el/" hreflang="el" lang="el" data-line="Αυτή η σελίδα υπάρχει και στα ελληνικά." data-close="Κλείσιμο">Ελληνικά</a><a href="/hu/" hreflang="hu" lang="hu" data-line="Ez az oldal magyarul is elérhető." data-close="Bezárás">Magyar</a></nav></details><!-- /languages -->
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- First screen: the features on the left, PartSave showing the chosen one on the right (assets/tour.js) -->
+    <section class="hero tour">
+      <div class="wrap">
+        <div class="tour-copy">
+          <h1>เล่นวิดีโอ<br /><span class="grad">แล้วบันทึกทั้งหมด หรือแค่บางช่วง</span></h1>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#download" data-get>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              <span data-get-label>ติดตั้งส่วนขยาย</span>
+            </a>
+            <p class="cta-note" data-get-note data-say-free="{needs} · ฟรี" data-say-soon="เร็วๆ นี้สำหรับ {browser}" data-say-ready="พร้อมใช้งานแล้วสำหรับ {browsers}">พร้อมใช้งานแล้วสำหรับ Chrome, Edge และ Firefox ส่วน Safari จะมาเร็วๆ นี้</p>
+          </div>
+        </div>
+        <div class="tour-tabs">
+          <div role="tablist" aria-label="PartSave ทำอะไรได้บ้าง">
+            <button type="button" role="tab" id="tour-part" aria-controls="view-part" aria-selected="true"><b>บันทึกบางช่วง</b><span>ต้องการแค่ครึ่งนาทีใช่ไหม กำหนดจุดเริ่มต้นและสิ้นสุด แล้วจะบันทึกเฉพาะช่วงนั้น</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-quality" aria-controls="view-quality" aria-selected="false" tabindex="-1"><b>เลือกคุณภาพ</b><span>ตัวเลือกไม่กี่แบบที่เข้าใจง่ายพร้อมขนาดไฟล์ สูงสุด 4K หรือ 8K เมื่อเว็บไซต์มีให้</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-fit" aria-controls="view-fit" aria-selected="false" tabindex="-1"><b>จำกัดขนาด</b><span>จะส่งทางอีเมลหรือแชทใช่ไหม พิมพ์ขนาดสูงสุด แล้ว PartSave จะเลือกคุณภาพที่ดีที่สุดที่ไม่เกินนั้น</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-audio" aria-controls="view-audio" aria-selected="false" tabindex="-1"><b>เสียงเป็น MP3</b><span>เก็บเฉพาะเสียง พร้อมชื่อ ศิลปิน และรูปภาพสำหรับโปรแกรมเล่นเพลงของคุณ</span><i aria-hidden="true"></i></button>
+            <button type="button" role="tab" id="tour-subtitles" aria-controls="view-subtitles" aria-selected="false" tabindex="-1"><b>คำบรรยายหลายภาษา</b><span>ทำเครื่องหมายทุกภาษาที่ต้องการ แต่ละภาษาจะบันทึกเป็นไฟล์แยกกันไว้ข้างวิดีโอ</span><i aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="tour-pause" data-say-play="เล่น" data-say-pause="หยุดชั่วคราว">หยุดชั่วคราว</button>
+        </div>
+        <div class="tour-stage">
+          <div class="scene">
+            <img src="/assets/scene.svg" alt="" />
+            <div class="line" aria-hidden="true"><i></i><b>0:42</b><b>1:15</b></div>
+              <div class="view on" id="view-part" role="tabpanel" aria-labelledby="tour-part" data-view="part">
+                <div class="pop" role="img" aria-label="หน้าต่าง PartSave: บันทึกบางช่วง"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">การตั้งค่า</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p ดีที่สุด · ~3.6 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">ดาวน์โหลด</span></div><div class="p-row"><span class="p-btn t-fold">บันทึกบางช่วง ▴</span><span class="p-btn t-fold">ชื่อและโฟลเดอร์ ▾</span></div><div class="p-field t-time t-hot"><span>เริ่มต้น</span><span class="p-input">0:42</span><span class="p-btn t-fold">ใช้เวลาที่เล่นอยู่</span></div><div class="p-field t-time t-hot"><span>สิ้นสุด</span><span class="p-input">1:15</span><span class="p-btn t-fold">ใช้เวลาที่เล่นอยู่</span></div><small class="t-note">ความยาว: 0:33</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ (1080p, 0m42s-1m15s).mp4</b><small>3.6 MB แทนที่จะเป็น 84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-quality" role="tabpanel" aria-labelledby="tour-quality" data-view="quality">
+                <div class="pop" role="img" aria-label="หน้าต่าง PartSave: เลือกคุณภาพ"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">การตั้งค่า</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p ดีที่สุดสำหรับหน้าจอนี้ · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">ดาวน์โหลด</span></div><div class="t-menu"><span class="on">1080p ดีที่สุดสำหรับหน้าจอนี้ · ~84 MB</span><span>720p ขนาดเล็กกว่า · ~41 MB</span><span>480p ประหยัดเน็ต · ~22 MB</span><span>เสียงเท่านั้น · ~12 MB</span><span>2160p · ~310 MB</span><span>จำกัดขนาด…</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ (1080p).mp4</b><small>84 MB</small></div></div>
+              </div>
+              <div class="view" id="view-fit" role="tabpanel" aria-labelledby="tour-fit" data-view="fit">
+                <div class="pop" role="img" aria-label="หน้าต่าง PartSave: จำกัดขนาด"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">การตั้งค่า</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">จำกัดขนาด… <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">ดาวน์โหลด</span></div><div class="p-field t-fit t-hot"><span>ขนาดสูงสุด (MB)</span><span class="p-input">25</span></div><small class="t-note">480p · ~22 MB</small><div class="p-row"><span class="p-btn t-fold">บันทึกบางช่วง ▾</span><span class="p-btn t-fold">ชื่อและโฟลเดอร์ ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ (480p).mp4</b><small>22 MB ไม่เกิน 25 MB ที่คุณกำหนด</small></div></div>
+              </div>
+              <div class="view" id="view-audio" role="tabpanel" aria-labelledby="tour-audio" data-view="audio">
+                <div class="pop" role="img" aria-label="หน้าต่าง PartSave: เสียงเป็น MP3"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">การตั้งค่า</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">เสียงเท่านั้น · ~18 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">ดาวน์โหลด</span></div><div class="p-field p-lang t-hot"><span>รูปแบบเสียง</span><span class="p-select">MP3 · 192 kb/s <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><small class="t-note">แปลงไฟล์บนคอมพิวเตอร์ของคุณ เล่นบนอุปกรณ์รุ่นเก่าได้ด้วย</small><div class="p-row"><span class="p-btn t-fold">บันทึกบางช่วง ▾</span><span class="p-btn t-fold">ชื่อและโฟลเดอร์ ▾</span></div></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ.mp3</b><small>18 MB · Lakeside Films</small></div></div>
+              </div>
+              <div class="view" id="view-subtitles" role="tabpanel" aria-labelledby="tour-subtitles" data-view="subtitles">
+                <div class="pop" role="img" aria-label="หน้าต่าง PartSave: คำบรรยายหลายภาษา"><div class="pop-head"><img src="/assets/logo.svg" alt="" width="22" height="22" /><b>PartSave</b><span class="p-btn">การตั้งค่า</span></div><div class="p-item"><div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div><div class="p-row"><span class="p-select">1080p ดีที่สุด · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">ดาวน์โหลด</span></div><div class="p-field p-lang t-hot"><span>คำบรรยาย</span><span class="p-select">อังกฤษ, ฮินดี <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="t-menu t-langs"><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>อังกฤษ</span><span><svg class="t-box on" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8.4 2.7 2.7L12 5.4"/></svg>ฮินดี</span><span><i class="t-box"></i>สเปน</span><span><i class="t-box"></i>ฝรั่งเศส</span></div><small class="t-note">2 ไฟล์ข้างวิดีโอ</small></div></div>
+                <div class="t-saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ (1080p).mp4</b><small>และ .en.srt, .hi.srt</small></div></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four choices -->
+    <section id="choices">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">มีให้เลือกไม่กี่แบบ ไม่ใช่สี่สิบแบบ</span>
+          <h2>ได้ไฟล์ที่ใช่ <span class="grad">ไม่ต้องปวดหัวกับรูปแบบไฟล์</span></h2>
+          <p class="intro">เว็บไซต์มีวิดีโอเดียวกันให้เลือกหลายเวอร์ชันจนลายตา PartSave อ่านทั้งหมด แล้วแสดงเฉพาะแบบที่เหมาะกับหน้าจอ<em>ของคุณ</em></p>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>พอดีกับหน้าจอของคุณ</strong> เมนูเริ่มที่คุณภาพดีที่สุดที่หน้าจอของคุณแสดงได้ ส่วนคุณภาพที่สูงกว่าจะแยกไว้ต่างหากเผื่อคุณต้องการ</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>เล่นได้ทุกที่</strong> เลือกวิดีโอ H.264 ก่อนสำหรับความละเอียดไม่เกิน 1080p ซึ่งเป็นแบบที่ทุกโปรแกรมเล่นได้</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><strong>บอกขนาดตรงไปตรงมา</strong> แต่ละตัวเลือกแสดงขนาดโดยประมาณก่อนดาวน์โหลด เมื่อคำนวณได้</span></li>
+          </ul>
+        </div>
+        <div class="compare reveal" aria-hidden="true">
+          <div class="messy" translate="no">
+            <s>1920x1080 avc1.640028 4383k video only</s><br />
+            <s>1920x1080 vp9 2646k video only</s><br />
+            <s>1920x1080 av01.0.08M.08 1898k video only</s><br />
+            <s>1280x720 avc1.4d401f 2310k video only</s><br />
+            <s>1280x720 vp9 1519k video only</s><br />
+            <s>audio only mp4a.40.2 129k 44100Hz</s><br />
+            <s>audio only opus 135k 48000Hz</s><br />
+            <s>854x480 avc1.4d401e 1155k video only</s>
+          </div>
+          <div class="clean">
+            <div class="o"><b>1080p</b><span>~84 MB</span><i>ดีที่สุด</i></div>
+            <div class="o"><b>720p</b><span>~41 MB</span><i>ขนาดเล็กกว่า</i></div>
+            <div class="o"><b>480p</b><span>~22 MB</span><i>ประหยัดเน็ต</i></div>
+            <div class="o"><b>เสียงเท่านั้น</b><span>~12 MB</span><i>เสียง</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="tight">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">ฟีเจอร์</span>
+          <h2>ส่วนขยายเล็กๆ <span class="grad">ที่ใส่ใจทุกรายละเอียด</span></h2>
+          <p>อีกหลายอย่างที่ทำให้การบันทึกวิดีโอเป็นเรื่องง่าย <a href="/th/extension/">วิธีทำงานของแต่ละฟีเจอร์</a> </p>
+        </div>
+        <div class="grid">
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>หาวิดีโอในหน้าเว็บให้</h3>
+            <p>ไฟล์วิดีโอ สตรีม HLS และ DASH วิดีโอในเฟรม YouTube (ไม่มีในเวอร์ชัน Chrome Web Store) รีลส์บน Facebook และ Instagram รวมถึงไลฟ์สดบน Kick และ Twitch โดยไม่แสดงโฆษณาที่ตรวจพบและคลิปที่ยาวเพียงไม่กี่วินาที</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <h3>ชื่อและโฟลเดอร์</h3>
+            <p>เปลี่ยนชื่อไฟล์และเลือกโฟลเดอร์ที่อยู่ในโฟลเดอร์ดาวน์โหลดของคุณ ระบบจะจำโฟลเดอร์ไว้สำหรับการดาวน์โหลดครั้งต่อไป</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+            <h3>ตัวอย่าง</h3>
+            <p>ภาพนิ่ง ตามด้วยคลิปสองวินาทีของแต่ละวิดีโอ คุณจึงรู้ว่ากำลังบันทึกวิดีโอไหน</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+            <h3>ดาวน์โหลดในเบราว์เซอร์</h3>
+            <p>ส่วนขยายดึงและรวมสตรีมด้วยตัวเอง ครั้งละสองรายการ พร้อมแสดงความคืบหน้า และทำงานต่อไปแม้คุณปิดป๊อปอัป</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
+            <h3>ไลฟ์สด</h3>
+            <p>อัดไลฟ์สดตั้งแต่ตอนที่คุณกด “ดาวน์โหลด” จนกว่าคุณจะกด “หยุด”</p>
+          </article>
+          <article class="feature wide reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+            <h3>ตามทันเว็บไซต์เสมอ</h3>
+            <p>เว็บไซต์เปลี่ยนวิธีให้บริการวิดีโออยู่เรื่อยๆ ส่วนขยายจึงรับการตั้งค่าใหม่สำหรับเว็บไซต์ที่รองรับวันละครั้ง โดยไม่ส่งข้อมูลใดๆ เกี่ยวกับคุณ</p>
+          </article>
+          <article class="feature reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>เป็นส่วนตัวตั้งแต่แรก</h3>
+            <p>ไม่ต้องมีบัญชี ใช้งานได้ครบถ้วนแม้ปิดตัวเลือกข้อมูลทุกข้อ ข้อมูลการใช้งานและรายงานข้อผิดพลาดจะส่งเฉพาะเมื่อคุณเปิดเท่านั้น และไม่มีที่อยู่ของหน้าเว็บ ชื่อวิดีโอ หรือชื่อไฟล์โดยเด็ดขาด</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section id="how" class="tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">วิธีใช้งาน</span>
+          <h2>สามขั้นตอน <span class="grad">ราวสิบวินาที</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>เล่นวิดีโอ</h3><p>เปิดหน้าเว็บแล้วเล่นวิดีโอ จากนั้นคลิกปุ่ม PartSave ในแถบเครื่องมือของเบราว์เซอร์</p>
+            <div class="fig" aria-hidden="true">
+              <div class="toolbar">
+                <span class="address" translate="no">lakesidefilms.example/sunrise</span>
+                <span class="ext-icon"><img src="/assets/logo.svg" alt="" /></span>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>เลือกสิ่งที่จะดาวน์โหลด</h3><p>ดูวิดีโอแต่ละรายการพร้อมตัวอย่าง แล้วเลือก “ดีที่สุด” “ขนาดเล็กกว่า” “ประหยัดเน็ต” “เสียงเท่านั้น” หรือกำหนดขนาดสูงสุด หากต้องการแค่บางช่วง ให้กด “บันทึกบางช่วง”</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item">
+                <div class="p-row"><img src="/assets/scene.svg" alt="" /><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ</b><small>HLS · 1080p · ~84 MB · 12:47</small></div></div>
+                <div class="p-row"><span class="p-select">1080p ดีที่สุด · ~84 MB <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="p-btn primary">ดาวน์โหลด</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="step reveal"><h3>ดูที่ไหนก็ได้</h3><p>กดดาวน์โหลด ไฟล์จะอยู่ในโฟลเดอร์ดาวน์โหลดของเบราว์เซอร์ หรือโฟลเดอร์ข้างในที่คุณเลือก โดยใช้ชื่อตามวิดีโอ</p>
+            <div class="fig" aria-hidden="true">
+              <div class="p-item"><div class="p-text"><b>พระอาทิตย์ขึ้นเหนือทะเลสาบ</b><small>เสร็จแล้ว · 84.0 MB · ใน ท่องเที่ยว</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get the extension -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">ติดตั้ง</span>
+          <h2>เพิ่ม PartSave ลงในเบราว์เซอร์ของคุณ</h2>
+          <p>ฟรี ส่วนขยายจะขอให้คุณยอมรับ<a href="/extension/terms/">ข้อกำหนดการใช้งาน (ภาษาอังกฤษ)</a> ก่อนเริ่มทำงาน หากมีหน้าเว็บที่เปิดอยู่แล้วตอนที่คุณยอมรับ ให้โหลดหน้านั้นซ้ำ ดูเพิ่มเติมที่<a href="/th/extension/">หน้าส่วนขยาย</a> </p>
+        </div>
+
+        <div class="dl-grid four">
+          <article class="platform reveal" data-browser="chrome">
+            <header><div><h3>Chrome</h3><p class="req">ใช้กับ Brave, Opera, Vivaldi ได้ด้วย</p></div><span class="here">เบราว์เซอร์ของคุณ</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kahhpgnmaiifagfpgfblceonnmnkeama">เพิ่มลงใน Chrome</a><span class="soon">เวอร์ชัน Chrome ใช้กับ YouTube ไม่ได้</span></div>
+          </article>
+          <article class="platform reveal" data-browser="edge">
+            <header><div><h3>Edge</h3><p class="req">Microsoft Edge</p></div><span class="here">เบราว์เซอร์ของคุณ</span></header>
+            <div class="btns"><a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/cojcfapaffimpefnegbgepepjkhbibfa">เพิ่มลงใน Edge</a></div>
+          </article>
+          <article class="platform reveal" data-browser="firefox">
+            <header><div><h3>Firefox</h3><p class="req">Firefox 128 ขึ้นไป บนเดสก์ท็อป</p></div><span class="here">เบราว์เซอร์ของคุณ</span></header>
+            <div class="btns"><a class="btn btn-primary" href="/extension/firefox/video-downloader-0.6.0.xpi">เพิ่มลงใน Firefox</a></div>
+          </article>
+          <article class="platform reveal" data-browser="safari">
+            <header><div><h3>Safari</h3><p class="req">macOS 12 ขึ้นไป</p></div><span class="here">เบราว์เซอร์ของคุณ</span></header>
+            <div class="btns"><span class="soon">เร็วๆ นี้ มาในแอป Mac ขนาดเล็ก</span></div>
+          </article>
+        </div>
+
+        <p class="retired">ของคุณชื่อ Video Downloader หรือไม่มี<b>บันทึกบางช่วง</b>ใช่ไหม นั่นคือเวอร์ชันก่อน 0.5.0: <a href="/th/extension/#older-versions">ต่างกันอย่างไร</a> </p>
+        <p class="retired" id="desktop-app">กำลังหาแอปเดสก์ท็อปอยู่ใช่ไหม แอปนี้เลิกให้บริการแล้วเมื่อเดือนธันวาคม 2026: <a href="#faq-desktop-app">หมายความว่าอย่างไร</a> </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">คำถามที่พบบ่อย</span>
+          <h2>มีคำถาม <span class="grad">เรามีคำตอบ</span></h2>
+          <p>มีเรื่องอื่นใช่ไหม เขียนถึง <a href="mailto:video.downloader@techutil.app">video.downloader@techutil.app</a> หรือดูรายละเอียดทางกฎหมายใน<a href="/extension/terms/">ข้อกำหนดการใช้งาน (ภาษาอังกฤษ)</a></p>
+        </div>
+        <div class="qa reveal">
+          <details>
+            <summary>ใช้กับเบราว์เซอร์ใดได้บ้าง</summary>
+            <div class="a"><p>Chrome และเบราว์เซอร์ Chromium อื่นๆ (Brave, Opera, Vivaldi), Microsoft Edge, Firefox 128 ขึ้นไปบนเดสก์ท็อป และ Safari บน macOS 12 ขึ้นไป ซึ่งมาในแอป Mac ขนาดเล็กชื่อ PartSave</p></div>
+          </details>
+          <details>
+            <summary>ใช้กับเว็บไซต์ใดได้บ้าง</summary>
+            <div class="a"><p>หน้าเว็บส่วนใหญ่ที่เล่นวิดีโอ ส่วนขยายจะหาไฟล์วิดีโอและเสียง รวมถึงสตรีม HLS และ DASH ที่หน้าเว็บโหลด แม้อยู่ในเฟรม และยังรองรับ YouTube (ไม่มีในเวอร์ชัน Chrome Web Store) รีลส์บน Facebook และ Instagram รวมถึงไลฟ์สดบน Kick และ Twitch เว็บไซต์เปลี่ยนแปลงบ่อย ส่วนขยายจึงรับการตั้งค่าใหม่สำหรับเว็บไซต์ที่รองรับวันละครั้ง</p></div>
+          </details>
+          <details>
+            <summary>บันทึกแค่บางช่วงของวิดีโอได้ไหม</summary>
+            <div class="a"><p>ได้ ตั้งแต่เวอร์ชัน 0.5.0 กด<strong>บันทึกบางช่วง</strong>ใต้วิดีโอ แล้วพิมพ์เวลาเริ่มต้นและสิ้นสุด หรือใช้เวลาจากตำแหน่งที่ตัวเล่นอยู่ วิดีโอจะเริ่มและจบตามเวลาที่คุณเลือก ไม่มีการแปลงไฟล์ คุณภาพจึงเท่าเดิม ไฟล์อาจมีส่วนเกินเล็กน้อยก่อนจุดเริ่มต้น ซึ่งโปรแกรมเล่นส่วนใหญ่จะข้ามไป ใช้กับไลฟ์สดหรือวิดีโอที่ไม่ทราบความยาวไม่ได้</p></div>
+          </details>
+          <details>
+            <summary>ทำไมเวอร์ชัน Chrome จึงใช้กับ YouTube ไม่ได้</summary>
+            <div class="a"><p>Chrome Web Store ไม่อนุญาตส่วนขยายที่ดาวน์โหลดจาก YouTube ส่วนเวอร์ชัน Edge, Firefox และ Safari ใช้กับ YouTube ได้เหมือนเว็บไซต์อื่นๆ</p></div>
+          </details>
+          <details>
+            <summary>ดาวน์โหลดอะไรก็ได้ตามใจไหม</summary>
+            <div class="a"><p>เฉพาะสิ่งที่คุณมีสิทธิ์ดาวน์โหลดเท่านั้น คุณเป็นผู้รับผิดชอบสิ่งที่ดาวน์โหลดแต่เพียงผู้เดียว ได้แก่ เนื้อหาที่คุณเป็นเจ้าของ เนื้อหาที่เจ้าของสิทธิ์อนุญาตให้คุณดาวน์โหลด หรือเนื้อหาที่กฎหมายอนุญาตให้คุณบันทึก โปรดเคารพข้อกำหนดของแต่ละเว็บไซต์ ดู<a href="/extension/terms/">ข้อกำหนดการใช้งาน (ภาษาอังกฤษ)</a> </p></div>
+          </details>
+          <details>
+            <summary>เลือกคุณภาพใดได้บ้าง</summary>
+            <div class="a"><p>รายการสั้นๆ เพราะคนส่วนใหญ่ต้องการเท่านี้: <strong>ดีที่สุด</strong> (คุณภาพสูงสุดที่หน้าจอของคุณแสดงได้ บน Mac จะเป็นแบบที่ QuickTime เปิดได้ เมื่อมีแบบนั้นที่ 720p ขึ้นไป) <strong>ขนาดเล็กกว่า</strong> (ต่ำลงหนึ่งระดับ) <strong>ประหยัดเน็ต</strong> (โดยทั่วไปคือ 480p) และ<strong>เสียงเท่านั้น</strong> แต่ละตัวเลือกแสดงขนาดโดยประมาณก่อนดาวน์โหลด เมื่อคำนวณได้ คุณภาพที่สูงกว่าหน้าจอของคุณจะแยกไว้ต่างหาก ส่วน<strong>จำกัดขนาด</strong>จะเลือกแบบที่ดีที่สุดที่ไม่เกินขนาดที่คุณพิมพ์</p></div>
+          </details>
+          <details>
+            <summary>บันทึกเป็นไฟล์รูปแบบใด</summary>
+            <div class="a"><p>วิดีโอตามที่เว็บไซต์ให้มา โดยไม่แปลงไฟล์ โดยทั่วไปคือ <code>MP4</code> บางครั้งเป็น <code>WebM</code> ส่วน<strong>เสียงเท่านั้น</strong>จะบันทึกเป็น <code>M4A</code> หรือ <code>WebM</code> หรือตั้งแต่เวอร์ชัน 0.8.0 เป็น <code>MP3</code> หากคุณเลือก โดยเสียงนั้นจะแปลงบนอุปกรณ์ของคุณ</p></div>
+          </details>
+          <details>
+            <summary>ทำไมวิดีโอ 4K จึงเล่นใน QuickTime ไม่ได้</summary>
+            <div class="a"><p>QuickTime เล่นวิดีโอไม่ได้ทุกชนิด หลายเว็บไซต์รวมถึง YouTube มีคุณภาพที่สูงกว่า 1080p เป็นชนิดที่เรียกว่า VP9 เป็นส่วนใหญ่ ซึ่ง QuickTime เปิดไม่ได้ ตัวไฟล์ไม่ได้เสียและเล่นได้ เช่น ใน VLC ตั้งแต่เวอร์ชัน 0.8.0 PartSave จะเลือกเวอร์ชันที่ QuickTime บน Mac ของคุณเล่นได้ทุกครั้งที่เว็บไซต์มีให้ และแจ้งไว้ใต้เมนูเมื่อไม่มี วิดีโอส่วนใหญ่ที่ไม่เกิน 1080p เล่นใน QuickTime ได้</p></div>
+          </details>
+          <details>
+            <summary>ดาวน์โหลดวิดีโอที่มีการป้องกัน (DRM) หรือเพลย์ลิสต์ได้ไหม</summary>
+            <div class="a"><p>ไม่ได้ ส่วนขยายจะตรวจพบวิดีโอที่ป้องกันการคัดลอกและไม่ดาวน์โหลด และไม่รองรับเพลย์ลิสต์ คุณดาวน์โหลดได้ครั้งละหนึ่งวิดีโอ</p></div>
+          </details>
+          <details>
+            <summary>ไฟล์ของฉันอยู่ที่ไหน</summary>
+            <div class="a"><p>ในโฟลเดอร์ดาวน์โหลดของเบราว์เซอร์ โดยใช้ชื่อตามวิดีโอ ส่วนใน Safari จะอยู่ในโฟลเดอร์ดาวน์โหลดของคุณ ตั้งแต่เวอร์ชัน 0.6.0 คุณเปลี่ยนชื่อและเลือกโฟลเดอร์ข้างในได้ หากมีไฟล์ชื่อนั้นอยู่แล้ว ไฟล์ใหม่จะมี <code>(1)</code>, <code>(2)</code> ต่อไปเรื่อยๆ จึงไม่มีไฟล์ใดถูกเขียนทับ</p></div>
+          </details>
+          <details>
+            <summary>ใช้ภาษาใดได้บ้าง</summary>
+            <div class="a"><p>ตั้งแต่เวอร์ชัน 0.8.0 ส่วนขยายและเว็บไซต์นี้มี 27 ภาษา PartSave ใช้ภาษาของเบราว์เซอร์ หากต้องการเลือกภาษาอื่น ให้เปิด<strong>การตั้งค่า</strong> แล้วเลือก<strong>ภาษา</strong> PartSave ไม่ดูว่าคุณอยู่ที่ไหนโดยเด็ดขาด ข้อกำหนดการใช้งานและหน้าความเป็นส่วนตัวเป็นภาษาอังกฤษ</p></div>
+          </details>
+          <details>
+            <summary>ส่วนขยายเก็บรวบรวมข้อมูลของฉันไหม</summary>
+            <div class="a"><p>เฉพาะเมื่อคุณเลือกแชร์เท่านั้น ข้อมูลการใช้งานและรายงานข้อผิดพลาดจะปิดอยู่จนกว่าคุณจะเปิด (คุณต้องมีอายุ 18 ปีขึ้นไป) และคุณเปลี่ยนได้ทุกเมื่อใน<strong>การตั้งค่า</strong>ของป๊อปอัป ส่วนขยายไม่ส่งที่อยู่ของหน้าเว็บหรือวิดีโอที่คุณเปิด ชื่อวิดีโอ ชื่อไฟล์ หรือประวัติของคุณโดยเด็ดขาด <a href="/extension/privacy/">หน้าความเป็นส่วนตัวของส่วนขยาย (ภาษาอังกฤษ)</a> ระบุทุกอย่างที่ส่งไว้อย่างครบถ้วน</p></div>
+          </details>
+          <details>
+            <summary>ส่วนขยายของฉันชื่อ Video Downloader ใช่ตัวเดียวกันไหม</summary>
+            <div class="a"><p>ใช่ ก่อนเวอร์ชัน 0.5.0 ส่วนขยายนี้ชื่อ Video Downloader เวอร์ชันเหล่านั้นไม่มี “บันทึกบางช่วง” แสดงจำนวนวิดีโอที่พบบนปุ่มในแถบเครื่องมือ และเปิดหน้าต้อนรับหลังติดตั้ง Edge และ Firefox จะอัปเดตส่วนขยายเองเมื่อมีเวอร์ชันใหม่สำหรับเบราว์เซอร์นั้น ดูเพิ่มเติมที่<a href="/th/extension/#older-versions">หน้าส่วนขยาย</a> </p></div>
+          </details>
+          <details id="faq-desktop-app">
+            <summary>เกิดอะไรขึ้นกับแอปเดสก์ท็อป</summary>
+            <div class="a"><p>แอปเดสก์ท็อป Video Downloader สำหรับ macOS, Windows และ Linux เลิกให้บริการแล้วเมื่อเดือนธันวาคม 2026 เพราะตอนนี้ส่วนขยายเบราว์เซอร์ทำทุกอย่างได้ด้วยตัวเอง เวอร์ชัน 0.3.0 ยังใช้งานได้แต่จะไม่มีการอัปเดตอีก ตัวติดตั้งยังอยู่ที่<a href="https://github.com/emailatravi/video-downloader-releases/releases">หน้ารุ่นที่เผยแพร่บน GitHub</a> ส่วน<a href="/terms/">ข้อกำหนดการใช้งาน (ภาษาอังกฤษ)</a> และ<a href="/privacy/">นโยบายความเป็นส่วนตัว (ภาษาอังกฤษ)</a> ยังอยู่บนเว็บไซต์นี้</p></div>
+          </details>
+          <details>
+            <summary>เว็บไซต์นี้ติดตามฉันไหม</summary>
+            <div class="a"><p>มีเพียงการนับจำนวนการเข้าชมแบบไม่ระบุตัวตน เว็บไซต์ใช้ Cloudflare Web Analytics ซึ่งไม่ตั้งคุกกี้ ไม่เก็บลายนิ้วมือดิจิทัลของคุณ และไม่เก็บรวบรวมข้อมูลส่วนบุคคล สิ่งที่ส่วนขยายส่งเฉพาะเมื่อคุณยินยอม ดูได้ที่<a href="/extension/privacy/">หน้าความเป็นส่วนตัวของส่วนขยาย (ภาษาอังกฤษ)</a> </p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band -->
+    <div class="band">
+      <div class="wrap">
+        <div class="band-inner reveal">
+          <h2>พร้อมเสมอ <span class="grad">เมื่อคุณพร้อม</span></h2>
+          <p>เล่นวิดีโอ เลือกขนาด แล้วไปทำอย่างอื่นต่อได้เลย</p>
+          <div class="cta-row mt0">
+            <a class="btn btn-primary btn-lg" href="#download">ติดตั้งส่วนขยาย</a> <a class="btn btn-ghost btn-lg" href="/extension/terms/">อ่านข้อกำหนด (ภาษาอังกฤษ)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="/th/"><img src="/assets/logo.svg" alt="" width="28" height="28" />PartSave</a>
+      <nav aria-label="ส่วนท้าย">
+        <a href="#download">ติดตั้งส่วนขยาย</a> <a href="#faq">คำถามที่พบบ่อย</a> <a href="/extension/terms/">ข้อกำหนดการใช้งาน (ภาษาอังกฤษ)</a> <a href="/extension/privacy/">ความเป็นส่วนตัว (ภาษาอังกฤษ)</a> <a href="#faq-desktop-app">แอปเดสก์ท็อป (เลิกให้บริการแล้ว)</a> <a href="mailto:video.downloader@techutil.app">ติดต่อ</a>
+      </nav>
+      <p class="fine">© <span data-year>2026</span> TechUtil · PartSave จัดทำโดย TechUtil ไม่มีส่วนเกี่ยวข้องกับเว็บไซต์ใดๆ ชื่อเว็บไซต์เป็นเครื่องหมายการค้าของเจ้าของแต่ละราย เว็บไซต์นี้นับจำนวนการเข้าชมด้วย Cloudflare Web Analytics ซึ่งไม่ใช้คุกกี้และไม่เก็บรวบรวมข้อมูลส่วนบุคคล ส่วนขยายส่งข้อมูลการใช้งานและรายงานข้อผิดพลาดเฉพาะเมื่อคุณยินยอมเท่านั้น ดู<a href="/extension/privacy/">หน้าความเป็นส่วนตัวของส่วนขยาย (ภาษาอังกฤษ)</a> </p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/tour.js" defer></script>
+  <!-- languages --><script src="/assets/languages.js" defer></script><!-- /languages -->
+</body>
+</html>
