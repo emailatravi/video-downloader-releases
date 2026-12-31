@@ -257,31 +257,6 @@ a:hover {
     transform: translate3d(0, 30px, 0) scale(1.05);
   }
 }
-
-.hero-copy {
-  text-align: center;
-  max-width: 820px;
-  margin: 0 auto;
-}
-.pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px 6px 8px;
-  border-radius: 999px;
-  border: 1px solid var(--border-strong);
-  background: color-mix(in srgb, var(--surface) 70%, transparent);
-  font-size: 13.5px;
-  color: var(--muted);
-}
-.pill b {
-  background: var(--grad);
-  color: #fff;
-  font-weight: 600;
-  font-size: 12px;
-  padding: 2px 8px;
-  border-radius: 999px;
-}
 h1 {
   font-size: clamp(42px, 7vw, 84px);
   line-height: 1.02;
@@ -313,27 +288,6 @@ h1 {
   font-size: 13.5px;
   color: var(--faint);
 }
-
-/* ---------- Pictures of the extension ---------- */
-/* Drawn in HTML after the real popup (its popup.css), so they follow light and dark mode. */
-
-.stage {
-  position: relative;
-  margin: 64px auto 0;
-  max-width: 1040px;
-  perspective: 2000px;
-}
-.stage::before {
-  content: '';
-  position: absolute;
-  inset: 8% 6% -6%;
-  background: var(--grad);
-  filter: blur(80px);
-  opacity: 0.35;
-  border-radius: 40px;
-  z-index: -1;
-}
-.browser,
 .pop,
 .fig {
   --p-bg: #111318;
@@ -346,7 +300,6 @@ h1 {
   text-align: left;
 }
 @media (prefers-color-scheme: light) {
-  .browser,
   .pop,
   .fig {
     --p-bg: #ffffff;
@@ -357,18 +310,6 @@ h1 {
     --p-accent: #2563eb;
     --p-bar: #eceff5;
   }
-}
-.browser {
-  border-radius: 16px;
-  background: var(--p-bg);
-  color: var(--p-fg);
-  box-shadow: var(--shadow);
-  transform: rotateX(8deg) scale(0.98);
-  transform-origin: 50% 0;
-  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-.stage.in .browser {
-  transform: none;
 }
 .toolbar {
   display: flex;
@@ -411,46 +352,6 @@ h1 {
   width: 22px;
   height: 22px;
 }
-.site {
-  padding: 26px 30px 30px;
-}
-.site-name {
-  margin: 0 0 14px;
-  font-weight: 650;
-  font-size: 15px;
-}
-.player {
-  position: relative;
-  width: 72%;
-}
-.player img,
-.fig .player img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: 12px;
-}
-.player i {
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 13px;
-  height: 4px;
-  border-radius: 2px;
-  background: linear-gradient(90deg, #fff 38%, rgba(255, 255, 255, 0.35) 38%);
-}
-.site-title {
-  margin: 16px 0 2px;
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-}
-.site-text {
-  margin: 0;
-  font-size: 14px;
-  color: var(--p-muted);
-}
 
 /* The popup */
 .pop {
@@ -464,12 +365,6 @@ h1 {
   box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--p-line);
   font-size: 14px;
   line-height: 1.4;
-}
-.stage .pop {
-  position: absolute;
-  top: 64px;
-  right: 18px;
-  width: 384px;
 }
 .pop-head,
 .pop-sub {
@@ -558,17 +453,6 @@ h1 {
   width: 13px;
   height: 13px;
 }
-/* Save a part, open */
-.p-part {
-  display: grid;
-  gap: 6px;
-  justify-items: start;
-  font-size: 13px;
-}
-.p-part .p-btn {
-  padding: 3px 8px;
-  font-size: 12px;
-}
 .p-field {
   display: flex;
   align-items: center;
@@ -587,9 +471,6 @@ h1 {
   border-radius: 8px;
   background: var(--p-bg);
 }
-.p-part small {
-  color: var(--p-muted);
-}
 .p-progress {
   height: 6px;
   border-radius: 3px;
@@ -599,52 +480,6 @@ h1 {
 .p-lang > :first-child {
   width: 100px;
   font-size: 13px;
-}
-
-/* Real pictures of the popup (scripts/build-screenshots.mjs in the extension's repo) */
-.shots {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-  margin-top: 56px;
-}
-.shot {
-  display: flex;
-  flex-direction: column;
-  padding: 32px 28px 40px;
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  background: var(--surface);
-  text-align: center;
-}
-.shot h3 {
-  margin: 0 0 8px;
-  font-size: 21px;
-  letter-spacing: -0.015em;
-}
-.shot p {
-  max-width: 420px;
-  margin: 0 auto 28px;
-  color: var(--muted);
-  font-size: 15px;
-}
-.shot img {
-  width: min(340px, 100%);
-  height: auto;
-  margin: auto;
-  border-radius: 14px;
-  box-shadow: 0 18px 44px -12px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--border);
-}
-.shots-more {
-  margin: 28px auto 0;
-  max-width: 640px;
-  color: var(--muted);
-  text-align: center;
-}
-@media (max-width: 860px) {
-  .shots {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* ---------- Sections ---------- */
@@ -678,31 +513,6 @@ h2 {
   color: var(--muted);
   font-size: 18px;
   margin: 0;
-}
-
-.logos {
-  padding: 36px 0 0;
-  text-align: center;
-  color: var(--faint);
-  font-size: 13.5px;
-}
-.os-row {
-  display: flex;
-  gap: 34px;
-  justify-content: center;
-  margin-top: 14px;
-  color: var(--muted);
-  flex-wrap: wrap;
-}
-.os-row span {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 550;
-}
-.os-row svg {
-  width: 20px;
-  height: 20px;
 }
 
 /* Smart list */
@@ -1309,9 +1119,6 @@ footer a {
   .toc {
     display: none;
   }
-  .stage .pop {
-    width: 340px;
-  }
 }
 @media (max-width: 720px) {
   .nav-links {
@@ -1339,34 +1146,8 @@ footer a {
   .step::after {
     display: none;
   }
-  /* The popup under the video it found, over its lower edge. */
-  .site {
-    padding: 14px 14px 0;
-  }
-  .player {
-    width: 100%;
-  }
-  .player i,
-  .site-title,
-  .site-text {
-    display: none;
-  }
-  .stage .pop {
-    position: relative;
-    top: auto;
-    right: auto;
-    width: auto;
-    max-width: 384px;
-    margin: -28px 10px 0;
-  }
-  .stage {
-    margin-top: 48px;
-  }
   .p-row > img {
     width: 84px;
-  }
-  .stage .browser {
-    padding-bottom: 14px;
   }
   .step {
     max-width: 420px;
@@ -1420,9 +1201,6 @@ footer a {
   }
   .reveal {
     opacity: 1;
-    transform: none;
-  }
-  .browser {
     transform: none;
   }
 }

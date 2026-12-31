@@ -54,10 +54,6 @@
     items.forEach((el) => io.observe(el))
   }
 
-  // ---- Hero picture tilts up into place ----
-  const stage = document.getElementById('stage')
-  if (stage) requestAnimationFrame(() => setTimeout(() => stage.classList.add('in'), reduce ? 0 : 250))
-
   // ---- Feature cards follow the pointer with a soft glow ----
   document.querySelectorAll('.feature').forEach((el) => {
     el.addEventListener('pointermove', (e) => {
