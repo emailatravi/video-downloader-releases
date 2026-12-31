@@ -1434,3 +1434,27 @@ footer a {
 .dim { opacity: 0.7; }
 .intro { color: var(--muted); font-size: 18px; margin: 0; }
 section.tight { padding-top: 40px; }
+
+/* The page after the extension is removed. */
+.removed {
+  padding-top: 120px;
+}
+.removed .lede {
+  margin-left: 0;
+}
+.why fieldset {
+  border: 0;
+  margin: 0 0 16px;
+  padding: 0;
+}
+.why fieldset[hidden],
+.why .btn[hidden] {
+  display: none;
+}
+.why legend {
+  margin-bottom: 8px;
+}
+.why label {
+  display: block;
+  padding: 6px 0;
+}

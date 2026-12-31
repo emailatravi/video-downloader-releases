@@ -38,3 +38,8 @@
 /llms.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=3600
+
+# The page after the extension is removed sends the reason picked to PostHog (EU), only on Send.
+/extension/uninstalled/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-dFqnkix/KyuQ/tR3B/FYwRtcbWXrtRW7VdscV/VFsmc=' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; connect-src 'self' https://eu.i.posthog.com https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
